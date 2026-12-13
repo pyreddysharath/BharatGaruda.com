@@ -2224,6 +2224,17 @@ function formatFeedbackTimestamp(date){
   return `${dd}-${mmm}-${yyyy} ${HH}:${MM}`;
 }
 
+function ayuSystemText(){
+  try{
+    var ua = navigator.userAgent || '', os = '', m, b = '';
+    if((m = /Android ([\d.]+)/.exec(ua))) os = 'Android ' + m[1].split('.')[0];
+    else if((m = /(?:iPhone|iPad).*? OS ([\d_]+)/.exec(ua))) os = 'iOS ' + m[1].split('_')[0];
+    else if(/Windows/.test(ua)) os = 'Windows'; else if(/Mac OS X/.test(ua)) os = 'macOS'; else if(/CrOS/.test(ua)) os = 'ChromeOS'; else if(/Linux/.test(ua)) os = 'Linux';
+    var pick = function(re, name){ var x = re.exec(ua); if(x){ b = name + ' ' + x[1].split('.')[0]; return true; } return false; };
+    pick(/Edg(?:e|A|iOS)?\/([\d.]+)/, 'Edge') || pick(/OPR\/([\d.]+)/, 'Opera') || pick(/SamsungBrowser\/([\d.]+)/, 'Samsung Internet') || pick(/(?:Firefox|FxiOS)\/([\d.]+)/, 'Firefox') || pick(/(?:Chrome|CriOS)\/([\d.]+)/, 'Chrome') || pick(/Version\/([\d.]+).*Safari/, 'Safari');
+    return (b || 'Browser') + (os ? ' \u00b7 ' + os : '');
+  }catch(e){ return ''; }
+}
 function getFeedbackEntries(){
   try{ return JSON.parse(localStorage.getItem(FEEDBACK_KEY)) || []; }
   catch(e){ return []; }
@@ -2274,6 +2285,7 @@ function openFeedbackForm(){
         <input type="hidden" name="Website" value="BharatGaruda.com">
         <input type="hidden" name="Status" value="Open">
         <input type="text" id="fbName" name="Name" placeholder="Your name" required maxlength="80">
+        <input type="text" id="fbSystem" name="System" readonly tabindex="-1" aria-label="System" style="background:#f0f0f0;color:#666;cursor:default">
         <textarea id="fbMessage" name="Message" placeholder="Your feedback…" required maxlength="2000" rows="3"></textarea>
         <div class="feedback-actions">
           <button type="submit" class="fb-btn primary">Submit</button>
@@ -2282,6 +2294,7 @@ function openFeedbackForm(){
       </form>
     </section>
   `;
+  try{ document.getElementById('fbSystem').value = ayuSystemText(); }catch(e){}
   document.getElementById('feedbackForm').addEventListener('submit', async (e)=>{
     e.preventDefault();
     const form = e.target;
@@ -2301,6 +2314,7 @@ function openFeedbackForm(){
     const entry = {
       Date: formatFeedbackTimestamp(new Date()),
       Website: form.querySelector('[name="Website"]').value,
+      System: ayuSystemText(),
       Name: name,
       Message: message,
       Status: form.querySelector('[name="Status"]').value

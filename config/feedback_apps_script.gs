@@ -9,7 +9,7 @@
  *
  * SETUP
  * 1. Create a new Google Sheet (sheets.new).
- * 2. In row 1, add headers:  Date | Website | Name | Message | Status
+ * 2. In row 1, add headers:  Date | Website | System | Name | Message | Status
  * 3. Extensions > Apps Script. Delete the placeholder code and paste
  *    in everything below.
  * 4. Click Deploy > New deployment.
@@ -37,11 +37,12 @@ function doPost(e) {
     var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
     var date = (e.parameter && e.parameter.date) || Utilities.formatDate(new Date().toISOString(), "Asia/Kolkata", "yyyy-MM-dd HH:mm:ss");
     var website = (e.parameter && e.parameter.Website) || '';
+    var system = (e.parameter && e.parameter.System) || '';
     var name = (e.parameter && e.parameter.name) || '';
     var message = (e.parameter && e.parameter.message) || '';
     var status = (e.parameter && e.parameter.Status) || '';
 
-    sheet.appendRow([date, website, name, message, status]);
+    sheet.appendRow([date, website, system, name, message, status]);
 
     return ContentService
       .createTextOutput(JSON.stringify({ status: 'ok' }))
