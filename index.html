@@ -2285,7 +2285,6 @@ function openFeedbackForm(){
         <input type="hidden" name="Website" value="BharatGaruda.com">
         <input type="hidden" name="Status" value="Open">
         <input type="text" id="fbName" name="Name" placeholder="Your name" required maxlength="80">
-        <input type="text" id="fbSystem" name="System" readonly tabindex="-1" aria-label="System" style="background:#f0f0f0;color:#666;cursor:default">
         <textarea id="fbMessage" name="Message" placeholder="Your feedback…" required maxlength="2000" rows="3"></textarea>
         <div class="feedback-actions">
           <button type="submit" class="fb-btn primary">Submit</button>
@@ -2294,7 +2293,6 @@ function openFeedbackForm(){
       </form>
     </section>
   `;
-  try{ document.getElementById('fbSystem').value = ayuSystemText(); }catch(e){}
   document.getElementById('feedbackForm').addEventListener('submit', async (e)=>{
     e.preventDefault();
     const form = e.target;
