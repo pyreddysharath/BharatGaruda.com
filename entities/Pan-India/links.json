@@ -164,12 +164,19 @@
         "image": "entities/Pan-India/icons/dopt-department-of-personnel-and-training.svg"
       },
       {
-        "title": "EPFO – Employees' Provident Fund",
-        "url": "https://www.epfo.gov.in",
-        "desc": "Check PF balance, download passbook, and manage UAN-linked provident fund services.",
-        "abbrFull": "Employees' Provident Fund Organisation (EPFO)",
-        "image": "entities/Pan-India/icons/epfo-employees-provident-fund.svg"
-      },
+		"title": "EPFO – Employees' Provident Fund",
+		"url": "https://www.epfindia.gov.in/",
+		"desc": "Check PF balance, download passbook, and manage UAN-linked provident fund services.",
+		"abbrFull": "Employees' Provident Fund Organisation (EPFO)",
+		"image": "entities/Pan-India/icons/epfo-employees-provident-fund.svg"
+	  },
+	  {
+		"title": "EPFiGMS – EPFO Grievance Portal",
+		"url": "https://epfigms.gov.in/",
+		"desc": "Register complaints about PF, pension or EPFO services, track their status, send reminders and give feedback on resolution.",
+		"abbrFull": "EPF i Grievance Management System (EPFiGMS)",
+		"image": "entities/Pan-India/icons/epfigms-epfo-grievance-portal.svg"
+	  },
       {
         "title": "National Career Service (NCS)",
         "url": "https://www.ncs.gov.in/",
