@@ -2284,8 +2284,8 @@ function openFeedbackForm(){
       <form id="feedbackForm" class="feedback-form">
         <input type="hidden" name="Website" value="BharatGaruda.com">
         <input type="hidden" name="Status" value="Open">
-        <input type="text" id="fbName" name="Name" placeholder="Your name" required maxlength="80">
-        <textarea id="fbMessage" name="Message" placeholder="Your feedback…" required maxlength="2000" rows="3"></textarea>
+        <input type="text" id="fbName" name="Name" placeholder="Your name" required maxlength="30">
+        <textarea id="fbMessage" name="Message" placeholder="Your feedback…" required maxlength="300" rows="3"></textarea>
         <div class="feedback-actions">
           <button type="submit" class="fb-btn primary">Submit</button>
           <span id="fbStatus" class="feedback-status"></span>
@@ -2855,6 +2855,30 @@ main().catch(err=>{
  detail.addEventListener('scroll',syncDivider,{passive:true});
  window.addEventListener('resize',syncDivider,{passive:true});
  requestAnimationFrame(syncDivider);
+})();
+</script>
+<script id="fb-limits-20261221">
+/* Feedback: name up to 30 characters, message up to 300, with a live counter under the message */
+(function(){
+  var PAIRS=[['fbName','fbMessage']], NM=30, MG=300;
+  function fit(n,m){ try{ n.maxLength=NM; m.maxLength=MG; if(n.value.length>NM) n.value=n.value.slice(0,NM); if(m.value.length>MG) m.value=m.value.slice(0,MG); }catch(e){} }
+  function paint(m){ var c=m.__fbc, t=m.value.length+'/'+MG; if(c && c.textContent!==t) c.textContent=t; }
+  function scan(){
+    PAIRS.forEach(function(p){
+      var n=document.getElementById(p[0]), m=document.getElementById(p[1]); if(!n||!m) return;
+      fit(n,m);
+      if(!m.__fbc){
+        var c=document.createElement('div'); c.className='fb-count'; c.setAttribute('aria-live','off');
+        c.style.cssText='text-align:right;font-size:12px;line-height:1.2;opacity:.7;margin:2px 4px 0;font-weight:600';
+        var host=(m.parentNode&&m.parentNode.tagName==='LABEL')?m.parentNode:m; host.insertAdjacentElement('afterend',c); m.__fbc=c;
+      }
+      paint(m);
+    });
+  }
+  document.addEventListener('input',function(e){ var t=e.target; if(t&&t.id){ PAIRS.forEach(function(p){ if(t.id===p[1]) paint(t); }); } },true);
+  ['click','focusin','submit'].forEach(function(ev){ document.addEventListener(ev,function(){ setTimeout(scan,60); setTimeout(scan,500); },true); });
+  var q=0; try{ new MutationObserver(function(){ if(q) return; q=setTimeout(function(){ q=0; scan(); },200); }).observe(document.documentElement,{childList:true,subtree:true}); }catch(e){}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',scan); else scan();
 })();
 </script>
 </body>
