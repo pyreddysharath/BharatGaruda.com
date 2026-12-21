@@ -28,19 +28,44 @@
  * That's it — no API keys, no billing, this runs on Google's free tier
  * for personal Apps Script usage.
  *
+ * LIMITS (2026-12-21): the script itself cuts the name to 30 characters and the message to
+ * 300, so a request sent straight to the URL (not through the form) cannot store more. A
+ * request with no message is ignored. Text that starts with = + - @ is saved as plain text
+ * (not as a sheet formula).
+ *
+ * UPDATING AN EXISTING DEPLOYMENT: paste this over the old code, then Deploy > Manage
+ * deployments > pencil icon > Version: New version > Deploy. The /exec URL stays the same.
+ *
  * NOTE: If you ever change the form's fields, update the `e.parameter`
  * lookups below to match.
  */
 
+var NAME_MAX = 30, MESSAGE_MAX = 300;
+
+// Cuts to a length, removes line breaks from short fields, and stops the sheet treating text as a formula.
+function clean_(v, max, keepLines) {
+  var t = String(v == null ? '' : v).replace(/\r/g, '');
+  if (!keepLines) t = t.replace(/\n+/g, ' ');
+  t = t.trim().slice(0, max);
+  if (/^[=+\-@]/.test(t)) t = "'" + t;
+  return t;
+}
+
 function doPost(e) {
   try {
+    var p = (e && e.parameter) || {};
+    var message = clean_(p.Message, MESSAGE_MAX, true);
+    if (!message) {
+      return ContentService
+        .createTextOutput(JSON.stringify({ status: 'ignored' }))
+        .setMimeType(ContentService.MimeType.JSON);
+    }
     var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
-    var date = (e.parameter && e.parameter.date) || Utilities.formatDate(new Date().toISOString(), "Asia/Kolkata", "yyyy-MM-dd HH:mm:ss");
-    var website = (e.parameter && e.parameter.Website) || '';
-    var system = (e.parameter && e.parameter.System) || '';
-    var name = (e.parameter && e.parameter.name) || '';
-    var message = (e.parameter && e.parameter.message) || '';
-    var status = (e.parameter && e.parameter.Status) || '';
+    var date = clean_(p.Date, 40) || Utilities.formatDate(new Date(), "Asia/Kolkata", "yyyy-MM-dd HH:mm:ss");
+    var website = clean_(p.Website, 60);
+    var system = clean_(p.System, 120);
+    var name = clean_(p.Name, NAME_MAX);
+    var status = clean_(p.Status, 20);
 
     sheet.appendRow([date, website, system, name, message, status]);
 
