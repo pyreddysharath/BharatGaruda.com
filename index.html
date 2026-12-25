@@ -537,10 +537,6 @@ footer.foot a{color:var(--teal-light)}
 .info-panel-body a{color:var(--seal)}
 .info-panel-body code{font-family:'IBM Plex Mono',monospace;font-size:.85em;background:var(--paper-dim);padding:1px 5px;border-radius:4px}
 
-/* ---------- State guide link (under the state name) ---------- */
-.state-guide-link{font-size:.89rem;font-weight:600;margin:12px 0 0}
-.state-guide-link a{color:var(--teal-light)}
-
 /* ---------- Our Other Sites ---------- */
 .other-sites-heading{
   font-family:'IBM Plex Mono',monospace;font-size:13px;font-weight:700;
@@ -1261,7 +1257,7 @@ body > #feedbackContainer:empty{display:none!important;}
 <footer class="foot">
   <p class="footer-disclaimer"><strong>Disclaimer:</strong> BharatGaruda.com is an independent directory, not affiliated with any government body. <a href="#" id="readFullDisclaimerLink">[Read Full Disclaimer]</a></p>
   <div class="footer-row">
-    <span class="footer-copyright">© <span id="footerYear"></span> BharatGaruda.com · <a href="guides/">State guides</a></span>
+    <span class="footer-copyright">© <span id="footerYear"></span> BharatGaruda.com</span>
     <!-- Filled by JS from config/FooterIcons.json (id, extra class,
          title/aria-label, and inner SVG markup for each icon) — same
          pattern as the "Our Other Sites" panel's config/OurOtherSites.json
@@ -1378,7 +1374,7 @@ const ABOUT_TEXT = [
 ];
 
 // The full privacy policy: this panel is its only home. The address /#privacy
-// opens it directly (used by the cookie notice and the guide pages).
+// opens it directly.
 const PRIVACY_FALLBACK = { updated:'25 December 2026', sections: [
   { heading:'1. Information we collect directly', body:'This is a static site with no user accounts and no database of its own. The only personal details we receive are the ones you choose to send through the Feedback form.', bullets:[
     '<strong>Feedback form:</strong> we receive the name you enter, your message, the date and time, and your browser and operating system. It is sent to a Google Sheet that we use to read and act on feedback. Please don\'t include Aadhaar numbers, bank details or other sensitive information.',
@@ -1976,18 +1972,6 @@ function citizenIdBlockHtml(sections, cardColor){
   </div>`).join('');
 }
 
-// States with a step-by-step page in guides/, keyed by entity folder name.
-const STATE_GUIDES = {
-  'Andhra Pradesh': 'andhra-pradesh',
-  'Delhi': 'delhi',
-  'Gujarat': 'gujarat',
-  'Karnataka': 'karnataka',
-  'Maharashtra': 'maharashtra',
-  'Tamil Nadu': 'tamil-nadu',
-  'Telangana': 'telangana',
-  'Uttar Pradesh': 'uttar-pradesh',
-};
-
 function renderDetail(id){
   const s = STATES[id];
   const col = document.getElementById('detailContent');
@@ -2010,7 +1994,6 @@ function renderDetail(id){
   col.innerHTML = `
     <div class="state-panel">
       <h2 class="state-name">${s.name}${s.stateNameNative && s.stateNameNative !== s.name ? ` <span class="state-name-native">${s.stateNameNative}</span>` : ''}</h2>
-      ${STATE_GUIDES[id] ? `<p class="state-guide-link"><a href="guides/${STATE_GUIDES[id]}.html">Step-by-step guide to ${s.name} services →</a></p>` : ''}
 
       <div class="section-label">${tLabel(lang, 'stateWebsites', 'STATE GOVERNMENT WEBSITES')}</div>
       ${sitesHtml}
@@ -2504,7 +2487,7 @@ document.getElementById('privacyLink').addEventListener('click', (e)=>{
   e.preventDefault();
   openPrivacyPanel();
 });
-// #privacy links (cookie notice, guide pages) open the same panel.
+// #privacy links (the cookie notice) open the same panel.
 function showPrivacyPanel(){
   if(!document.querySelector('#feedbackContainer [data-panel="privacy"]')) openPrivacyPanel();
 }
