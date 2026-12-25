@@ -1368,9 +1368,26 @@ const DISCLAIMER_FALLBACK = { sections: [
 let DISCLAIMER_CONFIG = DISCLAIMER_FALLBACK;
 
 // Wording of the About panel (the India-shaped footer icon).
-const ABOUT_TEXT = [
-  'BharatGaruda.com helps you find the right official website for a government service in India. Pick a state or union territory on the map, or search by name or purpose, and open the official site directly.',
-  'It is an independent directory, not a government website. It does not take applications or payments.'
+const ABOUT_SECTIONS = [
+  { heading:'What this site is',
+    body:'BharatGaruda.com helps you find the right official website for a government service in India. It covers all 28 states and 8 union territories, plus national services under Pan-India. It is an independent directory, not a government website, and it does not take applications or payments.' },
+  { heading:'What you will find',
+    body:'Links are grouped into sections, so each state or union territory reads the same way. Sections appear where a link is available:', bullets:[
+    '<strong>Government websites:</strong> the main portal, the full list of departments, police and tourism.',
+    '<strong>Service portals:</strong> education, government jobs, electricity, agriculture, property registration, certificates, property tax, transport and toll-free numbers.',
+    '<strong>Pan-India:</strong> Aadhaar, passport and voter services, along with health, banking, income tax, employment, legal aid and more.'
+  ] },
+  { heading:'Using the map',
+    body:'Click or tap a state or union territory to see its links. Each link opens the official site in a new tab. Select the small picture on a link to read what that site is for.' },
+  { heading:'Searching',
+    body:'Type a name, purpose or web address in the search box to search every state and Pan-India together. Press Enter to add another word and narrow the results.' },
+  { heading:'Icons at the top of the map',
+    body:'Select the round arrow to show or hide them:', bullets:[
+    '<strong>Map view:</strong> switch between the illustrated 3D map and the interactive map.',
+    '<strong>Light or dark mode:</strong> change the colours. Your choice is remembered on your device.',
+    '<strong>State names:</strong> show or hide the names on the map.',
+    '<strong>Reset:</strong> go back to the nationwide view.'
+  ] }
 ];
 
 // The full privacy policy: this panel is its only home. The address /#privacy
@@ -2358,7 +2375,7 @@ function disclaimerHtml(){
   const cfg = DISCLAIMER_CONFIG || DISCLAIMER_FALLBACK;
   return sectionsHtml(cfg.sections);
 }
-// Shared by the Disclaimer and Privacy Policy panels.
+// Shared by the About, Disclaimer and Privacy Policy panels.
 function sectionsHtml(sections){
   return (sections || []).map(s => {
     const bodyLine = s.body ? `<br>\n  ${s.body}` : '';
@@ -2382,7 +2399,7 @@ function openInfoPanel(id, title, bodyHtml){
   try{ container.scrollIntoView({behavior:'smooth', block:'start'}); }catch(err){ /* not fatal if unsupported */ }
 }
 function openAboutPanel(){
-  openInfoPanel('about', 'About BharatGaruda', ABOUT_TEXT.map(p => `<p>${p}</p>`).join('\n'));
+  openInfoPanel('about', 'About BharatGaruda', sectionsHtml(ABOUT_SECTIONS));
 }
 function openPrivacyPanel(){
   openInfoPanel('privacy', 'Privacy Policy', privacyText());
