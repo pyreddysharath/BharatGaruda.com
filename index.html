@@ -1372,18 +1372,9 @@ const DISCLAIMER_FALLBACK = { sections: [
 let DISCLAIMER_CONFIG = DISCLAIMER_FALLBACK;
 
 // Wording of the About panel (the India-shaped footer icon).
-const ABOUT_SECTIONS = [
-  { heading:'What this site does',
-    body:'BharatGaruda.com helps you find the right official website for a government service in India. Pick a state or union territory on the map, or search by name or purpose, and open the official site directly.' },
-  { heading:'What you will find here', bullets:[
-    'All 28 states and 8 union territories, plus national services such as Aadhaar, passport and voter registration.',
-    'More than 470 links, grouped by need: police, electricity, property registration, education, tourism and more.',
-    '<a href="guides/">State guides</a> that explain land records, certificates, police reports and traffic challans step by step.'
-  ] },
-  { heading:'How links are checked',
-    body:'An automatic check looks for dead links every week, and changes are reviewed before they go live. If you spot a broken or missing link, tell us with the Feedback icon.' },
-  { heading:'What this site does not do',
-    body:'This is an independent directory, not a government website. It does not take applications or payments, and it never asks for Aadhaar, PAN or bank details.' }
+const ABOUT_TEXT = [
+  'BharatGaruda.com helps you find the right official website for a government service in India. Pick a state or union territory on the map, or search by name or purpose, and open the official site directly.',
+  'It is an independent directory, not a government website. It does not take applications or payments.'
 ];
 
 // The full privacy policy: this panel is its only home. The address /#privacy
@@ -2384,7 +2375,7 @@ function disclaimerHtml(){
   const cfg = DISCLAIMER_CONFIG || DISCLAIMER_FALLBACK;
   return sectionsHtml(cfg.sections);
 }
-// Shared by the Disclaimer and About panels.
+// Shared by the Disclaimer and Privacy Policy panels.
 function sectionsHtml(sections){
   return (sections || []).map(s => {
     const bodyLine = s.body ? `<br>\n  ${s.body}` : '';
@@ -2408,7 +2399,7 @@ function openInfoPanel(id, title, bodyHtml){
   try{ container.scrollIntoView({behavior:'smooth', block:'start'}); }catch(err){ /* not fatal if unsupported */ }
 }
 function openAboutPanel(){
-  openInfoPanel('about', 'About BharatGaruda', sectionsHtml(ABOUT_SECTIONS));
+  openInfoPanel('about', 'About BharatGaruda', ABOUT_TEXT.map(p => `<p>${p}</p>`).join('\n'));
 }
 function openPrivacyPanel(){
   openInfoPanel('privacy', 'Privacy Policy', privacyText());
