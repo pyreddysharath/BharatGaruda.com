@@ -131,10 +131,10 @@
     ],
     "Toll-Free Numbers": [
       {
-        "title": "AP Spandana (1902)",
-        "url": "https://spandana.ap.gov.in/",
-        "desc": "State-specific 24x7 toll-free grievance call center and portal covering all AP government departments and schemes.",
-        "image": "entities/Andhra Pradesh/icons/ap-spandana-1902.svg"
+        "title": "AP Grievances – PGRS (1100)",
+        "url": "https://pgrs.ap.gov.in/",
+        "desc": "Public Grievance Redressal System — file and track complaints about AP government departments and schemes. Toll-free 1100.",
+        "image": "entities/Andhra Pradesh/icons/ap-pgrs-1100.svg"
       }
     ]
   }
