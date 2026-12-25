@@ -1276,16 +1276,14 @@ body > #feedbackContainer:empty{display:none!important;}
 
 <!-- ============================================================
   COOKIE NOTICE (lightweight)
-  Shown only to visitors detected as being in the US, UK, or India,
-  and only until they make a choice. A slim, non-blocking strip
-  rather than a full banner — it doesn't cover content and can be
-  dismissed with a single click. Ad loading (loadAdsenseScript, near
-  the bottom of the script) only runs after "Accept" for these
-  regions; everywhere else ads load directly. See
-  REGIONS_REQUIRING_CONSENT in the script.
+  Shown to every visitor until they make a choice. A slim,
+  non-blocking strip rather than a full banner — it doesn't cover
+  content and can be dismissed with a single click. Ad loading
+  (loadAdsenseScript, near the bottom of the script) only runs after
+  "Accept".
 ============================================================ -->
 <div id="cookieNotice" class="cookie-notice-slim" role="dialog" aria-live="polite" aria-label="Cookie notice">
-  <span id="cookieNoticeText">This site uses cookies to show ads and improve your experience. <a href="config/privacy.html">Privacy Policy</a></span>
+  <span id="cookieNoticeText">This site uses cookies to show ads and improve your experience. <a href="#privacy">Privacy Policy</a></span>
   <span class="cookie-notice-actions">
     <a href="#" id="cookieDecline">Decline</a>
     <button id="cookieAccept">Accept</button>
@@ -1388,15 +1386,25 @@ const ABOUT_SECTIONS = [
     body:'This is an independent directory, not a government website. It does not take applications or payments, and it never asks for Aadhaar, PAN or bank details.' }
 ];
 
-const PRIVACY_FALLBACK = {
-  paragraphs: [
-    'There are no accounts on this site. If you send feedback, your name, your message, the date and your browser and operating system are sent to us and stored in a Google Sheet. A copy also stays in this browser via <code>localStorage</code>, along with your theme and cookie choices.',
-    'If you accept cookies, this site loads <strong>Google AdSense</strong> to show ads, which may set cookies for ad personalisation. You can review or change your Google ad settings at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.',
-    "Links to official government websites are covered by those sites' own privacy policies, not this one."
-  ],
-  readMoreLabel: 'Read the full Privacy Policy →',
-  readMoreUrl: 'config/privacy.html'
-};
+// The full privacy policy: this panel is its only home. The address /#privacy
+// opens it directly (used by the cookie notice and the guide pages).
+const PRIVACY_FALLBACK = { updated:'25 December 2026', sections: [
+  { heading:'1. Information we collect directly', body:'This is a static site with no user accounts and no database of its own. The only personal details we receive are the ones you choose to send through the Feedback form.', bullets:[
+    '<strong>Feedback form:</strong> we receive the name you enter, your message, the date and time, and your browser and operating system. It is sent to a Google Sheet that we use to read and act on feedback. Please don\'t include Aadhaar numbers, bank details or other sensitive information.',
+    '<strong>Stored in your browser:</strong> your cookie choice, your light or dark theme and a copy of any feedback you sent are saved on your device via <code>localStorage</code>. Clearing this site\'s data in your browser removes them.'
+  ] },
+  { heading:'2. Cookies and advertising', body:'If you accept cookies, we load <strong>Google AdSense</strong> to display ads. AdSense may set cookies on your device to serve and measure ads, including personalised ads based on your browsing activity, depending on your Google ad settings.', bullets:[
+    'We don\'t control what AdSense/Google does with this data beyond what\'s described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google\'s Partner Sites policy</a>.',
+    'You can review or change your Google ad personalisation settings at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.',
+    'If you decline cookies, the ad script is not loaded and no advertising cookies are set. The site\'s content and links work normally.',
+    'You can change your choice at any time with the Cookies icon in the footer.'
+  ] },
+  { heading:'3. Links to external government websites', body:'This site links to official Indian central and state government websites (e.g. UIDAI, Passport Seva, state government portals). Once you leave through one of these links, that website\'s own privacy policy applies. We have no control over, and no visibility into, how those sites handle your data.' },
+  { heading:'4. Your rights (GDPR / UK GDPR)', body:'If you\'re in the UK or EU, you have rights including the right to access, correct or delete personal data held about you, and to withdraw consent at any time. The only personal data we hold is feedback you sent us (see Section 1). For ad-related cookies, use Google\'s settings page linked in Section 2. To ask about or delete your feedback, contact us as described in Section 7.' },
+  { heading:'5. Children\'s privacy', body:'This is a general-audience reference site and isn\'t directed at children. We don\'t knowingly collect personal information from children.' },
+  { heading:'6. Changes to this policy', body:'We may update this policy as the site changes, for example if we add analytics or a different ad network. The "Last updated" date will reflect the latest revision.' },
+  { heading:'7. Contact', body:'Send questions about this policy, or a request to delete feedback you sent, through the Feedback icon in the footer. For a deletion request, include the name and approximate date you used.' }
+] };
 let PRIVACY_CONFIG = PRIVACY_FALLBACK;
 
 const COOKIES_PANEL_FALLBACK = { paragraphs: [
@@ -1408,7 +1416,7 @@ let COOKIES_PANEL_CONFIG = COOKIES_PANEL_FALLBACK;
 const FEEDBACK_TEXT_FALLBACK = { intro: 'Have a suggestion, spotted a broken link, or just want to say hello? Leave a note below.' };
 let FEEDBACK_TEXT_CONFIG = FEEDBACK_TEXT_FALLBACK;
 
-const COOKIE_BANNER_FALLBACK = { text: 'This site uses cookies to show ads and improve your experience. <a href="config/privacy.html">Privacy Policy</a>' };
+const COOKIE_BANNER_FALLBACK = { text: 'This site uses cookies to show ads and improve your experience. <a href="#privacy">Privacy Policy</a>' };
 let COOKIE_BANNER_CONFIG = COOKIE_BANNER_FALLBACK;
 
 async function fetchJsonCached(url){
@@ -1511,7 +1519,7 @@ async function loadAllData(){
 
   try{
     const loaded = await privacyPromise;
-    if(loaded && Array.isArray(loaded.paragraphs) && loaded.paragraphs.length) PRIVACY_CONFIG = loaded;
+    if(loaded && Array.isArray(loaded.sections) && loaded.sections.length) PRIVACY_CONFIG = loaded;
   }catch(err){
     console.error('Failed to load config/PrivacyPolicy.json — using the built-in fallback text.', err);
   }
@@ -2150,10 +2158,6 @@ function siteCardHtml(site, accent){
 const CONSENT_KEY = 'cookieConsent'; // stored value: 'accepted' | 'declined'
 const ADSENSE_CLIENT_ID = 'ca-pub-1251018920617954'; // real publisher ID, now used only by the consent-gated loadAdsenseScript() below
 
-// Only these regions are shown the notice before ads load.
-// Extend this list (e.g. add EU country codes) if you want broader coverage.
-const REGIONS_REQUIRING_CONSENT = ['US', 'GB', 'IN']; // IN: India's DPDP Act, 2023 makes consent the primary basis for processing personal data (including cookies) — added since this site's whole audience is Indian
-
 const cookieNotice = document.getElementById('cookieNotice');
 function showCookieNotice(){ cookieNotice.classList.add('show'); }
 function hideCookieNotice(){ cookieNotice.classList.remove('show'); }
@@ -2173,34 +2177,12 @@ function loadAdsenseScript(){
   document.head.appendChild(s);
 }
 
-// ---- Geo-IP lookup (free, no API key) ----
-// Determines the visitor's country so the notice only interrupts
-// UK/US visitors. If the lookup fails (network error, ad-blocker,
-// offline, etc.) we fail safe and show the notice anyway rather than
-// silently loading ads with no consent step.
-async function detectCountryCode(){
-  try{
-    const res = await fetch('https://ipapi.co/json/', {cache: 'no-store'});
-    if(!res.ok) throw new Error('geo lookup failed');
-    const data = await res.json();
-    return (data && data.country_code) ? data.country_code.toUpperCase() : null;
-  }catch(e){
-    return null; // treated as "unknown" — safe fallback below
-  }
-}
-
-async function initCookieConsent(){
+// Ads load only after the visitor accepts, wherever they are. There is
+// no country lookup, so nothing about the visitor is sent anywhere first.
+function initCookieConsent(){
   const stored = localStorage.getItem(CONSENT_KEY);
-  if(stored === 'accepted'){ loadAdsenseScript(); return; }
-  if(stored === 'declined'){ return; }
-
-  // No stored choice yet — check region before deciding whether to ask.
-  const cc = await detectCountryCode();
-  if(cc === null || REGIONS_REQUIRING_CONSENT.includes(cc)){
-    showCookieNotice(); // UK/US, or couldn't tell — ask first
-  } else {
-    loadAdsenseScript(); // outside the gated regions — load directly
-  }
+  if(stored === 'accepted') loadAdsenseScript();
+  else if(stored !== 'declined') showCookieNotice();
 }
 initCookieConsent();
 
@@ -2392,11 +2374,7 @@ function openFeedbackForm(){
 // failed — edit the wording in those JSON files, not here.
 function privacyText(){
   const cfg = PRIVACY_CONFIG || PRIVACY_FALLBACK;
-  const paras = (cfg.paragraphs || []).map(p => `<p>${p}</p>`).join('\n');
-  const readMore = cfg.readMoreUrl
-    ? `<p><a href="${cfg.readMoreUrl}" target="_blank" rel="noopener">${cfg.readMoreLabel || 'Read the full Privacy Policy →'}</a></p>`
-    : '';
-  return paras + readMore;
+  return (cfg.updated ? `<p>Last updated: ${cfg.updated}</p>` : '') + sectionsHtml(cfg.sections);
 }
 function cookiesPanelText(){
   const cfg = COOKIES_PANEL_CONFIG || COOKIES_PANEL_FALLBACK;
@@ -2535,6 +2513,16 @@ document.getElementById('privacyLink').addEventListener('click', (e)=>{
   e.preventDefault();
   openPrivacyPanel();
 });
+// #privacy links (cookie notice, guide pages) open the same panel.
+function showPrivacyPanel(){
+  if(!document.querySelector('#feedbackContainer [data-panel="privacy"]')) openPrivacyPanel();
+}
+document.addEventListener('click', (e)=>{
+  if(!e.target.closest('a[href="#privacy"]')) return;
+  e.preventDefault();
+  showPrivacyPanel();
+});
+if(location.hash === '#privacy') showPrivacyPanel();
 document.getElementById('cookiesLink').addEventListener('click', (e)=>{
   e.preventDefault();
   openCookiesPanel();
