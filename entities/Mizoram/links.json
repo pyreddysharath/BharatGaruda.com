@@ -23,6 +23,350 @@
         "desc": "Hill-ridge trekking and festival travel information.",
         "image": "entities/Mizoram/icons/mizoram-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Administrative Training Institute (ATI), Mizoram",
+        "url": "https://ati.mizoram.gov.in/",
+        "desc": "Official site of Administrative Training Institute (ATI), Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/administrative-training-institute-ati-mizoram.svg"
+      },
+      {
+        "title": "Animal Husbandry and Veterinary Department, Mizoram",
+        "url": "https://ahvety.mizoram.gov.in/",
+        "desc": "Official site of Animal Husbandry and Veterinary Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/animal-husbandry-and-veterinary-department-mizoram.svg"
+      },
+      {
+        "title": "Anti Corruption Bureau, Mizoram",
+        "url": "https://acb.mizoram.gov.in/",
+        "desc": "Official site of Anti Corruption Bureau, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/anti-corruption-bureau-mizoram.svg"
+      },
+      {
+        "title": "Art and Culture Department, Mizoram",
+        "url": "https://mizoculture.mizoram.gov.in/",
+        "desc": "Official site of Art and Culture Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/art-and-culture-department-mizoram.svg"
+      },
+      {
+        "title": "Co-operation Department, Mizoram",
+        "url": "https://coop.mizoram.gov.in/",
+        "desc": "Official site of Co-operation Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/co-operation-department-mizoram.svg"
+      },
+      {
+        "title": "Commerce and Industries Department, Mizoram",
+        "url": "https://industries.mizoram.gov.in/",
+        "desc": "Official site of Commerce and Industries Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/commerce-and-industries-department-mizoram.svg"
+      },
+      {
+        "title": "Digital Forensic Virtual Classroom",
+        "url": "https://nielitcyberforensics.in/",
+        "desc": "Official site of Digital Forensic Virtual Classroom, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/digital-forensic-virtual-classroom.svg"
+      },
+      {
+        "title": "Directorate of Agriculture (Research and Education), Mizoram",
+        "url": "https://agriculture.mizoram.gov.in/",
+        "desc": "Official site of Directorate of Agriculture (Research and Education), Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/directorate-of-agriculture-research-and-education-mizoram.svg"
+      },
+      {
+        "title": "Directorate Of Geology & Mining, Mizoram",
+        "url": "https://dgmr.mizoram.gov.in/",
+        "desc": "Official site of Directorate Of Geology & Mining, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/directorate-of-geology-and-mining-mizoram.svg"
+      },
+      {
+        "title": "Directorate of State Council of Educational Research and Training, Mizoram",
+        "url": "https://scert.mizoram.gov.in/",
+        "desc": "Official site of Directorate of State Council of Educational Research and Training, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/directorate-of-state-council-of-educational-research-and-training-mizoram.svg"
+      },
+      {
+        "title": "Disaster management and Rehabilitation Department, Mizoram",
+        "url": "https://dmr.mizoram.gov.in/",
+        "desc": "Official site of Disaster management and Rehabilitation Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/disaster-management-and-rehabilitation-department-mizoram.svg"
+      },
+      {
+        "title": "District Council Affairs Department, Mizoram",
+        "url": "https://dcma.mizoram.gov.in/",
+        "desc": "Official site of District Council Affairs Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/district-council-affairs-department-mizoram.svg"
+      },
+      {
+        "title": "e-Tender, Mizoram",
+        "url": "https://tender.mizoram.gov.in/",
+        "desc": "Official site of e-Tender, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/e-tender-mizoram.svg"
+      },
+      {
+        "title": "Economics and Statistics Department, Mizoram",
+        "url": "https://des.mizoram.gov.in/",
+        "desc": "Official site of Economics and Statistics Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/economics-and-statistics-department-mizoram.svg"
+      },
+      {
+        "title": "Environment, Forests & Climate Change Department, Mizoram",
+        "url": "https://forest.mizoram.gov.in/",
+        "desc": "Official site of Environment, Forests & Climate Change Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/environment-forests-and-climate-change-department-mizoram.svg"
+      },
+      {
+        "title": "eProcurement System, Mizoram",
+        "url": "https://mizoramtenders.gov.in/",
+        "desc": "Official site of eProcurement System, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/eprocurement-system-mizoram.svg"
+      },
+      {
+        "title": "Excise and Narcotic Department, Mizoram",
+        "url": "https://excise.mizoram.gov.in/",
+        "desc": "Official site of Excise and Narcotic Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/excise-and-narcotic-department-mizoram.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Mizoram",
+        "url": "https://finance.mizoram.gov.in/",
+        "desc": "Official site of Finance Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/finance-department-mizoram.svg"
+      },
+      {
+        "title": "Fisheries Department, Mizoram",
+        "url": "https://fisheries.mizoram.gov.in/",
+        "desc": "Official site of Fisheries Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/fisheries-department-mizoram.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Affairs Department, Mizoram",
+        "url": "https://fcsca.mizoram.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Affairs Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/food-civil-supplies-and-consumer-affairs-department-mizoram.svg"
+      },
+      {
+        "title": "Forensic Science Laboratory, Mizoram",
+        "url": "https://forensic.mizoram.gov.in/",
+        "desc": "Official site of Forensic Science Laboratory, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/forensic-science-laboratory-mizoram.svg"
+      },
+      {
+        "title": "General Administration Department, Mizoram",
+        "url": "https://gad.mizoram.gov.in/",
+        "desc": "Official site of General Administration Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/general-administration-department-mizoram.svg"
+      },
+      {
+        "title": "Government Aizawl North College, Mizoram",
+        "url": "https://ganc.mizoram.gov.in/",
+        "desc": "Official site of Government Aizawl North College, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/government-aizawl-north-college-mizoram.svg"
+      },
+      {
+        "title": "Govt. Hrangbana College, Mizoram",
+        "url": "https://ghbc.edu.in/",
+        "desc": "Official site of Govt. Hrangbana College, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/govt-hrangbana-college-mizoram.svg"
+      },
+      {
+        "title": "Health and Family Welfare Department, Mizoram",
+        "url": "https://health.mizoram.gov.in/",
+        "desc": "Official site of Health and Family Welfare Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/health-and-family-welfare-department-mizoram.svg"
+      },
+      {
+        "title": "Higher and Technical Education Department, Mizoram",
+        "url": "https://dhte.mizoram.gov.in/",
+        "desc": "Official site of Higher and Technical Education Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/higher-and-technical-education-department-mizoram.svg"
+      },
+      {
+        "title": "Home Department, Mizoram",
+        "url": "https://home.mizoram.gov.in/",
+        "desc": "Official site of Home Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/home-department-mizoram.svg"
+      },
+      {
+        "title": "Horticulture Department, Mizoram",
+        "url": "https://horticulture.mizoram.gov.in/",
+        "desc": "Official site of Horticulture Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/horticulture-department-mizoram.svg"
+      },
+      {
+        "title": "Information and Public Relations Department, Mizoram",
+        "url": "https://dipr.mizoram.gov.in/",
+        "desc": "Official site of Information and Public Relations Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/information-and-public-relations-department-mizoram.svg"
+      },
+      {
+        "title": "Institutional Finance and State Lottery, Mizoram",
+        "url": "https://ifsl.mizoram.gov.in/",
+        "desc": "Official site of Institutional Finance and State Lottery, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/institutional-finance-and-state-lottery-mizoram.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Irrigation & Water Resources Department, Mizoram",
+        "url": "https://irrigation.mizoram.gov.in/",
+        "desc": "Official site of Irrigation & Water Resources Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/irrigation-and-water-resources-department-mizoram.svg"
+      },
+      {
+        "title": "KVK Lawngtlai, Mizoram",
+        "url": "https://kvklawngtlai.mizoram.gov.in/",
+        "desc": "Official site of KVK Lawngtlai, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/kvk-lawngtlai-mizoram.svg"
+      },
+      {
+        "title": "KVK Serchhip, Mizoram",
+        "url": "https://kvkserchhip.mizoram.gov.in/",
+        "desc": "Official site of KVK Serchhip, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/kvk-serchhip-mizoram.svg"
+      },
+      {
+        "title": "Labour, Employment, Skill Development and Entrepreneurship Department, Mizoram",
+        "url": "https://lesde.mizoram.gov.in/",
+        "desc": "Official site of Labour, Employment, Skill Development and Entrepreneurship Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/labour-employment-skill-development-and-entrepreneurship-department-mizoram.svg"
+      },
+      {
+        "title": "Land Resources, Soil and Water Conservation Department, Mizoram",
+        "url": "https://soil.mizoram.gov.in/",
+        "desc": "Official site of Land Resources, Soil and Water Conservation Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/land-resources-soil-and-water-conservation-department-mizoram.svg"
+      },
+      {
+        "title": "Land Revenue and Settlement Department, Mizoram",
+        "url": "https://landrevenue.mizoram.gov.in/",
+        "desc": "Official site of Land Revenue and Settlement Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/land-revenue-and-settlement-department-mizoram.svg"
+      },
+      {
+        "title": "Law and Judicial Department, Mizoram",
+        "url": "https://landj.mizoram.gov.in/",
+        "desc": "Official site of Law and Judicial Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/law-and-judicial-department-mizoram.svg"
+      },
+      {
+        "title": "Legal Metrology, Mizoram",
+        "url": "https://metrology.mizoram.gov.in/",
+        "desc": "Official site of Legal Metrology, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/legal-metrology-mizoram.svg"
+      },
+      {
+        "title": "Local Administration Department, Mizoram",
+        "url": "https://lad.mizoram.gov.in/",
+        "desc": "Official site of Local Administration Department, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/local-administration-department-mizoram.svg"
+      },
+      {
+        "title": "mCOVID-19 Dashboard, Advisories & Updates, Mizoram",
+        "url": "https://mcovid19.mizoram.gov.in/",
+        "desc": "Official site of mCOVID-19 Dashboard, Advisories & Updates, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/mcovid-19-dashboard-advisories-and-updates-mizoram.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Mizoram Food And Allied Industries Corporation Limited (MIFCO), Mizoram",
+        "url": "https://mifco.mizoram.gov.in/",
+        "desc": "Official site of Mizoram Food And Allied Industries Corporation Limited (MIFCO), Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/mizoram-food-and-allied-industries-corporation-limited-mifco-mizoram.svg"
+      },
+      {
+        "title": "Mizoram House - New Delhi, Mizoram",
+        "url": "https://mizoramhouse.nic.in/",
+        "desc": "Official site of Mizoram House - New Delhi, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/mizoram-house-new-delhi-mizoram.svg"
+      },
+      {
+        "title": "Mizoram State Sports Council",
+        "url": "https://sportscouncil.mizoram.gov.in/",
+        "desc": "Official site of Mizoram State Sports Council, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/mizoram-state-sports-council.svg"
+      },
+      {
+        "title": "Mizoram State Tobacco Control Society",
+        "url": "https://tobaccocontrol.mizoram.gov.in/",
+        "desc": "Official site of Mizoram State Tobacco Control Society, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/mizoram-state-tobacco-control-society.svg"
+      },
+      {
+        "title": "MyGov Mizoram",
+        "url": "https://mizoram.mygov.in/",
+        "desc": "Official site of MyGov Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/mygov-mizoram.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/passport-seva.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Sarva Shiksha Abhiyan (SSA), Mizoram",
+        "url": "https://schooleducation.mizoram.gov.in/page/ssa",
+        "desc": "Official site of Sarva Shiksha Abhiyan (SSA), Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/sarva-shiksha-abhiyan-ssa-mizoram.svg"
+      },
+      {
+        "title": "State Institute of Rural Development & Panchayati Raj (SIRD & PR), Mizoram",
+        "url": "https://sirdpr.mizoram.gov.in/",
+        "desc": "Official site of State Institute of Rural Development & Panchayati Raj (SIRD & PR), Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/state-institute-of-rural-development-and-panchayati-raj-sird-and-pr-mizoram.svg"
+      },
+      {
+        "title": "State Load Despatch Centre (SLDC), Mizoram",
+        "url": "https://sldc.mizoram.gov.in/",
+        "desc": "Official site of State Load Despatch Centre (SLDC), Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/state-load-despatch-centre-sldc-mizoram.svg"
+      },
+      {
+        "title": "Training Calendar of the Administrative Training Institute, Mizoram",
+        "url": "https://ati.mizoram.gov.in/page/training-calendar-2020-2021",
+        "desc": "Official site of Training Calendar of the Administrative Training Institute, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/training-calendar-of-the-administrative-training-institute-mizoram.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      },
+      {
+        "title": "Women's Polytechnic Aizawl, Mizoram",
+        "url": "https://womenspolytechnicaizawl.edu.in/",
+        "desc": "Official site of Women's Polytechnic Aizawl, Mizoram, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Mizoram/icons/women-s-polytechnic-aizawl-mizoram.svg"
+      }
     ]
   },
   "stateServices": {

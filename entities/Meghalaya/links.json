@@ -23,6 +23,506 @@
         "desc": "Root bridges, waterfalls and cave-trek information.",
         "image": "entities/Meghalaya/icons/meghalaya-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Administrative Training Institute, Meghalaya",
+        "url": "https://mati.gov.in/",
+        "desc": "Official site of Administrative Training Institute, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/administrative-training-institute-meghalaya.svg"
+      },
+      {
+        "title": "Agriculture and Family Welfare Department, Meghalaya",
+        "url": "https://megagriculture.gov.in/",
+        "desc": "Official site of Agriculture and Family Welfare Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/agriculture-and-family-welfare-department-meghalaya.svg"
+      },
+      {
+        "title": "Amlarem Civil Sub-Division, Meghalaya",
+        "url": "https://amlarem.gov.in/",
+        "desc": "Official site of Amlarem Civil Sub-Division, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/amlarem-civil-sub-division-meghalaya.svg"
+      },
+      {
+        "title": "Animal Husbandry and Veterinary Department, Meghalaya",
+        "url": "https://megahvt.gov.in/",
+        "desc": "Official site of Animal Husbandry and Veterinary Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/animal-husbandry-and-veterinary-department-meghalaya.svg"
+      },
+      {
+        "title": "Arts and Culture Department, Meghalaya",
+        "url": "https://megartsculture.gov.in/",
+        "desc": "Official site of Arts and Culture Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/arts-and-culture-department-meghalaya.svg"
+      },
+      {
+        "title": "Border Areas Development Department, Meghalaya",
+        "url": "https://megbad.gov.in/",
+        "desc": "Official site of Border Areas Development Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/border-areas-development-department-meghalaya.svg"
+      },
+      {
+        "title": "Co-operation Department, Meghalaya",
+        "url": "https://megcooperation.gov.in/",
+        "desc": "Official site of Co-operation Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/co-operation-department-meghalaya.svg"
+      },
+      {
+        "title": "Commerce and Industries Department, Meghalaya",
+        "url": "https://megindustry.gov.in/",
+        "desc": "Official site of Commerce and Industries Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/commerce-and-industries-department-meghalaya.svg"
+      },
+      {
+        "title": "Community and Rural Development Department, Meghalaya",
+        "url": "https://megcnrd.gov.in/",
+        "desc": "Official site of Community and Rural Development Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/community-and-rural-development-department-meghalaya.svg"
+      },
+      {
+        "title": "Crop Pests & Diseases Surveillance and Advisory Portal (CROPSAP), Meghalaya",
+        "url": "https://cropsap.megfarmer.gov.in/",
+        "desc": "Official site of Crop Pests & Diseases Surveillance and Advisory Portal (CROPSAP), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/crop-pests-and-diseases-surveillance-and-advisory-portal-cropsap-meghalaya.svg"
+      },
+      {
+        "title": "Department of Management, North Eastern Hill University, Tura Campus, Meghalaya",
+        "url": "https://nehumba.nic.in/",
+        "desc": "Official site of Department of Management, North Eastern Hill University, Tura Campus, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/department-of-management-north-eastern-hill-university-tura-campus-meghalaya.svg"
+      },
+      {
+        "title": "Direct Benefit Transfer, Meghalaya",
+        "url": "https://megdbt.gov.in/",
+        "desc": "Official site of Direct Benefit Transfer, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/direct-benefit-transfer-meghalaya.svg"
+      },
+      {
+        "title": "Directorate of Civil Defence & Home Guards, Meghalaya",
+        "url": "https://meghomeguards.gov.in/",
+        "desc": "Official site of Directorate of Civil Defence & Home Guards, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/directorate-of-civil-defence-and-home-guards-meghalaya.svg"
+      },
+      {
+        "title": "Directorate of Excise, Meghalaya",
+        "url": "https://stateexcise.meghalaya.gov.in/",
+        "desc": "Official site of Directorate of Excise, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/directorate-of-excise-meghalaya.svg"
+      },
+      {
+        "title": "District Council Affairs Department, Meghalaya",
+        "url": "https://megdca.gov.in/",
+        "desc": "Official site of District Council Affairs Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/district-council-affairs-department-meghalaya.svg"
+      },
+      {
+        "title": "District Institute of Education and Training, Baghmara, Meghalaya",
+        "url": "https://dietbaghmara.gov.in/",
+        "desc": "Official site of District Institute of Education and Training, Baghmara, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/district-institute-of-education-and-training-baghmara-meghalaya.svg"
+      },
+      {
+        "title": "District Institute of Education and Training, Cherrapunjee, Meghalaya",
+        "url": "https://dietsohra.gov.in/",
+        "desc": "Official site of District Institute of Education and Training, Cherrapunjee, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/district-institute-of-education-and-training-cherrapunjee-meghalaya.svg"
+      },
+      {
+        "title": "District Institute of Education and Training, Nongpoh, Meghalaya",
+        "url": "https://dietnongpoh.gov.in/",
+        "desc": "Official site of District Institute of Education and Training, Nongpoh, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/district-institute-of-education-and-training-nongpoh-meghalaya.svg"
+      },
+      {
+        "title": "District Institute of Education and Training, Nongstoin, Meghalaya",
+        "url": "https://dietnongstoin.gov.in/",
+        "desc": "Official site of District Institute of Education and Training, Nongstoin, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/district-institute-of-education-and-training-nongstoin-meghalaya.svg"
+      },
+      {
+        "title": "e-District Services, Meghalaya",
+        "url": "https://megedistrict.gov.in/",
+        "desc": "Official site of e-District Services, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/e-district-services-meghalaya.svg"
+      },
+      {
+        "title": "East Khasi Hills District Police, Shillong, Meghalaya",
+        "url": "https://shillongpolice.gov.in/",
+        "desc": "Official site of East Khasi Hills District Police, Shillong, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/east-khasi-hills-district-police-shillong-meghalaya.svg"
+      },
+      {
+        "title": "Education Department, Meghalaya",
+        "url": "https://megeducation.gov.in/",
+        "desc": "Official site of Education Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/education-department-meghalaya.svg"
+      },
+      {
+        "title": "eHRMS - Online Human Resource Management System, Meghalaya",
+        "url": "https://ehrms.meghalaya.gov.in/",
+        "desc": "Official site of eHRMS - Online Human Resource Management System, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/ehrms-online-human-resource-management-system-meghalaya.svg"
+      },
+      {
+        "title": "eProcurement System, Meghalaya",
+        "url": "https://meghalayatenders.gov.in/",
+        "desc": "Official site of eProcurement System, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/eprocurement-system-meghalaya.svg"
+      },
+      {
+        "title": "Examination Results - Meghalaya Board of School Education, Meghalaya",
+        "url": "https://megresults.nic.in/",
+        "desc": "Official site of Examination Results - Meghalaya Board of School Education, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/examination-results-meghalaya-board-of-school-education-meghalaya.svg"
+      },
+      {
+        "title": "Excise Department, Meghalaya",
+        "url": "https://excise.meghalaya.gov.in/",
+        "desc": "Official site of Excise Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/excise-department-meghalaya.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Meghalaya",
+        "url": "https://megfinance.gov.in/",
+        "desc": "Official site of Finance Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/finance-department-meghalaya.svg"
+      },
+      {
+        "title": "Fire & Emergency Service, Meghalaya",
+        "url": "https://megfireservice.gov.in/",
+        "desc": "Official site of Fire & Emergency Service, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/fire-and-emergency-service-meghalaya.svg"
+      },
+      {
+        "title": "Fisheries Department, Meghalaya",
+        "url": "https://fisheries.meghalaya.gov.in/",
+        "desc": "Official site of Fisheries Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/fisheries-department-meghalaya.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Affairs Department, Meghalaya",
+        "url": "https://megfcsca.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Affairs Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/food-civil-supplies-and-consumer-affairs-department-meghalaya.svg"
+      },
+      {
+        "title": "Forests and Environment Department, Meghalaya",
+        "url": "https://megforest.gov.in/",
+        "desc": "Official site of Forests and Environment Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/forests-and-environment-department-meghalaya.svg"
+      },
+      {
+        "title": "General Administration Department, Meghalaya",
+        "url": "https://gad.meghalaya.gov.in/",
+        "desc": "Official site of General Administration Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/general-administration-department-meghalaya.svg"
+      },
+      {
+        "title": "Health and Family Welfare Department, Meghalaya",
+        "url": "https://meghealth.gov.in/",
+        "desc": "Official site of Health and Family Welfare Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/health-and-family-welfare-department-meghalaya.svg"
+      },
+      {
+        "title": "Home (Police) Department, Meghalaya",
+        "url": "https://megpolice.gov.in/",
+        "desc": "Official site of Home (Police) Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/home-police-department-meghalaya.svg"
+      },
+      {
+        "title": "Home (Political) Department, Meghalaya",
+        "url": "https://homepolitical.meghalaya.gov.in/",
+        "desc": "Official site of Home (Political) Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/home-political-department-meghalaya.svg"
+      },
+      {
+        "title": "Housing Department, Meghalaya",
+        "url": "https://meghousing.gov.in/",
+        "desc": "Official site of Housing Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/housing-department-meghalaya.svg"
+      },
+      {
+        "title": "Information and Public Relations Department, Meghalaya",
+        "url": "https://megipr.gov.in/",
+        "desc": "Official site of Information and Public Relations Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/information-and-public-relations-department-meghalaya.svg"
+      },
+      {
+        "title": "Information Technology & Communication Department, Meghalaya",
+        "url": "https://ditmeghalaya.gov.in/",
+        "desc": "Official site of Information Technology & Communication Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/information-technology-and-communication-department-meghalaya.svg"
+      },
+      {
+        "title": "Inspectorate of Electricity, Meghalaya",
+        "url": "https://iel.meghalaya.gov.in/",
+        "desc": "Official site of Inspectorate of Electricity, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/inspectorate-of-electricity-meghalaya.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Invest in Meghalaya, Government of Meghalaya",
+        "url": "https://investmeghalaya.gov.in/",
+        "desc": "Official site of Invest in Meghalaya, Government of Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/invest-in-meghalaya-government-of-meghalaya.svg"
+      },
+      {
+        "title": "Khasi Hills Autonomous District Council (KHADC), Meghalaya",
+        "url": "https://khadc.nic.in/",
+        "desc": "Official site of Khasi Hills Autonomous District Council (KHADC), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/khasi-hills-autonomous-district-council-khadc-meghalaya.svg"
+      },
+      {
+        "title": "Labour and Employment Department, Meghalaya",
+        "url": "https://dectmeg.nic.in/",
+        "desc": "Official site of Labour and Employment Department, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/labour-and-employment-department-meghalaya.svg"
+      },
+      {
+        "title": "Martin Luther Christian University, (MICU), Shillong, Meghalaya",
+        "url": "https://www.mlcuniv.in/",
+        "desc": "Official site of Martin Luther Christian University, (MICU), Shillong, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/martin-luther-christian-university-micu-shillong-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya Basin Development Authority (MBDA), Meghalaya",
+        "url": "https://mbda.gov.in/",
+        "desc": "Official site of Meghalaya Basin Development Authority (MBDA), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-basin-development-authority-mbda-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya Energy Corporation Limited (MeECL), Meghalaya",
+        "url": "https://meecl.meghalaya.gov.in/",
+        "desc": "Official site of Meghalaya Energy Corporation Limited (MeECL), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-energy-corporation-limited-meecl-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya Farmer Portal",
+        "url": "https://www.megfarmer.gov.in/",
+        "desc": "Official site of Meghalaya Farmer Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-farmer-portal.svg"
+      },
+      {
+        "title": "Meghalaya Investment Promotion Authority (MIPA)",
+        "url": "https://invest.meghalaya.gov.in/",
+        "desc": "Official site of Meghalaya Investment Promotion Authority (MIPA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-investment-promotion-authority-mipa.svg"
+      },
+      {
+        "title": "Meghalaya New and Renewable Energy Development Agency, Meghalaya",
+        "url": "https://mnreda.gov.in/",
+        "desc": "Official site of Meghalaya New and Renewable Energy Development Agency, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-new-and-renewable-energy-development-agency-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya Private Universities Regulatory Board",
+        "url": "https://mpurb.megeducation.gov.in/",
+        "desc": "Official site of Meghalaya Private Universities Regulatory Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-private-universities-regulatory-board.svg"
+      },
+      {
+        "title": "Meghalaya Sign-Lex Portal",
+        "url": "https://meghability.megscpwd.gov.in/megsignlex",
+        "desc": "Official site of Meghalaya Sign-Lex Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-sign-lex-portal.svg"
+      },
+      {
+        "title": "Meghalaya State Agricultural Marketing Board, Meghalaya",
+        "url": "https://megamb.gov.in/",
+        "desc": "Official site of Meghalaya State Agricultural Marketing Board, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-agricultural-marketing-board-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya State Commission for Protection of Child Rights, Meghalaya",
+        "url": "https://megscpcr.gov.in/",
+        "desc": "Official site of Meghalaya State Commission for Protection of Child Rights, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-commission-for-protection-of-child-rights-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya State Designated Agency, Meghalaya",
+        "url": "https://msda.nic.in/",
+        "desc": "Official site of Meghalaya State Designated Agency, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-designated-agency-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya State Electricity Regulatory Commission (MSERC), Meghalaya",
+        "url": "https://mserc.gov.in/",
+        "desc": "Official site of Meghalaya State Electricity Regulatory Commission (MSERC), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-electricity-regulatory-commission-mserc-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya State Higher Education Council",
+        "url": "https://mshec.megeducation.gov.in/",
+        "desc": "Official site of Meghalaya State Higher Education Council, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-higher-education-council.svg"
+      },
+      {
+        "title": "Meghalaya State Planning Board, Meghalaya",
+        "url": "https://megspb.gov.in/",
+        "desc": "Official site of Meghalaya State Planning Board, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-planning-board-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya State Pollution Control Board (MSPCB), Meghalaya",
+        "url": "https://megspcb.gov.in/",
+        "desc": "Official site of Meghalaya State Pollution Control Board (MSPCB), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-pollution-control-board-mspcb-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya State Public Services Delivery Commission (MSPSDC), Meghalaya",
+        "url": "https://mspsdc.meghalaya.gov.in/",
+        "desc": "Official site of Meghalaya State Public Services Delivery Commission (MSPSDC), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-public-services-delivery-commission-mspsdc-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya State Rural Livelihoods Society, Meghalaya",
+        "url": "https://msrls.nic.in/",
+        "desc": "Official site of Meghalaya State Rural Livelihoods Society, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-state-rural-livelihoods-society-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya Tourism Development Corporation Limited (MTDC Ltd.), Meghalaya",
+        "url": "https://mtdcmeghalaya.in/",
+        "desc": "Official site of Meghalaya Tourism Development Corporation Limited (MTDC Ltd.), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-tourism-development-corporation-limited-mtdc-ltd-meghalaya.svg"
+      },
+      {
+        "title": "Meghalaya Urban Development Agency (MUDA), Meghalaya",
+        "url": "https://mudashillong.gov.in/",
+        "desc": "Official site of Meghalaya Urban Development Agency (MUDA), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalaya-urban-development-agency-muda-meghalaya.svg"
+      },
+      {
+        "title": "MeghalayaONE",
+        "url": "https://meghalayaone.gov.in/",
+        "desc": "Official site of MeghalayaONE, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/meghalayaone.svg"
+      },
+      {
+        "title": "Mid Day Meal Scheme, Directorate of School Education & Literacy, Meghalaya",
+        "url": "https://mdmsmeghalaya.gov.in/",
+        "desc": "Official site of Mid Day Meal Scheme, Directorate of School Education & Literacy, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/mid-day-meal-scheme-directorate-of-school-education-and-literacy-meghalaya.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "MyMeG Portal, Meghalaya",
+        "url": "https://mymeg.meghalaya.gov.in/",
+        "desc": "Official site of MyMeG Portal, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/mymeg-portal-meghalaya.svg"
+      },
+      {
+        "title": "National Food Security Program, Meghalaya",
+        "url": "https://megfeast.gov.in/",
+        "desc": "Official site of National Food Security Program, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/national-food-security-program-meghalaya.svg"
+      },
+      {
+        "title": "National Generic Document Registration System, Meghalaya",
+        "url": "https://ngdrs.meghalaya.gov.in/NGDRS_ML",
+        "desc": "Official site of National Generic Document Registration System, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/national-generic-document-registration-system-meghalaya.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "North Eastern Council, Utilization Certificate Portal",
+        "url": "https://necucportal.nic.in/",
+        "desc": "Official site of North Eastern Council, Utilization Certificate Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/north-eastern-council-utilization-certificate-portal.svg"
+      },
+      {
+        "title": "Office of the State Commissioner for Persons with Disabilities, Meghalaya",
+        "url": "https://megscpwd.gov.in/",
+        "desc": "Official site of Office of the State Commissioner for Persons with Disabilities, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/office-of-the-state-commissioner-for-persons-with-disabilities-meghalaya.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/passport-seva.svg"
+      },
+      {
+        "title": "Right to Information (RTI), Meghalaya",
+        "url": "https://megrti.gov.in/",
+        "desc": "Official site of Right to Information (RTI), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/right-to-information-rti-meghalaya.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Skills Meghalaya Portal",
+        "url": "https://skills.meghalaya.gov.in/",
+        "desc": "Official site of Skills Meghalaya Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/skills-meghalaya-portal.svg"
+      },
+      {
+        "title": "Sohra Civil Sub-Division, East Khasi Hills District, Meghalaya",
+        "url": "https://sohra.gov.in/",
+        "desc": "Official site of Sohra Civil Sub-Division, East Khasi Hills District, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/sohra-civil-sub-division-east-khasi-hills-district-meghalaya.svg"
+      },
+      {
+        "title": "State Cancer Society of Meghalaya, Govt. of Meghalaya",
+        "url": "https://scsm.nic.in/",
+        "desc": "Official site of State Cancer Society of Meghalaya, Govt. of Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/state-cancer-society-of-meghalaya-govt-of-meghalaya.svg"
+      },
+      {
+        "title": "State Disaster Management Authority, Shillong, Meghalaya",
+        "url": "https://msdma.gov.in/",
+        "desc": "Official site of State Disaster Management Authority, Shillong, Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/state-disaster-management-authority-shillong-meghalaya.svg"
+      },
+      {
+        "title": "State Information Commission (SIC), Meghalaya",
+        "url": "https://megsic.gov.in/",
+        "desc": "Official site of State Information Commission (SIC), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/state-information-commission-sic-meghalaya.svg"
+      },
+      {
+        "title": "State Institute of Rural Development (SIRD), Meghalaya",
+        "url": "https://megsird.gov.in/",
+        "desc": "Official site of State Institute of Rural Development (SIRD), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/state-institute-of-rural-development-sird-meghalaya.svg"
+      },
+      {
+        "title": "The Institute of Chartered Financial Analysts of India University (ICFAI), Meghalaya",
+        "url": "https://www.iumeghalaya.edu.in/",
+        "desc": "Official site of The Institute of Chartered Financial Analysts of India University (ICFAI), Meghalaya, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/the-institute-of-chartered-financial-analysts-of-india-university-icfai-meghalaya.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Meghalaya/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

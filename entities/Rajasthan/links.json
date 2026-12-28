@@ -37,6 +37,704 @@
         "desc": "Desert forts, palaces and heritage travel information.",
         "image": "entities/Rajasthan/icons/rajasthan-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Administrative Reforms Department, Rajasthan",
+        "url": "https://ard.rajasthan.gov.in/",
+        "desc": "Official site of Administrative Reforms Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/administrative-reforms-department-rajasthan.svg"
+      },
+      {
+        "title": "Agriculture Department, Rajasthan",
+        "url": "https://agriculture.rajasthan.gov.in/agriculture/#/home/dptHome",
+        "desc": "Official site of Agriculture Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/agriculture-department-rajasthan.svg"
+      },
+      {
+        "title": "Animal Husbandry Department, Rajasthan",
+        "url": "https://animalhusbandry.rajasthan.gov.in/ah",
+        "desc": "Official site of Animal Husbandry Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/animal-husbandry-department-rajasthan.svg"
+      },
+      {
+        "title": "Art and Culture Sector, Rajasthan",
+        "url": "https://artandculture.rajasthan.gov.in/",
+        "desc": "Official site of Art and Culture Sector, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/art-and-culture-sector-rajasthan.svg"
+      },
+      {
+        "title": "Board of Secondary Education, Rajasthan",
+        "url": "https://rajeduboard.rajasthan.gov.in/",
+        "desc": "Official site of Board of Secondary Education, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/board-of-secondary-education-rajasthan.svg"
+      },
+      {
+        "title": "Board of Technical Education, Rajasthan",
+        "url": "https://techedu.rajasthan.gov.in/",
+        "desc": "Official site of Board of Technical Education, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/board-of-technical-education-rajasthan.svg"
+      },
+      {
+        "title": "Budget, Rajasthan",
+        "url": "https://finance.rajasthan.gov.in/website/StateBudgetAll.aspx",
+        "desc": "Official site of Budget, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/budget-rajasthan.svg"
+      },
+      {
+        "title": "Central Goods & Services Tax, Jaipur Zone, Rajasthan",
+        "url": "https://cgstjaipur.gov.in/",
+        "desc": "Official site of Central Goods & Services Tax, Jaipur Zone, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/central-goods-and-services-tax-jaipur-zone-rajasthan.svg"
+      },
+      {
+        "title": "Co-operative Department, Rajasthan",
+        "url": "https://rajsahakar.rajasthan.gov.in/",
+        "desc": "Official site of Co-operative Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/co-operative-department-rajasthan.svg"
+      },
+      {
+        "title": "College Education Department, Rajasthan",
+        "url": "https://hte.rajasthan.gov.in/dept/dce",
+        "desc": "Official site of College Education Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/college-education-department-rajasthan.svg"
+      },
+      {
+        "title": "College of Technology and Engineering, Maharana Pratap University of Agriculture and Technology Udaipur, Rajasthan",
+        "url": "https://www.ctae.ac.in/",
+        "desc": "Official site of College of Technology and Engineering, Maharana Pratap University of Agriculture and Technology Udaipur, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/college-of-technology-and-engineering-maharana-pratap-university-of-agriculture-and-technology-udaipur-rajasthan.svg"
+      },
+      {
+        "title": "Commissioner Industries, Commerce and CSR Department, Rajasthan",
+        "url": "https://industries.rajasthan.gov.in/icom",
+        "desc": "Official site of Commissioner Industries, Commerce and CSR Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/commissioner-industries-commerce-and-csr-department-rajasthan.svg"
+      },
+      {
+        "title": "Department of Treasuries & Accounts (DTA), Rajasthan",
+        "url": "https://dta.rajasthan.gov.in/",
+        "desc": "Official site of Department of Treasuries & Accounts (DTA), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/department-of-treasuries-and-accounts-dta-rajasthan.svg"
+      },
+      {
+        "title": "Department of Water Resources, Rajasthan",
+        "url": "https://water.rajasthan.gov.in/wr",
+        "desc": "Official site of Department of Water Resources, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/department-of-water-resources-rajasthan.svg"
+      },
+      {
+        "title": "Devasthan Department, Rajasthan",
+        "url": "https://edevasthan.rajasthan.gov.in/forms/home.aspx",
+        "desc": "Official site of Devasthan Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/devasthan-department-rajasthan.svg"
+      },
+      {
+        "title": "Directorate of Ayurved, Rajasthan",
+        "url": "https://ayurved.rajasthan.gov.in/",
+        "desc": "Official site of Directorate of Ayurved, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/directorate-of-ayurved-rajasthan.svg"
+      },
+      {
+        "title": "Directorate of Petroleum, Rajasthan",
+        "url": "https://petroleum.rajasthan.gov.in/",
+        "desc": "Official site of Directorate of Petroleum, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/directorate-of-petroleum-rajasthan.svg"
+      },
+      {
+        "title": "Directorate of Watershed Development & Soil Conservation, Rajasthan",
+        "url": "https://water.rajasthan.gov.in/wdsc/#/home/dptHome",
+        "desc": "Official site of Directorate of Watershed Development & Soil Conservation, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/directorate-of-watershed-development-and-soil-conservation-rajasthan.svg"
+      },
+      {
+        "title": "Disaster Management and Relief Department, Rajasthan",
+        "url": "https://dmrelief.rajasthan.gov.in/",
+        "desc": "Official site of Disaster Management and Relief Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/disaster-management-and-relief-department-rajasthan.svg"
+      },
+      {
+        "title": "e-Earth (DILRMP), Rajasthan",
+        "url": "https://apnakhata.rajasthan.gov.in/",
+        "desc": "Official site of e-Earth (DILRMP), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/e-earth-dilrmp-rajasthan.svg"
+      },
+      {
+        "title": "e-Panjiyan, Property Registration and Land Records Integration, Rajasthan",
+        "url": "https://epanjiyan.rajasthan.gov.in/",
+        "desc": "Official site of e-Panjiyan, Property Registration and Land Records Integration, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/e-panjiyan-property-registration-and-land-records-integration-rajasthan.svg"
+      },
+      {
+        "title": "Economics and Statistics Department, Rajasthan",
+        "url": "https://statistics.rajasthan.gov.in/home/dptHome",
+        "desc": "Official site of Economics and Statistics Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/economics-and-statistics-department-rajasthan.svg"
+      },
+      {
+        "title": "Education Portal, Govt of Rajasthan",
+        "url": "https://education.rajasthan.gov.in/",
+        "desc": "Official site of Education Portal, Govt of Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/education-portal-govt-of-rajasthan.svg"
+      },
+      {
+        "title": "Elementary Education Department, Rajasthan",
+        "url": "https://education.rajasthan.gov.in/elementary",
+        "desc": "Official site of Elementary Education Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/elementary-education-department-rajasthan.svg"
+      },
+      {
+        "title": "Employment Department, Rajasthan",
+        "url": "https://employment.livelihoods.rajasthan.gov.in/",
+        "desc": "Official site of Employment Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/employment-department-rajasthan.svg"
+      },
+      {
+        "title": "Energy and Non Conventional Energy Department, Rajasthan",
+        "url": "https://energy.rajasthan.gov.in/home",
+        "desc": "Official site of Energy and Non Conventional Energy Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/energy-and-non-conventional-energy-department-rajasthan.svg"
+      },
+      {
+        "title": "Energy-RRVPN, Rajasthan",
+        "url": "https://energy.rajasthan.gov.in/rrvpn",
+        "desc": "Official site of Energy-RRVPN, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/energy-rrvpn-rajasthan.svg"
+      },
+      {
+        "title": "Engineering College Ajmer, Rajasthan",
+        "url": "https://www.ecajmer.ac.in/",
+        "desc": "Official site of Engineering College Ajmer, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/engineering-college-ajmer-rajasthan.svg"
+      },
+      {
+        "title": "Engineering College Bikaner, Rajasthan",
+        "url": "https://www.ecb.ac.in/",
+        "desc": "Official site of Engineering College Bikaner, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/engineering-college-bikaner-rajasthan.svg"
+      },
+      {
+        "title": "Environment and Climate Change Department, Rajasthan",
+        "url": "https://environment.rajasthan.gov.in/env",
+        "desc": "Official site of Environment and Climate Change Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/environment-and-climate-change-department-rajasthan.svg"
+      },
+      {
+        "title": "eProcurement System, Rajasthan",
+        "url": "https://eproc.rajasthan.gov.in/",
+        "desc": "Official site of eProcurement System, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/eprocurement-system-rajasthan.svg"
+      },
+      {
+        "title": "eRTI Portal (High Court & District Judiciary), Rajasthan",
+        "url": "https://hcraj.nic.in/erti",
+        "desc": "Official site of eRTI Portal (High Court & District Judiciary), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/erti-portal-high-court-and-district-judiciary-rajasthan.svg"
+      },
+      {
+        "title": "Evaluation Department, Rajasthan",
+        "url": "https://evaluation.rajasthan.gov.in/",
+        "desc": "Official site of Evaluation Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/evaluation-department-rajasthan.svg"
+      },
+      {
+        "title": "Excise Department, Rajasthan",
+        "url": "https://excise.rajasthan.gov.in/",
+        "desc": "Official site of Excise Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/excise-department-rajasthan.svg"
+      },
+      {
+        "title": "Factories and Boilers Inspection Department, Rajasthan",
+        "url": "https://rajfab.rajasthan.gov.in/",
+        "desc": "Official site of Factories and Boilers Inspection Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/factories-and-boilers-inspection-department-rajasthan.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Rajasthan",
+        "url": "https://finance.rajasthan.gov.in/",
+        "desc": "Official site of Finance Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/finance-department-rajasthan.svg"
+      },
+      {
+        "title": "Fisheries Department, Rajasthan",
+        "url": "https://fisheries.rajasthan.gov.in/home/dptHome",
+        "desc": "Official site of Fisheries Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/fisheries-department-rajasthan.svg"
+      },
+      {
+        "title": "Food and Civil Supplies Department, Rajasthan",
+        "url": "https://food.rajasthan.gov.in/",
+        "desc": "Official site of Food and Civil Supplies Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/food-and-civil-supplies-department-rajasthan.svg"
+      },
+      {
+        "title": "Forest Department, Rajasthan",
+        "url": "https://forest.rajasthan.gov.in/",
+        "desc": "Official site of Forest Department, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/forest-department-rajasthan.svg"
+      },
+      {
+        "title": "Gopalan-Dairy (RCDF), Rajasthan",
+        "url": "https://sarasmilkfed.rajasthan.gov.in/",
+        "desc": "Official site of Gopalan-Dairy (RCDF), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/gopalan-dairy-rcdf-rajasthan.svg"
+      },
+      {
+        "title": "Government Polytechnic College, Kota, Rajasthan",
+        "url": "https://gpck.rajasthan.gov.in/",
+        "desc": "Official site of Government Polytechnic College, Kota, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/government-polytechnic-college-kota-rajasthan.svg"
+      },
+      {
+        "title": "GRP Ajmer Police, Rajasthan",
+        "url": "https://grpajmerpolice.rajasthan.gov.in/",
+        "desc": "Official site of GRP Ajmer Police, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/grp-ajmer-police-rajasthan.svg"
+      },
+      {
+        "title": "Gyan Sankalp, Rajasthan",
+        "url": "https://gyansankalp.nic.in/",
+        "desc": "Official site of Gyan Sankalp, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/gyan-sankalp-rajasthan.svg"
+      },
+      {
+        "title": "HCMRIPA - Rajasthan State Institute of Public Administration, Rajasthan",
+        "url": "https://hcmripa.rajasthan.gov.in/",
+        "desc": "Official site of HCMRIPA - Rajasthan State Institute of Public Administration, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/hcmripa-rajasthan-state-institute-of-public-administration-rajasthan.svg"
+      },
+      {
+        "title": "Indira Gandhi Panchayati Raj and Gramin Vikas sansthan, Rajasthan",
+        "url": "https://igprgvs.rajasthan.gov.in/",
+        "desc": "Official site of Indira Gandhi Panchayati Raj and Gramin Vikas sansthan, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/indira-gandhi-panchayati-raj-and-gramin-vikas-sansthan-rajasthan.svg"
+      },
+      {
+        "title": "Industries Sector, Rajasthan",
+        "url": "https://industries.rajasthan.gov.in/",
+        "desc": "Official site of Industries Sector, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/industries-sector-rajasthan.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Integrated Financial Management System, Rajasthan",
+        "url": "https://ifms.rajasthan.gov.in/",
+        "desc": "Official site of Integrated Financial Management System, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/integrated-financial-management-system-rajasthan.svg"
+      },
+      {
+        "title": "Integrated Financial Pension Management System, Rajasthan",
+        "url": "https://pension.rajasthan.gov.in/",
+        "desc": "Official site of Integrated Financial Pension Management System, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/integrated-financial-pension-management-system-rajasthan.svg"
+      },
+      {
+        "title": "Integrated Shala Darpan, Rajasthan",
+        "url": "https://rajshaladarpan.nic.in/SD3/Home/Public2/Default.aspx",
+        "desc": "Official site of Integrated Shala Darpan, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/integrated-shala-darpan-rajasthan.svg"
+      },
+      {
+        "title": "iStart Rajasthan",
+        "url": "https://istart.rajasthan.gov.in/",
+        "desc": "Official site of iStart Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/istart-rajasthan.svg"
+      },
+      {
+        "title": "Jagannath University, Rajasthan",
+        "url": "https://www.jagannathuniversity.org/",
+        "desc": "Official site of Jagannath University, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/jagannath-university-rajasthan.svg"
+      },
+      {
+        "title": "Jaipur Development Authority, Rajasthan",
+        "url": "https://jda.rajasthan.gov.in/",
+        "desc": "Official site of Jaipur Development Authority, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/jaipur-development-authority-rajasthan.svg"
+      },
+      {
+        "title": "Jaipur Metro Rail Corporation Limited (JMRC), Rajasthan",
+        "url": "https://transport.rajasthan.gov.in/jmrc",
+        "desc": "Official site of Jaipur Metro Rail Corporation Limited (JMRC), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/jaipur-metro-rail-corporation-limited-jmrc-rajasthan.svg"
+      },
+      {
+        "title": "Jaipur National University, Rajasthan",
+        "url": "https://www.jnujaipur.ac.in/",
+        "desc": "Official site of Jaipur National University, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/jaipur-national-university-rajasthan.svg"
+      },
+      {
+        "title": "Jaipur Special Economic Zone, Rajasthan",
+        "url": "https://jaipursez.gov.in/",
+        "desc": "Official site of Jaipur Special Economic Zone, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/jaipur-special-economic-zone-rajasthan.svg"
+      },
+      {
+        "title": "Jan Soochna Portal, Rajasthan",
+        "url": "https://jansoochna.rajasthan.gov.in/",
+        "desc": "Official site of Jan Soochna Portal, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/jan-soochna-portal-rajasthan.svg"
+      },
+      {
+        "title": "Jawahar Kala Kendra, Rajasthan",
+        "url": "https://jkk.artandculture.rajasthan.gov.in/",
+        "desc": "Official site of Jawahar Kala Kendra, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/jawahar-kala-kendra-rajasthan.svg"
+      },
+      {
+        "title": "Labour Department Management System (LDMS), Rajasthan",
+        "url": "https://ldms.rajasthan.gov.in/",
+        "desc": "Official site of Labour Department Management System (LDMS), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/labour-department-management-system-ldms-rajasthan.svg"
+      },
+      {
+        "title": "Maharana Pratap University of Agriculture and Technology, Udaipur, Rajasthan",
+        "url": "https://www.mpuat.ac.in/",
+        "desc": "Official site of Maharana Pratap University of Agriculture and Technology, Udaipur, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/maharana-pratap-university-of-agriculture-and-technology-udaipur-rajasthan.svg"
+      },
+      {
+        "title": "Maharshi Dayanand Saraswati University, Ajmer, Rajasthan",
+        "url": "https://www.mdsuajmer.ac.in/",
+        "desc": "Official site of Maharshi Dayanand Saraswati University, Ajmer, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/maharshi-dayanand-saraswati-university-ajmer-rajasthan.svg"
+      },
+      {
+        "title": "Maulana Abul Kalam Azad Arabic Persian Research Institute, Rajasthan",
+        "url": "https://maapritonk.nic.in/",
+        "desc": "Official site of Maulana Abul Kalam Azad Arabic Persian Research Institute, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/maulana-abul-kalam-azad-arabic-persian-research-institute-rajasthan.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Mohanlal Sukhadia University, Rajasthan",
+        "url": "https://mlsu.ac.in/",
+        "desc": "Official site of Mohanlal Sukhadia University, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/mohanlal-sukhadia-university-rajasthan.svg"
+      },
+      {
+        "title": "mPower Green Energy, Rajasthan",
+        "url": "https://mpowergreenenergy.com/",
+        "desc": "Official site of mPower Green Energy, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/mpower-green-energy-rajasthan.svg"
+      },
+      {
+        "title": "MyGov Rajasthan",
+        "url": "https://rajasthan.mygov.in/",
+        "desc": "Official site of MyGov Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/mygov-rajasthan.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "NIC Chat Interface (NICCI)",
+        "url": "https://niccicms.raj.nic.in/",
+        "desc": "Official site of NIC Chat Interface (NICCI), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/nic-chat-interface-nicci.svg"
+      },
+      {
+        "title": "Nims University, Jaipur, Rajasthan",
+        "url": "https://www.nimsuniversity.org/",
+        "desc": "Official site of Nims University, Jaipur, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/nims-university-jaipur-rajasthan.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/passport-seva.svg"
+      },
+      {
+        "title": "PDCOR Limited - A Project Development Company, Rajasthan",
+        "url": "https://www.pdcor.com/",
+        "desc": "Official site of PDCOR Limited - A Project Development Company, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/pdcor-limited-a-project-development-company-rajasthan.svg"
+      },
+      {
+        "title": "Pregnancy, Child Tracking & Health Services Management System (PCTS), Rajasthan",
+        "url": "https://pctsrajmedical.rajasthan.gov.in/",
+        "desc": "Official site of Pregnancy, Child Tracking & Health Services Management System (PCTS), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/pregnancy-child-tracking-and-health-services-management-system-pcts-rajasthan.svg"
+      },
+      {
+        "title": "Price Statistics of Rajasthan",
+        "url": "https://psr.rajasthan.gov.in/",
+        "desc": "Official site of Price Statistics of Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/price-statistics-of-rajasthan.svg"
+      },
+      {
+        "title": "Pushkar Fair, Rajasthan",
+        "url": "https://pushkarmela.rajasthan.gov.in/",
+        "desc": "Official site of Pushkar Fair, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/pushkar-fair-rajasthan.svg"
+      },
+      {
+        "title": "Raj Nivesh Portal, Rajasthan",
+        "url": "https://rajnivesh.rajasthan.gov.in/",
+        "desc": "Official site of Raj Nivesh Portal, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/raj-nivesh-portal-rajasthan.svg"
+      },
+      {
+        "title": "Rajas than Police Academy, Rajasthan",
+        "url": "https://rpa.rajasthan.gov.in/",
+        "desc": "Official site of Rajas than Police Academy, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajas-than-police-academy-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan Civil Registration System",
+        "url": "https://pehchan.raj.nic.in/",
+        "desc": "Official site of Rajasthan Civil Registration System, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-civil-registration-system.svg"
+      },
+      {
+        "title": "Rajasthan Farmer Registry",
+        "url": "https://rjfr.agristack.gov.in/farmer-registry-rj/#",
+        "desc": "Official site of Rajasthan Farmer Registry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-farmer-registry.svg"
+      },
+      {
+        "title": "Rajasthan Farmer Registry Camps Portal",
+        "url": "https://rjfrc.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Farmer Registry Camps Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-farmer-registry-camps-portal.svg"
+      },
+      {
+        "title": "Rajasthan Finance Corporation (RFC), Rajasthan",
+        "url": "https://rfc.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Finance Corporation (RFC), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-finance-corporation-rfc-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan Grameen Aajeevika Vikas Parishad, Rajasthan",
+        "url": "https://rgavp.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Grameen Aajeevika Vikas Parishad, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-grameen-aajeevika-vikas-parishad-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan Information Commission, Rajasthan",
+        "url": "https://ric.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Information Commission, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-information-commission-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan Knowledge Corporation Limited, Rajasthan",
+        "url": "https://www.rkcl.in/",
+        "desc": "Official site of Rajasthan Knowledge Corporation Limited, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-knowledge-corporation-limited-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan Medical Services Corporation Limited, Rajasthan",
+        "url": "https://rmsc.health.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Medical Services Corporation Limited, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-medical-services-corporation-limited-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan Recruitment Portal",
+        "url": "https://recruitment.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Recruitment Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-recruitment-portal.svg"
+      },
+      {
+        "title": "Rajasthan Staff Selection Board, Jaipur, Rajasthan",
+        "url": "https://rsmssb.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Staff Selection Board, Jaipur, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-staff-selection-board-jaipur-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan State Consumer Disputes Redressal Commission, Rajasthan",
+        "url": "https://rscdrc.food.rajasthan.gov.in/content/rajasthanfoodportal/en/home/rsfcsc.html",
+        "desc": "Official site of Rajasthan State Consumer Disputes Redressal Commission, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-state-consumer-disputes-redressal-commission-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan State Human Rights Commission, Rajasthan",
+        "url": "https://rshrc.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan State Human Rights Commission, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-state-human-rights-commission-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan State Mines and Minerals Limited, Rajasthan",
+        "url": "https://www.rsmm.com/",
+        "desc": "Official site of Rajasthan State Mines and Minerals Limited, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-state-mines-and-minerals-limited-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan State Pollution Control Board (RSPCB), Rajasthan",
+        "url": "https://environment.rajasthan.gov.in/content/environment/en/rajasthan-state-pollution-control-board.html",
+        "desc": "Official site of Rajasthan State Pollution Control Board (RSPCB), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-state-pollution-control-board-rspcb-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan State Road Development and Construction Corporation Limited, Rajasthan",
+        "url": "https://roads.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan State Road Development and Construction Corporation Limited, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-state-road-development-and-construction-corporation-limited-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan State Road Transport Corporation Ticket Booking",
+        "url": "https://rsrtconline.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan State Road Transport Corporation Ticket Booking, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-state-road-transport-corporation-ticket-booking.svg"
+      },
+      {
+        "title": "Rajasthan Tax Board, Rajasthan",
+        "url": "https://taxboard.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Tax Board, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-tax-board-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan Technical University (RTU), Kota, Rajasthan",
+        "url": "https://www.rtu.ac.in/",
+        "desc": "Official site of Rajasthan Technical University (RTU), Kota, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-technical-university-rtu-kota-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan Tourism Development Corporation Ltd. (RTDC), Rajasthan",
+        "url": "https://rtdc.tourism.rajasthan.gov.in/",
+        "desc": "Official site of Rajasthan Tourism Development Corporation Ltd. (RTDC), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-tourism-development-corporation-ltd-rtdc-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan University of Health Sciences, Jaipur, Rajasthan",
+        "url": "https://ruhscms.org/",
+        "desc": "Official site of Rajasthan University of Health Sciences, Jaipur, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-university-of-health-sciences-jaipur-rajasthan.svg"
+      },
+      {
+        "title": "Rajasthan University of Veterinary and Animal Sciences, Bikaner, Rajasthan",
+        "url": "https://rajuvas.ac.in/",
+        "desc": "Official site of Rajasthan University of Veterinary and Animal Sciences, Bikaner, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajasthan-university-of-veterinary-and-animal-sciences-bikaner-rajasthan.svg"
+      },
+      {
+        "title": "Rajdharaa - Global Information System, Rajasthan",
+        "url": "https://gis.rajasthan.gov.in/",
+        "desc": "Official site of Rajdharaa - Global Information System, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajdharaa-global-information-system-rajasthan.svg"
+      },
+      {
+        "title": "RajHealth - Solution for Health Resource Management, Rajasthan",
+        "url": "https://rajhealth.rajasthan.gov.in/",
+        "desc": "Official site of RajHealth - Solution for Health Resource Management, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rajhealth-solution-for-health-resource-management-rajasthan.svg"
+      },
+      {
+        "title": "Right To Information (RTI), Rajasthan",
+        "url": "https://rti.rajasthan.gov.in/",
+        "desc": "Official site of Right To Information (RTI), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/right-to-information-rti-rajasthan.svg"
+      },
+      {
+        "title": "Rising Rajasthan Global Investment Summit, Rajasthan",
+        "url": "https://rising.rajasthan.gov.in/",
+        "desc": "Official site of Rising Rajasthan Global Investment Summit, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rising-rajasthan-global-investment-summit-rajasthan.svg"
+      },
+      {
+        "title": "RPG (Redressal of Public Grievances), Rajasthan",
+        "url": "https://rpg.rajasthan.gov.in/",
+        "desc": "Official site of RPG (Redressal of Public Grievances), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/rpg-redressal-of-public-grievances-rajasthan.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Samagra Shiksha Abhiyan (RCScE), Rajasthan",
+        "url": "https://rajsmsa.nic.in/",
+        "desc": "Official site of Samagra Shiksha Abhiyan (RCScE), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/samagra-shiksha-abhiyan-rcsce-rajasthan.svg"
+      },
+      {
+        "title": "Sanstha Aadhaar, Rajasthan",
+        "url": "https://br.raj.nic.in/",
+        "desc": "Official site of Sanstha Aadhaar, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/sanstha-aadhaar-rajasthan.svg"
+      },
+      {
+        "title": "Single Window Clearance System (Industries), Rajasthan",
+        "url": "https://swcs.rajasthan.gov.in/",
+        "desc": "Official site of Single Window Clearance System (Industries), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/single-window-clearance-system-industries-rajasthan.svg"
+      },
+      {
+        "title": "Social Justice Management System (SJMS), Rajasthan",
+        "url": "https://sjmsnew.rajasthan.gov.in/",
+        "desc": "Official site of Social Justice Management System (SJMS), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/social-justice-management-system-sjms-rajasthan.svg"
+      },
+      {
+        "title": "Social Security Pension, Rajasthan",
+        "url": "https://ssp.rajasthan.gov.in/",
+        "desc": "Official site of Social Security Pension, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/social-security-pension-rajasthan.svg"
+      },
+      {
+        "title": "State Public Procurement Portal, Rajasthan",
+        "url": "https://sppp.rajasthan.gov.in/",
+        "desc": "Official site of State Public Procurement Portal, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/state-public-procurement-portal-rajasthan.svg"
+      },
+      {
+        "title": "The Rajasthan State Co-Operative Bank, Rajasthan",
+        "url": "https://rscb.bank.in/",
+        "desc": "Official site of The Rajasthan State Co-Operative Bank, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/the-rajasthan-state-co-operative-bank-rajasthan.svg"
+      },
+      {
+        "title": "University of Rajasthan, Jaipur, Rajasthan",
+        "url": "https://www.uniraj.ac.in/",
+        "desc": "Official site of University of Rajasthan, Jaipur, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/university-of-rajasthan-jaipur-rajasthan.svg"
+      },
+      {
+        "title": "Vardhaman Mahaveer Open University (VMOU), Kota",
+        "url": "https://www.vmou.ac.in/",
+        "desc": "Official site of Vardhaman Mahaveer Open University (VMOU), Kota, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/vardhaman-mahaveer-open-university-vmou-kota.svg"
+      },
+      {
+        "title": "Water Sector, Rajasthan",
+        "url": "https://cad.rajasthan.gov.in/",
+        "desc": "Official site of Water Sector, Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/water-sector-rajasthan.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      },
+      {
+        "title": "Work Accounts Management System (WAM), Rajasthan",
+        "url": "https://wam.rajasthan.gov.in/",
+        "desc": "Official site of Work Accounts Management System (WAM), Rajasthan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Rajasthan/icons/work-accounts-management-system-wam-rajasthan.svg"
+      }
     ]
   },
   "stateServices": {

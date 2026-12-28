@@ -37,6 +37,632 @@
         "desc": "Hampi, coffee hills and coastal travel information.",
         "image": "entities/Karnataka/icons/karnataka-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Agricultural Marketing Department, Karnataka",
+        "url": "https://krishimaratavahini.karnataka.gov.in/",
+        "desc": "Official site of Agricultural Marketing Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/agricultural-marketing-department-karnataka.svg"
+      },
+      {
+        "title": "Agriculture Secretariat, Karnataka",
+        "url": "https://agriculture.karnataka.gov.in/",
+        "desc": "Official site of Agriculture Secretariat, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/agriculture-secretariat-karnataka.svg"
+      },
+      {
+        "title": "Animal Husbandry and Fisheries Department, Karnataka",
+        "url": "https://ahf.karnataka.gov.in/english",
+        "desc": "Official site of Animal Husbandry and Fisheries Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/animal-husbandry-and-fisheries-department-karnataka.svg"
+      },
+      {
+        "title": "Backward Classes Department, Karnataka",
+        "url": "https://bcwd.karnataka.gov.in/english",
+        "desc": "Official site of Backward Classes Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/backward-classes-department-karnataka.svg"
+      },
+      {
+        "title": "Bangalore Development Authority, Karnataka",
+        "url": "https://kbda.karnataka.gov.in/",
+        "desc": "Official site of Bangalore Development Authority, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/bangalore-development-authority-karnataka.svg"
+      },
+      {
+        "title": "Bangalore Mediation Centre, Karnataka",
+        "url": "https://nyayadegula.kar.nic.in/",
+        "desc": "Official site of Bangalore Mediation Centre, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/bangalore-mediation-centre-karnataka.svg"
+      },
+      {
+        "title": "Bangalore Metropolitan Task Force, Karnataka",
+        "url": "https://bmtf.gov.in/",
+        "desc": "Official site of Bangalore Metropolitan Task Force, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/bangalore-metropolitan-task-force-karnataka.svg"
+      },
+      {
+        "title": "Bangalore Metropolitan Transport Corporation (BMTC), Karnataka",
+        "url": "https://mybmtc.karnataka.gov.in/",
+        "desc": "Official site of Bangalore Metropolitan Transport Corporation (BMTC), Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/bangalore-metropolitan-transport-corporation-bmtc-karnataka.svg"
+      },
+      {
+        "title": "Bangalore Water Supply and Sewerage Board",
+        "url": "https://bwsajala.karnataka.gov.in/",
+        "desc": "Official site of Bangalore Water Supply and Sewerage Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/bangalore-water-supply-and-sewerage-board.svg"
+      },
+      {
+        "title": "Bengaluru Traffic Police, Karnataka",
+        "url": "https://btp.gov.in/",
+        "desc": "Official site of Bengaluru Traffic Police, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/bengaluru-traffic-police-karnataka.svg"
+      },
+      {
+        "title": "Chamundeshwari Electricity Supply Corporation Limited Mysore, Karnataka",
+        "url": "https://cescmysore.karnataka.gov.in/",
+        "desc": "Official site of Chamundeshwari Electricity Supply Corporation Limited Mysore, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/chamundeshwari-electricity-supply-corporation-limited-mysore-karnataka.svg"
+      },
+      {
+        "title": "Commissionerate of Health & Family Welfare Service, Karnataka",
+        "url": "https://hfwcom.karnataka.gov.in/",
+        "desc": "Official site of Commissionerate of Health & Family Welfare Service, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/commissionerate-of-health-and-family-welfare-service-karnataka.svg"
+      },
+      {
+        "title": "Cooperation Department, Karnataka",
+        "url": "https://cooperation.karnataka.gov.in/english",
+        "desc": "Official site of Cooperation Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/cooperation-department-karnataka.svg"
+      },
+      {
+        "title": "Crop Loan Waiver System, Karnataka",
+        "url": "https://clws.karnataka.gov.in/",
+        "desc": "Official site of Crop Loan Waiver System, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/crop-loan-waiver-system-karnataka.svg"
+      },
+      {
+        "title": "Department of Electronics and Communication Engineering, Karnataka",
+        "url": "https://ece.nitk.ac.in/",
+        "desc": "Official site of Department of Electronics and Communication Engineering, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/department-of-electronics-and-communication-engineering-karnataka.svg"
+      },
+      {
+        "title": "Department of School Education & Literacy, Karnataka",
+        "url": "https://dosel.karnataka.gov.in/en",
+        "desc": "Official site of Department of School Education & Literacy, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/department-of-school-education-and-literacy-karnataka.svg"
+      },
+      {
+        "title": "Department of Technical Education",
+        "url": "https://dtek.karnataka.gov.in/",
+        "desc": "Official site of Department of Technical Education, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/department-of-technical-education.svg"
+      },
+      {
+        "title": "Department of Treasuries, Karnataka",
+        "url": "https://khajane.karnataka.gov.in/",
+        "desc": "Official site of Department of Treasuries, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/department-of-treasuries-karnataka.svg"
+      },
+      {
+        "title": "Directorate of Economics and Statistics, Department of Agriculture and Farmers Welfare, Karnataka",
+        "url": "https://eands.da.gov.in/",
+        "desc": "Official site of Directorate of Economics and Statistics, Department of Agriculture and Farmers Welfare, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/directorate-of-economics-and-statistics-department-of-agriculture-and-farmers-welfare-karnataka.svg"
+      },
+      {
+        "title": "Directorates of Minorities, Karnataka",
+        "url": "https://dom.karnataka.gov.in/",
+        "desc": "Official site of Directorates of Minorities, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/directorates-of-minorities-karnataka.svg"
+      },
+      {
+        "title": "Drug Control Department, Karnataka",
+        "url": "https://drugs.karnataka.gov.in/",
+        "desc": "Official site of Drug Control Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/drug-control-department-karnataka.svg"
+      },
+      {
+        "title": "e - PRERANA, Professional Tax e-Filing System, Karnataka",
+        "url": "https://pt.kar.nic.in/",
+        "desc": "Official site of e - PRERANA, Professional Tax e-Filing System, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/e-prerana-professional-tax-e-filing-system-karnataka.svg"
+      },
+      {
+        "title": "e-Aushada Portal",
+        "url": "https://aushada.kar.nic.in/",
+        "desc": "Official site of e-Aushada Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/e-aushada-portal.svg"
+      },
+      {
+        "title": "e-Gazette, Karnataka",
+        "url": "https://gazette.kar.nic.in/",
+        "desc": "Official site of e-Gazette, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/e-gazette-karnataka.svg"
+      },
+      {
+        "title": "e-Mapan, Legal Metrology Department, Karnataka",
+        "url": "https://emapan.karnataka.gov.in/",
+        "desc": "Official site of e-Mapan, Legal Metrology Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/e-mapan-legal-metrology-department-karnataka.svg"
+      },
+      {
+        "title": "Ecology and Environment Department, Karnataka",
+        "url": "https://forest.karnataka.gov.in/",
+        "desc": "Official site of Ecology and Environment Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/ecology-and-environment-department-karnataka.svg"
+      },
+      {
+        "title": "Education Department, Karnataka",
+        "url": "https://schooleducation.karnataka.gov.in/en",
+        "desc": "Official site of Education Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/education-department-karnataka.svg"
+      },
+      {
+        "title": "Electronics Information Technology Biotechnology and Science and Technology Department, Karnataka",
+        "url": "https://itbtst.karnataka.gov.in/",
+        "desc": "Official site of Electronics Information Technology Biotechnology and Science and Technology Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/electronics-information-technology-biotechnology-and-science-and-technology-department-karnataka.svg"
+      },
+      {
+        "title": "Empowerment of Differently Abled and Senior Citizens Department, Karnataka",
+        "url": "https://dwdsc.karnataka.gov.in/",
+        "desc": "Official site of Empowerment of Differently Abled and Senior Citizens Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/empowerment-of-differently-abled-and-senior-citizens-department-karnataka.svg"
+      },
+      {
+        "title": "Energy Department, Karnataka",
+        "url": "https://energy.karnataka.gov.in/",
+        "desc": "Official site of Energy Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/energy-department-karnataka.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Farmer Registration and Unified beneficiary Information System, Karnataka",
+        "url": "https://fruits.karnataka.gov.in/",
+        "desc": "Official site of Farmer Registration and Unified beneficiary Information System, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/farmer-registration-and-unified-beneficiary-information-system-karnataka.svg"
+      },
+      {
+        "title": "Finance Department, Karnataka",
+        "url": "https://finance.karnataka.gov.in/english",
+        "desc": "Official site of Finance Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/finance-department-karnataka.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Affairs Department, Karnataka",
+        "url": "https://ahara.karnataka.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Affairs Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/food-civil-supplies-and-consumer-affairs-department-karnataka.svg"
+      },
+      {
+        "title": "Forest Department, Karnataka",
+        "url": "https://forest.karnataka.gov.in/english",
+        "desc": "Official site of Forest Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/forest-department-karnataka.svg"
+      },
+      {
+        "title": "Gazetteer Department, Karnataka",
+        "url": "https://gazetteer.karnataka.gov.in/",
+        "desc": "Official site of Gazetteer Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/gazetteer-department-karnataka.svg"
+      },
+      {
+        "title": "Goods and Services Tax (GST), Commercial Taxes Department, Karnataka",
+        "url": "https://gst.kar.nic.in/",
+        "desc": "Official site of Goods and Services Tax (GST), Commercial Taxes Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/goods-and-services-tax-gst-commercial-taxes-department-karnataka.svg"
+      },
+      {
+        "title": "Gulbarga University, Karnataka",
+        "url": "https://gug.ac.in/",
+        "desc": "Official site of Gulbarga University, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/gulbarga-university-karnataka.svg"
+      },
+      {
+        "title": "Handlooms and Textiles Department, Karnataka",
+        "url": "https://karnatakadht.org/",
+        "desc": "Official site of Handlooms and Textiles Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/handlooms-and-textiles-department-karnataka.svg"
+      },
+      {
+        "title": "Higher Education Department, Karnataka",
+        "url": "https://hed.karnataka.gov.in/en",
+        "desc": "Official site of Higher Education Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/higher-education-department-karnataka.svg"
+      },
+      {
+        "title": "Hindu Religious Institutions And Charitable Endowments Department, Karnataka",
+        "url": "https://itms.kar.nic.in/hrcehome/index.php",
+        "desc": "Official site of Hindu Religious Institutions And Charitable Endowments Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/hindu-religious-institutions-and-charitable-endowments-department-karnataka.svg"
+      },
+      {
+        "title": "Home Department, Karnataka",
+        "url": "https://home.karnataka.gov.in/english",
+        "desc": "Official site of Home Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/home-department-karnataka.svg"
+      },
+      {
+        "title": "Housing Department, Karnataka",
+        "url": "https://housing.karnataka.gov.in/english",
+        "desc": "Official site of Housing Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/housing-department-karnataka.svg"
+      },
+      {
+        "title": "iDeCK - Infrastructure Development Corporation (Karnataka) Limited, Karnataka",
+        "url": "https://www.ideck.in/",
+        "desc": "Official site of iDeCK - Infrastructure Development Corporation (Karnataka) Limited, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/ideck-infrastructure-development-corporation-karnataka-limited-karnataka.svg"
+      },
+      {
+        "title": "Industries and Commerce Department, Karnataka",
+        "url": "https://industry.karnataka.gov.in/",
+        "desc": "Official site of Industries and Commerce Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/industries-and-commerce-department-karnataka.svg"
+      },
+      {
+        "title": "Information and Publicity Department, Karnataka",
+        "url": "https://dipr.karnataka.gov.in/",
+        "desc": "Official site of Information and Publicity Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/information-and-publicity-department-karnataka.svg"
+      },
+      {
+        "title": "Infrastructure Development Department, Karnataka",
+        "url": "https://idd.karnataka.gov.in/",
+        "desc": "Official site of Infrastructure Development Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/infrastructure-development-department-karnataka.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "International Institute of Information Technology Bangalore, Karnataka",
+        "url": "https://www.iiitb.ac.in/",
+        "desc": "Official site of International Institute of Information Technology Bangalore, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/international-institute-of-information-technology-bangalore-karnataka.svg"
+      },
+      {
+        "title": "Janasevaka Portal, Karnataka",
+        "url": "https://www.janasevaka.karnataka.gov.in/",
+        "desc": "Official site of Janasevaka Portal, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/janasevaka-portal-karnataka.svg"
+      },
+      {
+        "title": "Kannada Development Authority, Karnataka",
+        "url": "https://kannadapraadhikaara.karnataka.gov.in/",
+        "desc": "Official site of Kannada Development Authority, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/kannada-development-authority-karnataka.svg"
+      },
+      {
+        "title": "Kannada Sahitya Parishat, Karnataka",
+        "url": "https://kannadasahithyaparishattu.in/",
+        "desc": "Official site of Kannada Sahitya Parishat, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/kannada-sahitya-parishat-karnataka.svg"
+      },
+      {
+        "title": "Karnataka - Krishi Information Service and Networking (KKISAN)",
+        "url": "https://kkisan.karnataka.gov.in/",
+        "desc": "Official site of Karnataka - Krishi Information Service and Networking (KKISAN), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-krishi-information-service-and-networking-kkisan.svg"
+      },
+      {
+        "title": "Karnataka Council for Technological Upgradation, Karnataka",
+        "url": "https://kctu.karnataka.gov.in/",
+        "desc": "Official site of Karnataka Council for Technological Upgradation, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-council-for-technological-upgradation-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Digital Public Library, Karnataka",
+        "url": "https://apps.karnataka.gov.in/app/171/en",
+        "desc": "Official site of Karnataka Digital Public Library, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-digital-public-library-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Examination Results, Karnataka",
+        "url": "https://karresults.nic.in/",
+        "desc": "Official site of Karnataka Examination Results, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-examination-results-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Housing Board, Karnataka",
+        "url": "https://khb.karnataka.gov.in/",
+        "desc": "Official site of Karnataka Housing Board, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-housing-board-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Information Commission, Karnataka",
+        "url": "https://www.kic.gov.in/",
+        "desc": "Official site of Karnataka Information Commission, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-information-commission-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Minorities Development Corporation Limited, Karnataka",
+        "url": "https://kmdc.karnataka.gov.in/",
+        "desc": "Official site of Karnataka Minorities Development Corporation Limited, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-minorities-development-corporation-limited-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Police Academy, Mysuru, Karnataka",
+        "url": "https://kpa.gov.in/",
+        "desc": "Official site of Karnataka Police Academy, Mysuru, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-police-academy-mysuru-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Power Transmission Corporation Limited, Karnataka",
+        "url": "https://kptcl.karnataka.gov.in/",
+        "desc": "Official site of Karnataka Power Transmission Corporation Limited, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-power-transmission-corporation-limited-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Public Procurement Portal, Karnataka",
+        "url": "https://eproc.karnataka.gov.in/",
+        "desc": "Official site of Karnataka Public Procurement Portal, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-public-procurement-portal-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Public Service Commission, Karnataka",
+        "url": "https://www.kpsc.kar.nic.in/",
+        "desc": "Official site of Karnataka Public Service Commission, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-public-service-commission-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Real Estate Regulatory Authority",
+        "url": "https://rera.karnataka.gov.in/home?language=en",
+        "desc": "Official site of Karnataka Real Estate Regulatory Authority, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-real-estate-regulatory-authority.svg"
+      },
+      {
+        "title": "Karnataka Renewable Energy Development Limited, Karnataka",
+        "url": "https://kredl.karnataka.gov.in/en",
+        "desc": "Official site of Karnataka Renewable Energy Development Limited, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-renewable-energy-development-limited-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Rural Infrastructure Development Limited, Karnataka",
+        "url": "https://www.kridl.org/",
+        "desc": "Official site of Karnataka Rural Infrastructure Development Limited, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-rural-infrastructure-development-limited-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Akkamahadevi Women's University, Vijayapura, Karnataka",
+        "url": "https://www.kswu.ac.in/",
+        "desc": "Official site of Karnataka State Akkamahadevi Women's University, Vijayapura, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-akkamahadevi-women-s-university-vijayapura-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Council for Science and Technology (KSCST)",
+        "url": "https://www.kscst.org.in/english/index.html",
+        "desc": "Official site of Karnataka State Council for Science and Technology (KSCST), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-council-for-science-and-technology-kscst.svg"
+      },
+      {
+        "title": "Karnataka State Diploma in Nursing Examination Board, Karnataka",
+        "url": "https://ksdneb.org/",
+        "desc": "Official site of Karnataka State Diploma in Nursing Examination Board, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-diploma-in-nursing-examination-board-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Electronics Development Corporation Limited (KEONICS), Karnataka",
+        "url": "https://www.keonics.in/",
+        "desc": "Official site of Karnataka State Electronics Development Corporation Limited (KEONICS), Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-electronics-development-corporation-limited-keonics-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Haj Committee, Karnataka",
+        "url": "https://www.karhaj.in/",
+        "desc": "Official site of Karnataka State Haj Committee, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-haj-committee-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Highways Improvement Project (KSHIP), Karnataka",
+        "url": "https://www.kship.in/",
+        "desc": "Official site of Karnataka State Highways Improvement Project (KSHIP), Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-highways-improvement-project-kship-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Industrial and Infrastructure Development Corporation",
+        "url": "https://ksiidc.karnataka.gov.in/",
+        "desc": "Official site of Karnataka State Industrial and Infrastructure Development Corporation, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-industrial-and-infrastructure-development-corporation.svg"
+      },
+      {
+        "title": "Karnataka State Minerals Corporation Limited, Karnataka",
+        "url": "https://ksmc.karnataka.gov.in/english",
+        "desc": "Official site of Karnataka State Minerals Corporation Limited, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-minerals-corporation-limited-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Open University, Karnataka",
+        "url": "https://ksoumysuru.ac.in/",
+        "desc": "Official site of Karnataka State Open University, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-open-university-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Pharmacy Council, Karnataka",
+        "url": "https://www.kspcdic.com/",
+        "desc": "Official site of Karnataka State Pharmacy Council, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-pharmacy-council-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Police",
+        "url": "https://ksp.karnataka.gov.in/english",
+        "desc": "Official site of Karnataka State Police, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-police.svg"
+      },
+      {
+        "title": "Karnataka State Road Transport Corporation, Karnataka",
+        "url": "https://www.ksrtc.in/",
+        "desc": "Official site of Karnataka State Road Transport Corporation, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-road-transport-corporation-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Safai Karmachari Development Corporation, Karnataka",
+        "url": "https://ksskdc.kar.nic.in/",
+        "desc": "Official site of Karnataka State Safai Karmachari Development Corporation, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-safai-karmachari-development-corporation-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Seed And Organic Certification Agency, Karnataka",
+        "url": "https://kssoca.karnataka.gov.in/",
+        "desc": "Official site of Karnataka State Seed And Organic Certification Agency, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-seed-and-organic-certification-agency-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Tourism Development Corporation (KSTDC), Karnataka",
+        "url": "https://www.kstdc.co/",
+        "desc": "Official site of Karnataka State Tourism Development Corporation (KSTDC), Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-tourism-development-corporation-kstdc-karnataka.svg"
+      },
+      {
+        "title": "Karnataka State Warehousing Corporation, Karnataka",
+        "url": "https://kswc.karnataka.gov.in/",
+        "desc": "Official site of Karnataka State Warehousing Corporation, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-state-warehousing-corporation-karnataka.svg"
+      },
+      {
+        "title": "Karnataka Veterinery, Animal and Fisheries Science University, Bidar, Karnataka",
+        "url": "https://www.kvafsu.edu.in/",
+        "desc": "Official site of Karnataka Veterinery, Animal and Fisheries Science University, Bidar, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/karnataka-veterinery-animal-and-fisheries-science-university-bidar-karnataka.svg"
+      },
+      {
+        "title": "Kutumba Portal, Karnataka",
+        "url": "https://kutumba.karnataka.gov.in/",
+        "desc": "Official site of Kutumba Portal, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/kutumba-portal-karnataka.svg"
+      },
+      {
+        "title": "Labour Department, Karnataka",
+        "url": "https://labour.karnataka.gov.in/english",
+        "desc": "Official site of Labour Department, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/labour-department-karnataka.svg"
+      },
+      {
+        "title": "Mahatma Gandhi Institute of Rural Energy and Development, Karnataka",
+        "url": "https://mgired.karnataka.gov.in/en",
+        "desc": "Official site of Mahatma Gandhi Institute of Rural Energy and Development, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/mahatma-gandhi-institute-of-rural-energy-and-development-karnataka.svg"
+      },
+      {
+        "title": "Malnad College of Engineering, Hassan, Karnataka",
+        "url": "https://www.mcehassan.ac.in/",
+        "desc": "Official site of Malnad College of Engineering, Hassan, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/malnad-college-of-engineering-hassan-karnataka.svg"
+      },
+      {
+        "title": "Mangalore University, Konaje, Karnataka",
+        "url": "https://www.mangaloreuniversity.ac.in/",
+        "desc": "Official site of Mangalore University, Konaje, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/mangalore-university-konaje-karnataka.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Mysuru Urban Development Authority, Karnataka",
+        "url": "https://mudamysore.gov.in/",
+        "desc": "Official site of Mysuru Urban Development Authority, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/mysuru-urban-development-authority-karnataka.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "National Law School of India University, Bengaluru,, Karnataka",
+        "url": "https://www.nls.ac.in/",
+        "desc": "Official site of National Law School of India University, Bengaluru,, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/national-law-school-of-india-university-bengaluru-karnataka.svg"
+      },
+      {
+        "title": "Office of the Chief Registrar of Births and Deaths, Karnataka",
+        "url": "https://ejanma.karnataka.gov.in/",
+        "desc": "Official site of Office of the Chief Registrar of Births and Deaths, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/office-of-the-chief-registrar-of-births-and-deaths-karnataka.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/passport-seva.svg"
+      },
+      {
+        "title": "Rajiv Gandhi Housing Corporation Limited, Karnataka",
+        "url": "https://ashraya.karnataka.gov.in/",
+        "desc": "Official site of Rajiv Gandhi Housing Corporation Limited, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/rajiv-gandhi-housing-corporation-limited-karnataka.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Seva Sindhu Portal, Karnataka",
+        "url": "https://sevasindhu.karnataka.gov.in/Sevasindhu/English",
+        "desc": "Official site of Seva Sindhu Portal, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/seva-sindhu-portal-karnataka.svg"
+      },
+      {
+        "title": "Sri Jayachamarajendra Government Polytechnic, Bangalore",
+        "url": "https://sjpolytechnic.karnataka.gov.in/en",
+        "desc": "Official site of Sri Jayachamarajendra Government Polytechnic, Bangalore, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/sri-jayachamarajendra-government-polytechnic-bangalore.svg"
+      },
+      {
+        "title": "UGC-Human Resource Development Centre, University of Mysore, Karnataka",
+        "url": "https://hrdcmysore.ac.in/",
+        "desc": "Official site of UGC-Human Resource Development Centre, University of Mysore, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/ugc-human-resource-development-centre-university-of-mysore-karnataka.svg"
+      },
+      {
+        "title": "University of Mysore, Karnataka",
+        "url": "https://uni-mysore.ac.in/",
+        "desc": "Official site of University of Mysore, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/university-of-mysore-karnataka.svg"
+      },
+      {
+        "title": "Visvesvaraya Trade Promotion Centre, Karnataka",
+        "url": "https://vtpc.karnataka.gov.in/",
+        "desc": "Official site of Visvesvaraya Trade Promotion Centre, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/visvesvaraya-trade-promotion-centre-karnataka.svg"
+      },
+      {
+        "title": "Visveswaraiah Technological University, Belagaiv, Karnataka",
+        "url": "https://vtu.ac.in/",
+        "desc": "Official site of Visveswaraiah Technological University, Belagaiv, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/visveswaraiah-technological-university-belagaiv-karnataka.svg"
+      },
+      {
+        "title": "Visveswaraiah Technological University, Belgaum, Karnataka",
+        "url": "https://results.vtu.ac.in/",
+        "desc": "Official site of Visveswaraiah Technological University, Belgaum, Karnataka, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/visveswaraiah-technological-university-belgaum-karnataka.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Karnataka/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

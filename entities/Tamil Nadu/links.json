@@ -37,6 +37,746 @@
         "desc": "Temple towns and Nilgiri hill-station travel guides.",
         "image": "entities/Tamil Nadu/icons/tamil-nadu-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Agricultural Engineering Department, Tamil Nadu",
+        "url": "https://aed.tn.gov.in/ta",
+        "desc": "Official site of Agricultural Engineering Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/agricultural-engineering-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Agriculture and Farmers Welfare Department, Tamil Nadu",
+        "url": "https://www.tnagrisnet.tn.gov.in/",
+        "desc": "Official site of Agriculture and Farmers Welfare Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/agriculture-and-farmers-welfare-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Alagappa University, Tamil Nadu",
+        "url": "https://www.alagappauniversity.ac.in/",
+        "desc": "Official site of Alagappa University, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/alagappa-university-tamil-nadu.svg"
+      },
+      {
+        "title": "Anna University Regional Campus - Tirunelveli, Tamil Nadu",
+        "url": "https://www.auttvl.ac.in/",
+        "desc": "Official site of Anna University Regional Campus - Tirunelveli, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/anna-university-regional-campus-tirunelveli-tamil-nadu.svg"
+      },
+      {
+        "title": "Anna University Regional Campus (AURCM), Madurai, Tamil Nadu",
+        "url": "https://www.autmdu.in/",
+        "desc": "Official site of Anna University Regional Campus (AURCM), Madurai, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/anna-university-regional-campus-aurcm-madurai-tamil-nadu.svg"
+      },
+      {
+        "title": "Annamalai University, Tamil Nadu",
+        "url": "https://annamalaiuniversity.ac.in/",
+        "desc": "Official site of Annamalai University, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/annamalai-university-tamil-nadu.svg"
+      },
+      {
+        "title": "Arasu Rubber Corporation Limited, Tamil Nadu",
+        "url": "https://arasurubber.tn.gov.in/",
+        "desc": "Official site of Arasu Rubber Corporation Limited, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/arasu-rubber-corporation-limited-tamil-nadu.svg"
+      },
+      {
+        "title": "Archaeology Department, Tamil Nadu",
+        "url": "https://www.tnarch.gov.in/",
+        "desc": "Official site of Archaeology Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/archaeology-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Archives and Historical Research, Tamil Nadu",
+        "url": "https://www.tnarchives.tn.gov.in/",
+        "desc": "Official site of Archives and Historical Research, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/archives-and-historical-research-tamil-nadu.svg"
+      },
+      {
+        "title": "Art and Culture Department, Tamil Nadu",
+        "url": "https://artandculture.tn.gov.in/",
+        "desc": "Official site of Art and Culture Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/art-and-culture-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Backward Classes Most Backward Classes and Minorities Welfare Department, Tamil Nadu",
+        "url": "https://bcmbcmw.tn.gov.in/",
+        "desc": "Official site of Backward Classes Most Backward Classes and Minorities Welfare Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/backward-classes-most-backward-classes-and-minorities-welfare-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Bharathiar University, Coimbatore, Tamil Nadu",
+        "url": "https://b-u.ac.in/",
+        "desc": "Official site of Bharathiar University, Coimbatore, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/bharathiar-university-coimbatore-tamil-nadu.svg"
+      },
+      {
+        "title": "Bharathidasan Institute of Management (BIM), Tiruchirappalli, Tamil Nadu",
+        "url": "https://www.bim.edu/",
+        "desc": "Official site of Bharathidasan Institute of Management (BIM), Tiruchirappalli, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/bharathidasan-institute-of-management-bim-tiruchirappalli-tamil-nadu.svg"
+      },
+      {
+        "title": "Bharathidasan University, Tiruchirappalli, Tamil Nadu",
+        "url": "https://www.bdu.ac.in/",
+        "desc": "Official site of Bharathidasan University, Tiruchirappalli, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/bharathidasan-university-tiruchirappalli-tamil-nadu.svg"
+      },
+      {
+        "title": "Central Electrical Testing Laboratory (CETL), Kakkalur, Tamil Nadu",
+        "url": "https://cetl.tn.gov.in/",
+        "desc": "Official site of Central Electrical Testing Laboratory (CETL), Kakkalur, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/central-electrical-testing-laboratory-cetl-kakkalur-tamil-nadu.svg"
+      },
+      {
+        "title": "Central GST Commissionerate, Coimbatore, Tamil Nadu",
+        "url": "https://coimbatoregst.gov.in/",
+        "desc": "Official site of Central GST Commissionerate, Coimbatore, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/central-gst-commissionerate-coimbatore-tamil-nadu.svg"
+      },
+      {
+        "title": "Chennai Metropolitan Development Authority (CMDA), Tamil Nadu",
+        "url": "https://www.cmdachennai.gov.in/",
+        "desc": "Official site of Chennai Metropolitan Development Authority (CMDA), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/chennai-metropolitan-development-authority-cmda-tamil-nadu.svg"
+      },
+      {
+        "title": "Chennai Rivers Restoration Trust, Tamil Nadu",
+        "url": "https://www.chennairivers.gov.in/",
+        "desc": "Official site of Chennai Rivers Restoration Trust, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/chennai-rivers-restoration-trust-tamil-nadu.svg"
+      },
+      {
+        "title": "Chief Minister's Comprehensive Health Insurance Scheme, Tamil Nadu",
+        "url": "https://cmchistn.com/",
+        "desc": "Official site of Chief Minister's Comprehensive Health Insurance Scheme, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/chief-minister-s-comprehensive-health-insurance-scheme-tamil-nadu.svg"
+      },
+      {
+        "title": "Civil Supplies and Consumer Protection Department, Tamil Nadu",
+        "url": "https://consumer.tn.gov.in/",
+        "desc": "Official site of Civil Supplies and Consumer Protection Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/civil-supplies-and-consumer-protection-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Commissionerate of Employmnet and Traning, Tamil Nadu",
+        "url": "https://skilltraining.tn.gov.in/",
+        "desc": "Official site of Commissionerate of Employmnet and Traning, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/commissionerate-of-employmnet-and-traning-tamil-nadu.svg"
+      },
+      {
+        "title": "Commissionerate of Revenue Administration and Disaster Management, Tamil Nadu",
+        "url": "https://www.cra.tn.gov.in/",
+        "desc": "Official site of Commissionerate of Revenue Administration and Disaster Management, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/commissionerate-of-revenue-administration-and-disaster-management-tamil-nadu.svg"
+      },
+      {
+        "title": "Commissionerate of Rural Development and Panchayat Raj (Training), Tamil Nadu",
+        "url": "https://crdpr.tn.gov.in/",
+        "desc": "Official site of Commissionerate of Rural Development and Panchayat Raj (Training), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/commissionerate-of-rural-development-and-panchayat-raj-training-tamil-nadu.svg"
+      },
+      {
+        "title": "Comprehensive Audit Management System, Tamil Nadu",
+        "url": "https://cams.tn.gov.in/",
+        "desc": "Official site of Comprehensive Audit Management System, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/comprehensive-audit-management-system-tamil-nadu.svg"
+      },
+      {
+        "title": "Court Case Monitoring System, Tamil Nadu",
+        "url": "https://www.ccms.tn.gov.in/",
+        "desc": "Official site of Court Case Monitoring System, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/court-case-monitoring-system-tamil-nadu.svg"
+      },
+      {
+        "title": "CRA, CLA, CLR Management Information System, Tamil Nadu",
+        "url": "https://gdp.tn.gov.in/",
+        "desc": "Official site of CRA, CLA, CLR Management Information System, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/cra-cla-clr-management-information-system-tamil-nadu.svg"
+      },
+      {
+        "title": "Department of Textiles, Tamil Nadu",
+        "url": "https://tntextilesschemes.tn.gov.in/",
+        "desc": "Official site of Department of Textiles, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/department-of-textiles-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate for Welfare of the Differently Abled, Tamil Nadu",
+        "url": "https://www.scd.tn.gov.in/",
+        "desc": "Official site of Directorate for Welfare of the Differently Abled, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-for-welfare-of-the-differently-abled-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Boilers, Tamil Nadu",
+        "url": "https://www.boilers.tn.gov.in/",
+        "desc": "Official site of Directorate of Boilers, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-boilers-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Collegiate Education, Tamil Nadu",
+        "url": "https://www.tndce.tn.gov.in/",
+        "desc": "Official site of Directorate of Collegiate Education, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-collegiate-education-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Ex-Servicemen's Welfare, Tamil Nadu",
+        "url": "https://www.exwel.tn.gov.in/",
+        "desc": "Official site of Directorate of Ex-Servicemen's Welfare, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-ex-servicemen-s-welfare-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Government Examinations, Tamil Nadu",
+        "url": "https://www.dge.tn.gov.in/",
+        "desc": "Official site of Directorate of Government Examinations, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-government-examinations-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Industrial Safety and Health, Tamil Nadu",
+        "url": "https://dish.tn.gov.in/",
+        "desc": "Official site of Directorate of Industrial Safety and Health, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-industrial-safety-and-health-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Pension Tamil Nadu",
+        "url": "https://www.tn.gov.in/dop",
+        "desc": "Official site of Directorate of Pension Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-pension-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Prosecution, Tamil Nadu",
+        "url": "https://prosecution.tn.gov.in/",
+        "desc": "Official site of Directorate of Prosecution, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-prosecution-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Technical Education - Chennai, Tamil Nadu",
+        "url": "https://dte.tn.gov.in/",
+        "desc": "Official site of Directorate of Technical Education - Chennai, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-technical-education-chennai-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Town and Country Planning, Tamil Nadu",
+        "url": "https://tcp.tn.gov.in/",
+        "desc": "Official site of Directorate of Town and Country Planning, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-town-and-country-planning-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Town Panchayats, Tamil Nadu",
+        "url": "https://www.tn.gov.in/dtp",
+        "desc": "Official site of Directorate of Town Panchayats, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-town-panchayats-tamil-nadu.svg"
+      },
+      {
+        "title": "Directorate of Vigilance & Anti-Corruption, Tamil Nadu",
+        "url": "https://www.dvac.tn.gov.in/",
+        "desc": "Official site of Directorate of Vigilance & Anti-Corruption, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/directorate-of-vigilance-and-anti-corruption-tamil-nadu.svg"
+      },
+      {
+        "title": "e-Payment System, Tamil Nadu",
+        "url": "https://tnregipayment.gov.in/",
+        "desc": "Official site of e-Payment System, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/e-payment-system-tamil-nadu.svg"
+      },
+      {
+        "title": "Economic Offences Wing, Tamil Nadu",
+        "url": "https://www.tneow.gov.in/",
+        "desc": "Official site of Economic Offences Wing, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/economic-offences-wing-tamil-nadu.svg"
+      },
+      {
+        "title": "EIACP PC-HuB State of Environment and Related Issues, Tamil Nadu",
+        "url": "https://tnenvis.nic.in/",
+        "desc": "Official site of EIACP PC-HuB State of Environment and Related Issues, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/eiacp-pc-hub-state-of-environment-and-related-issues-tamil-nadu.svg"
+      },
+      {
+        "title": "Electronics Corporation of Tamil Nadu Ltd. (ELCOT), Tamil Nadu",
+        "url": "https://www.elcot.in/",
+        "desc": "Official site of Electronics Corporation of Tamil Nadu Ltd. (ELCOT), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/electronics-corporation-of-tamil-nadu-ltd-elcot-tamil-nadu.svg"
+      },
+      {
+        "title": "Employment and Training Department, Tamil Nadu",
+        "url": "https://employmentexchange.tn.gov.in/",
+        "desc": "Official site of Employment and Training Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/employment-and-training-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Environment and Climate Change Department, Tamil Nadu",
+        "url": "https://www.environment.tn.gov.in/",
+        "desc": "Official site of Environment and Climate Change Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/environment-and-climate-change-department-tamil-nadu.svg"
+      },
+      {
+        "title": "eProcurement System, Tamil Nadu",
+        "url": "https://tntenders.gov.in/",
+        "desc": "Official site of eProcurement System, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/eprocurement-system-tamil-nadu.svg"
+      },
+      {
+        "title": "Examination Results, Tamil Nadu",
+        "url": "https://tnresults.nic.in/",
+        "desc": "Official site of Examination Results, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/examination-results-tamil-nadu.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Tamil Nadu",
+        "url": "https://financedept.tn.gov.in/",
+        "desc": "Official site of Finance Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/finance-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Fire and Rescue Services, Tamil Nadu",
+        "url": "https://www.tnfrs.tn.gov.in/",
+        "desc": "Official site of Fire and Rescue Services, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/fire-and-rescue-services-tamil-nadu.svg"
+      },
+      {
+        "title": "Fisheries Department, Tamil Nadu",
+        "url": "https://www.fisheries.tn.gov.in/",
+        "desc": "Official site of Fisheries Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/fisheries-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Food Safety and Drug Administration Department, Tamil Nadu",
+        "url": "https://www.drugscontrol.tn.gov.in/",
+        "desc": "Official site of Food Safety and Drug Administration Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/food-safety-and-drug-administration-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Forensic Sciences Department, Tamil Nadu",
+        "url": "https://www.forensic.tn.gov.in/",
+        "desc": "Official site of Forensic Sciences Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/forensic-sciences-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Government Budget Text 2023-2024, Tamil Nadu",
+        "url": "https://www.tnbudget.tn.gov.in/",
+        "desc": "Official site of Government Budget Text 2023-2024, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/government-budget-text-2023-2024-tamil-nadu.svg"
+      },
+      {
+        "title": "Government College of Engineering (GCE), Salem, Tamil Nadu",
+        "url": "https://gcesalem.edu.in/",
+        "desc": "Official site of Government College of Engineering (GCE), Salem, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/government-college-of-engineering-gce-salem-tamil-nadu.svg"
+      },
+      {
+        "title": "Government College of Technology, Coimbatore, Tamil Nadu",
+        "url": "https://gct.ac.in/",
+        "desc": "Official site of Government College of Technology, Coimbatore, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/government-college-of-technology-coimbatore-tamil-nadu.svg"
+      },
+      {
+        "title": "Handlooms Department, Tamil Nadu",
+        "url": "https://www.tnhandlooms.tn.gov.in/english",
+        "desc": "Official site of Handlooms Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/handlooms-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Health and Family Welfare Department, Tamil Nadu",
+        "url": "https://tnhealth.tn.gov.in/",
+        "desc": "Official site of Health and Family Welfare Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/health-and-family-welfare-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Highways Department, Tamil Nadu",
+        "url": "https://www.tnhighways.tn.gov.in/",
+        "desc": "Official site of Highways Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/highways-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Hindu Religious & Charitable Endowments Department, Tamil Nadu",
+        "url": "https://hrce.tn.gov.in/hrcehome/index.php",
+        "desc": "Official site of Hindu Religious & Charitable Endowments Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/hindu-religious-and-charitable-endowments-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Horticulture and Plantation Crops Department, Tamil Nadu",
+        "url": "https://www.tnhorticulture.tn.gov.in/",
+        "desc": "Official site of Horticulture and Plantation Crops Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/horticulture-and-plantation-crops-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Information Technology Department, Tamil Nadu",
+        "url": "https://it.tn.gov.in/",
+        "desc": "Official site of Information Technology Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/information-technology-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Information Technology Park, Chennai (TIDEL Park), Tamil Nadu",
+        "url": "https://www.tidelpark.com/",
+        "desc": "Official site of Information Technology Park, Chennai (TIDEL Park), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/information-technology-park-chennai-tidel-park-tamil-nadu.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Labour Department, Tamil Nadu",
+        "url": "https://labour.tn.gov.in/",
+        "desc": "Official site of Labour Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/labour-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Law Department, Tamil Nadu",
+        "url": "https://www.tn.gov.in/department/19",
+        "desc": "Official site of Law Department, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/law-department-tamil-nadu.svg"
+      },
+      {
+        "title": "Madurai Kamaraj University, Tamil Nadu",
+        "url": "https://mkuniversity.ac.in/",
+        "desc": "Official site of Madurai Kamaraj University, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/madurai-kamaraj-university-tamil-nadu.svg"
+      },
+      {
+        "title": "Manonmaniam Sundaranar University, Tamil Nadu",
+        "url": "https://www.msuniv.ac.in/",
+        "desc": "Official site of Manonmaniam Sundaranar University, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/manonmaniam-sundaranar-university-tamil-nadu.svg"
+      },
+      {
+        "title": "Medical Services Recruitment Board (MRB), Tamil Nadu",
+        "url": "https://www.mrb.tn.gov.in/",
+        "desc": "Official site of Medical Services Recruitment Board (MRB), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/medical-services-recruitment-board-mrb-tamil-nadu.svg"
+      },
+      {
+        "title": "Metropolitan Transport Corporation (Chennai) Ltd., Tamil Nadu",
+        "url": "https://mtcbus.tn.gov.in/",
+        "desc": "Official site of Metropolitan Transport Corporation (Chennai) Ltd., Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/metropolitan-transport-corporation-chennai-ltd-tamil-nadu.svg"
+      },
+      {
+        "title": "Mineral Management System, Tamil Nadu",
+        "url": "https://mimas.tn.gov.in/",
+        "desc": "Official site of Mineral Management System, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/mineral-management-system-tamil-nadu.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Mother Teresa Women's University, Kodaikanal, Tamil Nadu",
+        "url": "https://www.motherteresawomenuniv.ac.in/",
+        "desc": "Official site of Mother Teresa Women's University, Kodaikanal, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/mother-teresa-women-s-university-kodaikanal-tamil-nadu.svg"
+      },
+      {
+        "title": "Mudhalvar Marundhagam Portal",
+        "url": "https://mudhalvarmarundhagam.tn.gov.in/",
+        "desc": "Official site of Mudhalvar Marundhagam Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/mudhalvar-marundhagam-portal.svg"
+      },
+      {
+        "title": "MyGov Tamil Nadu",
+        "url": "https://tamilnadu.mygov.in/",
+        "desc": "Official site of MyGov Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/mygov-tamil-nadu.svg"
+      },
+      {
+        "title": "Namma School Namma Ooru Palli (NSNOP), Tamil Nadu",
+        "url": "https://nammaschool.tnschools.gov.in/",
+        "desc": "Official site of Namma School Namma Ooru Palli (NSNOP), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/namma-school-namma-ooru-palli-nsnop-tamil-nadu.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Online Citizen Services Portal, Tamil Nadu",
+        "url": "https://edistricts.tn.gov.in:8443/certificates_csc",
+        "desc": "Official site of Online Citizen Services Portal, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/online-citizen-services-portal-tamil-nadu.svg"
+      },
+      {
+        "title": "Open Government Data Portal, Tamil Nadu",
+        "url": "https://tn.data.gov.in/",
+        "desc": "Official site of Open Government Data Portal, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/open-government-data-portal-tamil-nadu.svg"
+      },
+      {
+        "title": "Overseas Manpower Corporation Ltd., Tamil Nadu",
+        "url": "https://omcmanpower.tn.gov.in/",
+        "desc": "Official site of Overseas Manpower Corporation Ltd., Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/overseas-manpower-corporation-ltd-tamil-nadu.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/passport-seva.svg"
+      },
+      {
+        "title": "Periyar University, Tamil Nadu",
+        "url": "https://www.periyaruniversity.ac.in/",
+        "desc": "Official site of Periyar University, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/periyar-university-tamil-nadu.svg"
+      },
+      {
+        "title": "Public Distribution Scheme (PDS), Tamil Nadu",
+        "url": "https://tnpds.gov.in/",
+        "desc": "Official site of Public Distribution Scheme (PDS), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/public-distribution-scheme-pds-tamil-nadu.svg"
+      },
+      {
+        "title": "Registrar of Cooperative Societies, Tamil Nadu",
+        "url": "https://rcs.tn.gov.in/",
+        "desc": "Official site of Registrar of Cooperative Societies, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/registrar-of-cooperative-societies-tamil-nadu.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Single Window Portal (Business-Related Approvals/ Licenses/ Clearances/ NOCs), Tamil Nadu",
+        "url": "https://tnswp.com/",
+        "desc": "Official site of Single Window Portal (Business-Related Approvals/ Licenses/ Clearances/ NOCs), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/single-window-portal-business-related-approvals-licenses-clearances-nocs-tamil-nadu.svg"
+      },
+      {
+        "title": "State Human Rights Commission, Tamil Nadu",
+        "url": "https://www.shrc.tn.gov.in/",
+        "desc": "Official site of State Human Rights Commission, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/state-human-rights-commission-tamil-nadu.svg"
+      },
+      {
+        "title": "State Industries Promotion Corporation of Tamil Nadu Limited (SIPCOT), Tamil Nadu",
+        "url": "https://sipcot.tn.gov.in/",
+        "desc": "Official site of State Industries Promotion Corporation of Tamil Nadu Limited (SIPCOT), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/state-industries-promotion-corporation-of-tamil-nadu-limited-sipcot-tamil-nadu.svg"
+      },
+      {
+        "title": "State Planning Commission (SPC), Tamil Nadu",
+        "url": "https://www.spc.tn.gov.in/",
+        "desc": "Official site of State Planning Commission (SPC), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/state-planning-commission-spc-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Adi Dravidar Housing and Development Corporation (TAHDCO), Tamil Nadu",
+        "url": "https://www.tahdco.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Adi Dravidar Housing and Development Corporation (TAHDCO), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-adi-dravidar-housing-and-development-corporation-tahdco-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Agricultural University (TNAU), Tamil Nadu",
+        "url": "https://www.tnau.ac.in/",
+        "desc": "Official site of Tamil Nadu Agricultural University (TNAU), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-agricultural-university-tnau-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Cooperative Marketing Federation Limited (TANFED), Tamil Nadu",
+        "url": "https://www.tanfed.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Cooperative Marketing Federation Limited (TANFED), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-cooperative-marketing-federation-limited-tanfed-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Corporation for Development of Women (TNCDW), Tamil Nadu",
+        "url": "https://tncdw.org/",
+        "desc": "Official site of Tamil Nadu Corporation for Development of Women (TNCDW), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-corporation-for-development-of-women-tncdw-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu e-Governance Agency, Tamil Nadu",
+        "url": "https://tnega.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu e-Governance Agency, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-e-governance-agency-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Electrical Inspectorate, Tamil Nadu",
+        "url": "https://www.tnei.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Electrical Inspectorate, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-electrical-inspectorate-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Electricity Regulatory Commission (TNERC), Tamil Nadu",
+        "url": "https://tnerc.gov.in/",
+        "desc": "Official site of Tamil Nadu Electricity Regulatory Commission (TNERC), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-electricity-regulatory-commission-tnerc-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Forest Plantation Corporation Limited (TAFCORN), Tamil Nadu",
+        "url": "https://www.tafcorn.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Forest Plantation Corporation Limited (TAFCORN), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-forest-plantation-corporation-limited-tafcorn-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Green Climate Company (TNGCC)",
+        "url": "https://www.tngcc.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Green Climate Company (TNGCC), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-green-climate-company-tngcc.svg"
+      },
+      {
+        "title": "Tamil Nadu Housing Board, Tamil Nadu",
+        "url": "https://tnhb.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Housing Board, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-housing-board-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Information Commission, Tamil Nadu",
+        "url": "https://www.tnsic.gov.in/",
+        "desc": "Official site of Tamil Nadu Information Commission, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-information-commission-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Infrastructure Development Board, Tamil Nadu",
+        "url": "https://tnidb.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Infrastructure Development Board, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-infrastructure-development-board-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Institute of Urban Studies (TNIUS), Coimbatore, Tamil Nadu",
+        "url": "https://www.tniuscbe.org/",
+        "desc": "Official site of Tamil Nadu Institute of Urban Studies (TNIUS), Coimbatore, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-institute-of-urban-studies-tnius-coimbatore-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Institute of Urban Studies, Tamil Nadu",
+        "url": "https://www.tnius.org/",
+        "desc": "Official site of Tamil Nadu Institute of Urban Studies, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-institute-of-urban-studies-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu IT Nanban Portal",
+        "url": "https://www.itnanban.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu IT Nanban Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-it-nanban-portal.svg"
+      },
+      {
+        "title": "Tamil Nadu Maritime Board, Tamil Nadu",
+        "url": "https://www.tnmaritime.com/",
+        "desc": "Official site of Tamil Nadu Maritime Board, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-maritime-board-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Medical Services Corporation Limited (TNMSC), Tamil Nadu",
+        "url": "https://tnmsc.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Medical Services Corporation Limited (TNMSC), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-medical-services-corporation-limited-tnmsc-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Open University, Tamil Nadu",
+        "url": "https://www.tnou.ac.in/",
+        "desc": "Official site of Tamil Nadu Open University, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-open-university-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Panchayat Tax Portal",
+        "url": "https://vptax.tnrd.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Panchayat Tax Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-panchayat-tax-portal.svg"
+      },
+      {
+        "title": "Tamil Nadu Physical Education and Sports University, Chennai, Tamil Nadu",
+        "url": "https://tnpesu.org/",
+        "desc": "Official site of Tamil Nadu Physical Education and Sports University, Chennai, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-physical-education-and-sports-university-chennai-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Pollution Control Board (TNPCB), Tamil Nadu",
+        "url": "https://tnpcb.gov.in/",
+        "desc": "Official site of Tamil Nadu Pollution Control Board (TNPCB), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-pollution-control-board-tnpcb-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Skill Development Corporation (TNSDC), Tamil Nadu",
+        "url": "https://www.tnskill.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Skill Development Corporation (TNSDC), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-skill-development-corporation-tnsdc-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu Small Industries Corporation Limited",
+        "url": "https://www.tansismart.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Small Industries Corporation Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-small-industries-corporation-limited.svg"
+      },
+      {
+        "title": "Tamil Nadu Small Industries Corporation Limited (TANSI), Tamil Nadu",
+        "url": "https://tansi.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu Small Industries Corporation Limited (TANSI), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-small-industries-corporation-limited-tansi-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu State Biodiversity Board, Tamil Nadu",
+        "url": "https://tnbb.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu State Biodiversity Board, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-state-biodiversity-board-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu State Disaster Management Authority (TNSDMA), Tamil Nadu",
+        "url": "https://tnsdma.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu State Disaster Management Authority (TNSDMA), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-state-disaster-management-authority-tnsdma-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamil Nadu State Land Use Research Board",
+        "url": "https://tnslurb.tn.gov.in/",
+        "desc": "Official site of Tamil Nadu State Land Use Research Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamil-nadu-state-land-use-research-board.svg"
+      },
+      {
+        "title": "Tamilnadu Civil Supplies Corporation, Tamil Nadu",
+        "url": "https://www.tncsc.tn.gov.in/",
+        "desc": "Official site of Tamilnadu Civil Supplies Corporation, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamilnadu-civil-supplies-corporation-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamilnadu Magnesite Limited (TANMAG), Tamil Nadu",
+        "url": "https://tanmag.org/",
+        "desc": "Official site of Tamilnadu Magnesite Limited (TANMAG), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamilnadu-magnesite-limited-tanmag-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamilnadu News Print And Papers Ltd. (TNPL), Tamil Nadu",
+        "url": "https://www.tnpl.com/",
+        "desc": "Official site of Tamilnadu News Print And Papers Ltd. (TNPL), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamilnadu-news-print-and-papers-ltd-tnpl-tamil-nadu.svg"
+      },
+      {
+        "title": "Tamilnadu Single Window Portal for Planning Permission",
+        "url": "https://onlineppa.tn.gov.in/",
+        "desc": "Official site of Tamilnadu Single Window Portal for Planning Permission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamilnadu-single-window-portal-for-planning-permission.svg"
+      },
+      {
+        "title": "Tamilnadu Trade Promotion Organization (TNTPO), Tamil Nadu",
+        "url": "https://www.chennaitradecentre.org/",
+        "desc": "Official site of Tamilnadu Trade Promotion Organization (TNTPO), Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/tamilnadu-trade-promotion-organization-tntpo-tamil-nadu.svg"
+      },
+      {
+        "title": "Virtual Learning Portal, Commissionerate of Employment & Training, Tamil Nadu",
+        "url": "https://tamilnaducareerservices.tn.gov.in/",
+        "desc": "Official site of Virtual Learning Portal, Commissionerate of Employment & Training, Tamil Nadu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/virtual-learning-portal-commissionerate-of-employment-and-training-tamil-nadu.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tamil Nadu/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

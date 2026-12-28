@@ -37,6 +37,812 @@
         "desc": "Tiger reserves, temples and heritage-fort travel guides.",
         "image": "entities/Madhya Pradesh/icons/mp-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Accredited Social Health Activist (ASHA), National Health Mission, Madhya Pradesh",
+        "url": "https://asha.mp.gov.in/",
+        "desc": "Official site of Accredited Social Health Activist (ASHA), National Health Mission, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/accredited-social-health-activist-asha-national-health-mission-madhya-pradesh.svg"
+      },
+      {
+        "title": "Animal Husbandry Department, Madhya Pradesh",
+        "url": "https://mpdah.gov.in/",
+        "desc": "Official site of Animal Husbandry Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/animal-husbandry-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Arid Forest Research Institute, Madhya Pradesh",
+        "url": "https://afri.icfre.gov.in/",
+        "desc": "Official site of Arid Forest Research Institute, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/arid-forest-research-institute-madhya-pradesh.svg"
+      },
+      {
+        "title": "AYUSH Counselling, Madhya Pradesh",
+        "url": "https://ayush.mponline.gov.in/",
+        "desc": "Official site of AYUSH Counselling, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/ayush-counselling-madhya-pradesh.svg"
+      },
+      {
+        "title": "Backward Classes and Minorities Welfare Department, Madhya Pradesh",
+        "url": "https://mp.gov.in/backward-classes-minorities-welfare-department",
+        "desc": "Official site of Backward Classes and Minorities Welfare Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/backward-classes-and-minorities-welfare-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Bhopal Division, Madhya Pradesh",
+        "url": "https://bhopaldivisionmp.nic.in/",
+        "desc": "Official site of Bhopal Division, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/bhopal-division-madhya-pradesh.svg"
+      },
+      {
+        "title": "Bhopal Gas Tragedy Relief and Rehabilitation Department, Madhya Pradesh",
+        "url": "https://www.bgtrrdmp.mp.gov.in/",
+        "desc": "Official site of Bhopal Gas Tragedy Relief and Rehabilitation Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/bhopal-gas-tragedy-relief-and-rehabilitation-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Board of Revenue, Madhya Pradesh",
+        "url": "https://boardofrevenue.mp.gov.in/",
+        "desc": "Official site of Board of Revenue, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/board-of-revenue-madhya-pradesh.svg"
+      },
+      {
+        "title": "Capital Project Administration, Bhopal, Madhya Pradesh",
+        "url": "https://cpamp.nic.in/",
+        "desc": "Official site of Capital Project Administration, Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/capital-project-administration-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Central Academy For Police Training, Madhya Pradesh",
+        "url": "https://capt.gov.in/",
+        "desc": "Official site of Central Academy For Police Training, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/central-academy-for-police-training-madhya-pradesh.svg"
+      },
+      {
+        "title": "Centre for Entrepreneurship Development, Madhya Pradesh",
+        "url": "https://cedmapindia.mp.gov.in/",
+        "desc": "Official site of Centre for Entrepreneurship Development, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/centre-for-entrepreneurship-development-madhya-pradesh.svg"
+      },
+      {
+        "title": "Centre for Research and Industrial Staff Performance, Madhya Pradesh",
+        "url": "https://crisp.mp.gov.in/",
+        "desc": "Official site of Centre for Research and Industrial Staff Performance, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/centre-for-research-and-industrial-staff-performance-madhya-pradesh.svg"
+      },
+      {
+        "title": "Chayan Portal, Madhya Pradesh",
+        "url": "https://chayan.mponline.gov.in/",
+        "desc": "Official site of Chayan Portal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/chayan-portal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Chief Engineer (E/S) and Chief Electrical Inspector, Madhya Pradesh",
+        "url": "https://cei.mp.gov.in/",
+        "desc": "Official site of Chief Engineer (E/S) and Chief Electrical Inspector, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/chief-engineer-e-s-and-chief-electrical-inspector-madhya-pradesh.svg"
+      },
+      {
+        "title": "Chief Minister Ladli Behna Yojana, Madhya Pradesh",
+        "url": "https://cmladlibahna.mp.gov.in/",
+        "desc": "Official site of Chief Minister Ladli Behna Yojana, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/chief-minister-ladli-behna-yojana-madhya-pradesh.svg"
+      },
+      {
+        "title": "Citizen Engagement and Resolution Platform, Madhya Pradesh",
+        "url": "https://helpdesk.mponline.gov.in/",
+        "desc": "Official site of Citizen Engagement and Resolution Platform, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/citizen-engagement-and-resolution-platform-madhya-pradesh.svg"
+      },
+      {
+        "title": "Civil Aviation Department, Madhya Pradesh",
+        "url": "https://aviation.mp.gov.in/",
+        "desc": "Official site of Civil Aviation Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/civil-aviation-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Co-operation Department, Madhya Pradesh",
+        "url": "https://www.cooperatives.mp.gov.in/",
+        "desc": "Official site of Co-operation Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/co-operation-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Commercial Taxes Department, Madhya Pradesh",
+        "url": "https://mptax.mp.gov.in/",
+        "desc": "Official site of Commercial Taxes Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/commercial-taxes-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Commissioner of Land Records, Madhya Pradesh",
+        "url": "https://mpbhulekh.gov.in/",
+        "desc": "Official site of Commissioner of Land Records, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/commissioner-of-land-records-madhya-pradesh.svg"
+      },
+      {
+        "title": "Commissioner, Gwalior Division, Madhya Pradesh",
+        "url": "https://gwaliordivisionmp.nic.in/",
+        "desc": "Official site of Commissioner, Gwalior Division, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/commissioner-gwalior-division-madhya-pradesh.svg"
+      },
+      {
+        "title": "Commissioner, Sagar Division, Madhya Pradesh",
+        "url": "https://sagardivisionmp.nic.in/",
+        "desc": "Official site of Commissioner, Sagar Division, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/commissioner-sagar-division-madhya-pradesh.svg"
+      },
+      {
+        "title": "Computer Proficiency Certification Test (CPCT), Madhya Pradesh",
+        "url": "https://www.cpct.mp.gov.in/",
+        "desc": "Official site of Computer Proficiency Certification Test (CPCT), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/computer-proficiency-certification-test-cpct-madhya-pradesh.svg"
+      },
+      {
+        "title": "Culture Department, Madhya Pradesh",
+        "url": "https://www.culturemp.in/",
+        "desc": "Official site of Culture Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/culture-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Devi Ahilya Vishwavidyalaya, Indore, Madhya Pradesh",
+        "url": "https://www.dauniv.ac.in/",
+        "desc": "Official site of Devi Ahilya Vishwavidyalaya, Indore, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/devi-ahilya-vishwavidyalaya-indore-madhya-pradesh.svg"
+      },
+      {
+        "title": "Digital Repository of Acts and Rules, Madhya Pradesh",
+        "url": "https://www.code.mp.gov.in/",
+        "desc": "Official site of Digital Repository of Acts and Rules, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/digital-repository-of-acts-and-rules-madhya-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Estates, Madhya Pradesh",
+        "url": "https://sampada.mp.gov.in/",
+        "desc": "Official site of Directorate of Estates, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/directorate-of-estates-madhya-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Institutional Finance, Madhya Pradesh",
+        "url": "https://www.dif.mp.gov.in/",
+        "desc": "Official site of Directorate of Institutional Finance, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/directorate-of-institutional-finance-madhya-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Medical Education, Madhya Pradesh",
+        "url": "https://medicaleducation.mp.gov.in/",
+        "desc": "Official site of Directorate of Medical Education, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/directorate-of-medical-education-madhya-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Pension Provident Fund and Insurance (DoPPFI), Madhya Pradesh",
+        "url": "https://www.pension.mp.gov.in/",
+        "desc": "Official site of Directorate of Pension Provident Fund and Insurance (DoPPFI), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/directorate-of-pension-provident-fund-and-insurance-doppfi-madhya-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Sainik Welfare, Madhya Pradesh",
+        "url": "https://www.sainikkalyan.mp.gov.in/",
+        "desc": "Official site of Directorate of Sainik Welfare, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/directorate-of-sainik-welfare-madhya-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Technical Education, Madhya Pradesh",
+        "url": "https://www.mptesde.mp.gov.in/index.php",
+        "desc": "Official site of Directorate of Technical Education, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/directorate-of-technical-education-madhya-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Town and Country Planning, Madhya Pradesh",
+        "url": "https://mptownplan.gov.in/",
+        "desc": "Official site of Directorate of Town and Country Planning, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/directorate-of-town-and-country-planning-madhya-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Treasuries & Accounts, Madhya Pradesh",
+        "url": "https://mptreasury.gov.in/",
+        "desc": "Official site of Directorate of Treasuries & Accounts, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/directorate-of-treasuries-and-accounts-madhya-pradesh.svg"
+      },
+      {
+        "title": "Disaster Management Institute (DMI), Madhya Pradesh",
+        "url": "https://dmibhopal.mp.gov.in/",
+        "desc": "Official site of Disaster Management Institute (DMI), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/disaster-management-institute-dmi-madhya-pradesh.svg"
+      },
+      {
+        "title": "Districts Portal, Madhya Pradesh",
+        "url": "https://mpdistricts.nic.in/",
+        "desc": "Official site of Districts Portal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/districts-portal-madhya-pradesh.svg"
+      },
+      {
+        "title": "e-Mandi Portal, Madhya Pradesh",
+        "url": "https://eanugya.mp.gov.in/",
+        "desc": "Official site of e-Mandi Portal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/e-mandi-portal-madhya-pradesh.svg"
+      },
+      {
+        "title": "e-Nagar Palika, Madhya Pradesh",
+        "url": "https://www.mpenagarpalika.gov.in/",
+        "desc": "Official site of e-Nagar Palika, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/e-nagar-palika-madhya-pradesh.svg"
+      },
+      {
+        "title": "e-Uparjan, Online Procurement Monitoring System, Madhya Pradesh",
+        "url": "https://www.mpeuparjan.nic.in/",
+        "desc": "Official site of e-Uparjan, Online Procurement Monitoring System, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/e-uparjan-online-procurement-monitoring-system-madhya-pradesh.svg"
+      },
+      {
+        "title": "Economic Offences Wing, Madhya Pradesh",
+        "url": "https://eow.mp.gov.in/",
+        "desc": "Official site of Economic Offences Wing, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/economic-offences-wing-madhya-pradesh.svg"
+      },
+      {
+        "title": "Education Portal 2.0, Madhya Pradesh",
+        "url": "https://shikshaportal.mp.gov.in/",
+        "desc": "Official site of Education Portal 2.0, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/education-portal-2-0-madhya-pradesh.svg"
+      },
+      {
+        "title": "Energy Department, Madhya Pradesh",
+        "url": "https://energy.mp.gov.in/",
+        "desc": "Official site of Energy Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/energy-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Environment Surveillance Centre (M.P Pollution Control Board), Madhya Pradesh",
+        "url": "https://erc.mp.gov.in/",
+        "desc": "Official site of Environment Surveillance Centre (M.P Pollution Control Board), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/environment-surveillance-centre-m-p-pollution-control-board-madhya-pradesh.svg"
+      },
+      {
+        "title": "Environmental Planning & Coordination Organisation (EPCO), Madhya Pradesh",
+        "url": "https://epco.mp.gov.in/",
+        "desc": "Official site of Environmental Planning & Coordination Organisation (EPCO), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/environmental-planning-and-coordination-organisation-epco-madhya-pradesh.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Madhya Pradesh",
+        "url": "https://www.finance.mp.gov.in/",
+        "desc": "Official site of Finance Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/finance-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Food and Drugs Administration, Madhya Pradesh",
+        "url": "https://cfdamp.nic.in/",
+        "desc": "Official site of Food and Drugs Administration, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/food-and-drugs-administration-madhya-pradesh.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Protection Department, Madhya Pradesh",
+        "url": "https://www.food.mp.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Protection Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/food-civil-supplies-and-consumer-protection-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Forest Department, Madhya Pradesh",
+        "url": "https://mpforest.gov.in/",
+        "desc": "Official site of Forest Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/forest-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "General Administration Department, Madhya Pradesh",
+        "url": "https://www.gad.mp.gov.in/",
+        "desc": "Official site of General Administration Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/general-administration-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Government Holkar (Model, Autonomous) Science College, Indore, Madhya Pradesh",
+        "url": "https://www.collegeholkar.org/",
+        "desc": "Official site of Government Holkar (Model, Autonomous) Science College, Indore, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/government-holkar-model-autonomous-science-college-indore-madhya-pradesh.svg"
+      },
+      {
+        "title": "Higher Education Department, Madhya Pradesh",
+        "url": "https://highereducation.mp.gov.in/",
+        "desc": "Official site of Higher Education Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/higher-education-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Home Department, Madhya Pradesh",
+        "url": "https://home.mp.gov.in/",
+        "desc": "Official site of Home Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/home-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Horticulture and Food Processing Department, Madhya Pradesh",
+        "url": "https://www.mphorticulture.gov.in/",
+        "desc": "Official site of Horticulture and Food Processing Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/horticulture-and-food-processing-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Housing and Environment Department, Madhya Pradesh",
+        "url": "https://www.mphed.nic.in/",
+        "desc": "Official site of Housing and Environment Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/housing-and-environment-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "ICFRE - Tropical Forest Research Institute, Jabalpur, Madhya Pradesh",
+        "url": "https://tfri.icfre.gov.in/",
+        "desc": "Official site of ICFRE - Tropical Forest Research Institute, Jabalpur, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/icfre-tropical-forest-research-institute-jabalpur-madhya-pradesh.svg"
+      },
+      {
+        "title": "IForms MPOnline Limited Portal",
+        "url": "https://iforms.mponline.gov.in/",
+        "desc": "Official site of IForms MPOnline Limited Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/iforms-mponline-limited-portal.svg"
+      },
+      {
+        "title": "Income Tax Department, Madhya Pradesh and Chhattisgarh",
+        "url": "https://incometaxmpcg.gov.in/",
+        "desc": "Official site of Income Tax Department, Madhya Pradesh and Chhattisgarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/income-tax-department-madhya-pradesh-and-chhattisgarh.svg"
+      },
+      {
+        "title": "Indian Systems of Medicine and Homoeopathy (AYUSH) Department, Madhya Pradesh",
+        "url": "https://ayush.mp.gov.in/",
+        "desc": "Official site of Indian Systems of Medicine and Homoeopathy (AYUSH) Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/indian-systems-of-medicine-and-homoeopathy-ayush-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Indore Special Economic Zone, Madhya Pradesh",
+        "url": "https://indoresez.gov.in/",
+        "desc": "Official site of Indore Special Economic Zone, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/indore-special-economic-zone-madhya-pradesh.svg"
+      },
+      {
+        "title": "Industrial Policy and Investment Promotion Department, Madhya Pradesh",
+        "url": "https://www.mpindustry.gov.in/",
+        "desc": "Official site of Industrial Policy and Investment Promotion Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/industrial-policy-and-investment-promotion-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Jail Department, Madhya Pradesh",
+        "url": "https://jail.mp.gov.in/en",
+        "desc": "Official site of Jail Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/jail-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Jal Samagra, Madhya Pradesh Jal Nigam Limited",
+        "url": "https://jalsamagra.mp.gov.in/",
+        "desc": "Official site of Jal Samagra, Madhya Pradesh Jal Nigam Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/jal-samagra-madhya-pradesh-jal-nigam-limited.svg"
+      },
+      {
+        "title": "Jawaharlal Nehru Cancer Hospital & Research Centre (JNCHRC), Bhopal, Madhya Pradesh",
+        "url": "https://www.jnchrc.com/",
+        "desc": "Official site of Jawaharlal Nehru Cancer Hospital & Research Centre (JNCHRC), Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/jawaharlal-nehru-cancer-hospital-and-research-centre-jnchrc-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Jiwaji University, Gwalior, Madhya Pradesh",
+        "url": "https://www.jiwaji.edu/",
+        "desc": "Official site of Jiwaji University, Gwalior, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/jiwaji-university-gwalior-madhya-pradesh.svg"
+      },
+      {
+        "title": "Labour Department, Madhya Pradesh",
+        "url": "https://labour.mponline.gov.in/",
+        "desc": "Official site of Labour Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/labour-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "Law and Legislative Department, Madhya Pradesh",
+        "url": "https://www.law.mp.gov.in/en",
+        "desc": "Official site of Law and Legislative Department, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/law-and-legislative-department-madhya-pradesh.svg"
+      },
+      {
+        "title": "List of District Magistrates, Madhya Pradesh",
+        "url": "https://bhopal.nic.in/en/dm-profiles",
+        "desc": "Official site of List of District Magistrates, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/list-of-district-magistrates-madhya-pradesh.svg"
+      },
+      {
+        "title": "Lokayukt Organisation, Madhya Pradesh",
+        "url": "https://mplokayukt.nic.in/",
+        "desc": "Official site of Lokayukt Organisation, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/lokayukt-organisation-madhya-pradesh.svg"
+      },
+      {
+        "title": "M.P Power Generating Company Limited (MPPGCL), Madhya Pradesh",
+        "url": "https://www.mppgcl.mp.gov.in/",
+        "desc": "Official site of M.P Power Generating Company Limited (MPPGCL), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/m-p-power-generating-company-limited-mppgcl-madhya-pradesh.svg"
+      },
+      {
+        "title": "M.P. Biotechnology Council Bhopal, Madhya Pradesh",
+        "url": "https://www.mpbiotech.nic.in/",
+        "desc": "Official site of M.P. Biotechnology Council Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/m-p-biotechnology-council-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "M.P. Employees Selection Board, Madhya Pradesh",
+        "url": "https://esb.mp.gov.in/",
+        "desc": "Official site of M.P. Employees Selection Board, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/m-p-employees-selection-board-madhya-pradesh.svg"
+      },
+      {
+        "title": "M.P. Housing and Infrastructure Development Board, Madhya Pradesh",
+        "url": "https://www.mphousing.in/",
+        "desc": "Official site of M.P. Housing and Infrastructure Development Board, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/m-p-housing-and-infrastructure-development-board-madhya-pradesh.svg"
+      },
+      {
+        "title": "M.P. Paschim Kshetra Vidyut Vitran Co. Ltd., Madhya Pradesh",
+        "url": "https://www.mpwz.co.in/",
+        "desc": "Official site of M.P. Paschim Kshetra Vidyut Vitran Co. Ltd., Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/m-p-paschim-kshetra-vidyut-vitran-co-ltd-madhya-pradesh.svg"
+      },
+      {
+        "title": "M.P. Power Management Company Limited, Jabalpur, Madhya Pradesh",
+        "url": "https://mppmcl.com/",
+        "desc": "Official site of M.P. Power Management Company Limited, Jabalpur, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/m-p-power-management-company-limited-jabalpur-madhya-pradesh.svg"
+      },
+      {
+        "title": "M.P. State Electronics Development Corporation Ltd., Madhya Pradesh",
+        "url": "https://mpsedc.mp.gov.in/",
+        "desc": "Official site of M.P. State Electronics Development Corporation Ltd., Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/m-p-state-electronics-development-corporation-ltd-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Bhawan - New Delhi, Madhya Pradesh",
+        "url": "https://mpbhawan.gov.in/",
+        "desc": "Official site of Madhya Pradesh Bhawan - New Delhi, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-bhawan-new-delhi-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Commercial Tax Appellate Board, Madhya Pradesh",
+        "url": "https://www.mpctab.mp.gov.in/",
+        "desc": "Official site of Madhya Pradesh Commercial Tax Appellate Board, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-commercial-tax-appellate-board-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Council of Science and Technology (MPCOST), Bhopal, Madhya Pradesh.",
+        "url": "https://mpcost.gov.in/",
+        "desc": "Official site of Madhya Pradesh Council of Science and Technology (MPCOST), Bhopal, Madhya Pradesh., found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-council-of-science-and-technology-mpcost-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Electricity Inspectorate",
+        "url": "https://esd.mponline.gov.in/",
+        "desc": "Official site of Madhya Pradesh Electricity Inspectorate, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-electricity-inspectorate.svg"
+      },
+      {
+        "title": "Madhya Pradesh Electricity Regulatory Commission (MPERC), Madhya Pradesh",
+        "url": "https://mperc.in/",
+        "desc": "Official site of Madhya Pradesh Electricity Regulatory Commission (MPERC), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-electricity-regulatory-commission-mperc-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Employment Portal, Madhya Pradesh",
+        "url": "https://mprojgar.gov.in/",
+        "desc": "Official site of Madhya Pradesh Employment Portal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-employment-portal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Farmer Registry",
+        "url": "https://mpfr.agristack.gov.in/",
+        "desc": "Official site of Madhya Pradesh Farmer Registry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-farmer-registry.svg"
+      },
+      {
+        "title": "Madhya Pradesh Laghu Udyog Nigam, Madhya Pradesh",
+        "url": "https://mplun.mpmsme.gov.in/",
+        "desc": "Official site of Madhya Pradesh Laghu Udyog Nigam, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-laghu-udyog-nigam-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Madhya Kshetra Vidyut Vitaran Co. Ltd., Bhopal, Madhya Pradesh",
+        "url": "https://portal.mpcz.in/",
+        "desc": "Official site of Madhya Pradesh Madhya Kshetra Vidyut Vitaran Co. Ltd., Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-madhya-kshetra-vidyut-vitaran-co-ltd-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Medical Council, Bhopal, Madhya Pradesh",
+        "url": "https://mpmc.mp.gov.in/",
+        "desc": "Official site of Madhya Pradesh Medical Council, Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-medical-council-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Metro Rail Corporation Limited (MPMRCL)",
+        "url": "https://mpmetrorail.com/",
+        "desc": "Official site of Madhya Pradesh Metro Rail Corporation Limited (MPMRCL), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-metro-rail-corporation-limited-mpmrcl.svg"
+      },
+      {
+        "title": "Madhya Pradesh Police Academy, Bhopal, Madhya Pradesh",
+        "url": "https://academy.mppolice.gov.in/",
+        "desc": "Official site of Madhya Pradesh Police Academy, Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-police-academy-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Pollution Control Board, Madhya Pradesh",
+        "url": "https://www.mppcb.mp.gov.in/",
+        "desc": "Official site of Madhya Pradesh Pollution Control Board, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-pollution-control-board-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Poorv Kshetra Vidyut Vitran Company Limited (MPPKVVCL), Madhya Pradesh",
+        "url": "https://www.mpez.co.in/",
+        "desc": "Official site of Madhya Pradesh Poorv Kshetra Vidyut Vitran Company Limited (MPPKVVCL), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-poorv-kshetra-vidyut-vitran-company-limited-mppkvvcl-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Power Transmission Company Ltd. (MPPTCL), Madhya Pradesh",
+        "url": "https://www.mptransco.in/",
+        "desc": "Official site of Madhya Pradesh Power Transmission Company Ltd. (MPPTCL), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-power-transmission-company-ltd-mpptcl-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Rajya Aajeevika Forum",
+        "url": "https://mpsrlm.mp.gov.in/",
+        "desc": "Official site of Madhya Pradesh Rajya Aajeevika Forum, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-rajya-aajeevika-forum.svg"
+      },
+      {
+        "title": "Madhya Pradesh Rajya NITI Aayog, Madhya Pradesh",
+        "url": "https://mpplanningcommission.gov.in/",
+        "desc": "Official site of Madhya Pradesh Rajya NITI Aayog, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-rajya-niti-aayog-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Road Development Corporation Ltd. (MPRDC), Madhya Pradesh",
+        "url": "https://mprdc.gov.in/",
+        "desc": "Official site of Madhya Pradesh Road Development Corporation Ltd. (MPRDC), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-road-development-corporation-ltd-mprdc-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Rural Road Development Authority, Madhya Pradesh",
+        "url": "https://www.mprrda.org/",
+        "desc": "Official site of Madhya Pradesh Rural Road Development Authority, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-rural-road-development-authority-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh State Cooperative Dairy Federation Limited (MPCDF), Bhopal, Madhya Pradesh",
+        "url": "https://sanchidairy.com/",
+        "desc": "Official site of Madhya Pradesh State Cooperative Dairy Federation Limited (MPCDF), Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-state-cooperative-dairy-federation-limited-mpcdf-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh State Garage, Bhopal, Madhya Pradesh",
+        "url": "https://stategarage.mp.gov.in/",
+        "desc": "Official site of Madhya Pradesh State Garage, Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-state-garage-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh State Mining Corporation Limited",
+        "url": "https://www.mining.mp.gov.in/",
+        "desc": "Official site of Madhya Pradesh State Mining Corporation Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-state-mining-corporation-limited.svg"
+      },
+      {
+        "title": "Madhya Pradesh State Open School Education Board, Madhya Pradesh",
+        "url": "https://mpsos.nic.in/",
+        "desc": "Official site of Madhya Pradesh State Open School Education Board, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-state-open-school-education-board-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh State Pharmacy Council, Madhya Pradesh",
+        "url": "https://pharmacy.mponline.gov.in/",
+        "desc": "Official site of Madhya Pradesh State Pharmacy Council, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-state-pharmacy-council-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh State Seed Certification Agency, Madhya Pradesh",
+        "url": "https://www.mpssca.org/",
+        "desc": "Official site of Madhya Pradesh State Seed Certification Agency, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-state-seed-certification-agency-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh State Social Security Portal",
+        "url": "https://socialsecurity.mp.gov.in/",
+        "desc": "Official site of Madhya Pradesh State Social Security Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-state-social-security-portal.svg"
+      },
+      {
+        "title": "Madhya Pradesh State Tourism Development Corporation Limited (MPSTDC), Bhopal, Madhya Pradesh",
+        "url": "https://mpstdc.com/",
+        "desc": "Official site of Madhya Pradesh State Tourism Development Corporation Limited (MPSTDC), Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-state-tourism-development-corporation-limited-mpstdc-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Text Book Corporation (MPTBC), Madhya Pradesh",
+        "url": "https://mptbc.mp.gov.in/",
+        "desc": "Official site of Madhya Pradesh Text Book Corporation (MPTBC), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-text-book-corporation-mptbc-madhya-pradesh.svg"
+      },
+      {
+        "title": "Madhya Pradesh Urban Development Company Limited, Madhya Pradesh",
+        "url": "https://www.mpudc.co.in/",
+        "desc": "Official site of Madhya Pradesh Urban Development Company Limited, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/madhya-pradesh-urban-development-company-limited-madhya-pradesh.svg"
+      },
+      {
+        "title": "Maharshi Patanjali Sanskrit Sansthan, Madhya Pradesh",
+        "url": "https://mpss.mponline.gov.in/",
+        "desc": "Official site of Maharshi Patanjali Sanskrit Sansthan, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/maharshi-patanjali-sanskrit-sansthan-madhya-pradesh.svg"
+      },
+      {
+        "title": "Mahatma Gandhi Chitrakoot Gramodaya University, Chitrakoot, Satna",
+        "url": "https://cmcldpmp.mpjapmis.org/",
+        "desc": "Official site of Mahatma Gandhi Chitrakoot Gramodaya University, Chitrakoot, Satna, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/mahatma-gandhi-chitrakoot-gramodaya-university-chitrakoot-satna.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "MP Industrial Development Corporation Limited (MPIDC), Madhya Pradesh",
+        "url": "https://sws.invest.mp.gov.in/",
+        "desc": "Official site of MP Industrial Development Corporation Limited (MPIDC), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/mp-industrial-development-corporation-limited-mpidc-madhya-pradesh.svg"
+      },
+      {
+        "title": "MP Public Prosecution Portal, Madhya Pradesh",
+        "url": "https://www.eprosecution.mp.gov.in/",
+        "desc": "Official site of MP Public Prosecution Portal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/mp-public-prosecution-portal-madhya-pradesh.svg"
+      },
+      {
+        "title": "MP State Civil Supplies Corporation Ltd., Madhya Pradesh",
+        "url": "https://mpscsc.mp.gov.in/",
+        "desc": "Official site of MP State Civil Supplies Corporation Ltd., Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/mp-state-civil-supplies-corporation-ltd-madhya-pradesh.svg"
+      },
+      {
+        "title": "MP State Consumer Disputes Redressal Commission, Madhya Pradesh",
+        "url": "https://www.mpscdrc.mp.gov.in/",
+        "desc": "Official site of MP State Consumer Disputes Redressal Commission, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/mp-state-consumer-disputes-redressal-commission-madhya-pradesh.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Online Drugs Licensing System (ODLS), Madhya Pradesh",
+        "url": "https://fdamp.mponline.gov.in/portal/home.aspx",
+        "desc": "Official site of Online Drugs Licensing System (ODLS), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/online-drugs-licensing-system-odls-madhya-pradesh.svg"
+      },
+      {
+        "title": "Panchayat Darpan 2.0, Madhya Pradesh",
+        "url": "https://mppanchayatdarpan.gov.in/",
+        "desc": "Official site of Panchayat Darpan 2.0, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/panchayat-darpan-2-0-madhya-pradesh.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/passport-seva.svg"
+      },
+      {
+        "title": "Pt. Khushilal Sharma Government (Autonomous) Ayurveda College & Institute Bhopal, Madhya Pradesh",
+        "url": "https://www.klsgaci.edu.in/",
+        "desc": "Official site of Pt. Khushilal Sharma Government (Autonomous) Ayurveda College & Institute Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/pt-khushilal-sharma-government-autonomous-ayurveda-college-and-institute-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Rajiv Gandhi Proudyogiki Vishwavidyalaya, State Technical University, Madhya Pradesh",
+        "url": "https://www.rgpv.ac.in/",
+        "desc": "Official site of Rajiv Gandhi Proudyogiki Vishwavidyalaya, State Technical University, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/rajiv-gandhi-proudyogiki-vishwavidyalaya-state-technical-university-madhya-pradesh.svg"
+      },
+      {
+        "title": "Rajmata Vijayaraje Scindia Krishi Vishwavidyalaya (RVSKVV), Gwalior, Madhya Pradesh",
+        "url": "https://www.rvskvv.net/",
+        "desc": "Official site of Rajmata Vijayaraje Scindia Krishi Vishwavidyalaya (RVSKVV), Gwalior, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/rajmata-vijayaraje-scindia-krishi-vishwavidyalaya-rvskvv-gwalior-madhya-pradesh.svg"
+      },
+      {
+        "title": "RCVP Noronha Academy of Administration, Bhopal, Madhya Pradesh",
+        "url": "https://www.academy.mp.gov.in/",
+        "desc": "Official site of RCVP Noronha Academy of Administration, Bhopal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/rcvp-noronha-academy-of-administration-bhopal-madhya-pradesh.svg"
+      },
+      {
+        "title": "Registrar, Firms and Societies, Madhya Pradesh",
+        "url": "https://registrarfirms.mp.gov.in/",
+        "desc": "Official site of Registrar, Firms and Societies, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/registrar-firms-and-societies-madhya-pradesh.svg"
+      },
+      {
+        "title": "Safari Reservation Portal, Madhya Pradesh",
+        "url": "https://forest.mponline.gov.in/",
+        "desc": "Official site of Safari Reservation Portal, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/safari-reservation-portal-madhya-pradesh.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Samagra Portal - Samagra Social Security Mission, Madhya Pradesh",
+        "url": "https://samagra.gov.in/",
+        "desc": "Official site of Samagra Portal - Samagra Social Security Mission, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/samagra-portal-samagra-social-security-mission-madhya-pradesh.svg"
+      },
+      {
+        "title": "Skill Development Mission, Madhya Pradesh",
+        "url": "https://mpskills.gov.in/",
+        "desc": "Official site of Skill Development Mission, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/skill-development-mission-madhya-pradesh.svg"
+      },
+      {
+        "title": "Smart Application for Revenue Administration (SARA)",
+        "url": "https://saara.mp.gov.in/",
+        "desc": "Official site of Smart Application for Revenue Administration (SARA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/smart-application-for-revenue-administration-sara.svg"
+      },
+      {
+        "title": "Staff Selection Commission (SSC), Madhya Pradesh Region",
+        "url": "https://sscmpr.gov.in/",
+        "desc": "Official site of Staff Selection Commission (SSC), Madhya Pradesh Region, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/staff-selection-commission-ssc-madhya-pradesh-region.svg"
+      },
+      {
+        "title": "State Disaster Management Authority (MPSDMA), Madhya Pradesh",
+        "url": "https://mpsdma.mp.gov.in/",
+        "desc": "Official site of State Disaster Management Authority (MPSDMA), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/state-disaster-management-authority-mpsdma-madhya-pradesh.svg"
+      },
+      {
+        "title": "State Institute of Agricultrue Extension and Training (SIAET), Madhya Pradesh",
+        "url": "https://siaet.nic.in/",
+        "desc": "Official site of State Institute of Agricultrue Extension and Training (SIAET), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/state-institute-of-agricultrue-extension-and-training-siaet-madhya-pradesh.svg"
+      },
+      {
+        "title": "State Institute of Science Education, Jabalpur, Madhya Pradesh",
+        "url": "https://sisejbp.org/",
+        "desc": "Official site of State Institute of Science Education, Jabalpur, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/state-institute-of-science-education-jabalpur-madhya-pradesh.svg"
+      },
+      {
+        "title": "The National Law Institute University, Bhopal (NLIU), Madhya Pradesh",
+        "url": "https://www.nliu.ac.in/",
+        "desc": "Official site of The National Law Institute University, Bhopal (NLIU), Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/the-national-law-institute-university-bhopal-nliu-madhya-pradesh.svg"
+      },
+      {
+        "title": "Tribal Research and Development Institute, Madhya Pradesh",
+        "url": "https://www.trdi.mp.gov.in/",
+        "desc": "Official site of Tribal Research and Development Institute, Madhya Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/tribal-research-and-development-institute-madhya-pradesh.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Madhya Pradesh/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

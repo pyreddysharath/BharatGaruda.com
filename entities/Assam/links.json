@@ -37,6 +37,956 @@
         "desc": "Tea trails, wildlife parks and river-island travel guides.",
         "image": "entities/Assam/icons/assam-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Adarsha Vidyalaya Sangathan, Assam",
+        "url": "https://avs.assam.gov.in/",
+        "desc": "Official site of Adarsha Vidyalaya Sangathan, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/adarsha-vidyalaya-sangathan-assam.svg"
+      },
+      {
+        "title": "Administrative Reforms and Training Department, Assam",
+        "url": "https://art.assam.gov.in/",
+        "desc": "Official site of Administrative Reforms and Training Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/administrative-reforms-and-training-department-assam.svg"
+      },
+      {
+        "title": "Agriculture and Horticulture Department, Assam",
+        "url": "https://agri-horti.assam.gov.in/",
+        "desc": "Official site of Agriculture and Horticulture Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/agriculture-and-horticulture-department-assam.svg"
+      },
+      {
+        "title": "Amtron - Assam Electronics Development Corporation Limited",
+        "url": "https://aedcl.in/",
+        "desc": "Official site of Amtron - Assam Electronics Development Corporation Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/amtron-assam-electronics-development-corporation-limited.svg"
+      },
+      {
+        "title": "Animal Husbandry and Veterinary Department, Assam",
+        "url": "https://animalhusbandry.assam.gov.in/",
+        "desc": "Official site of Animal Husbandry and Veterinary Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/animal-husbandry-and-veterinary-department-assam.svg"
+      },
+      {
+        "title": "Assam Administrative Staff College (AASC)",
+        "url": "https://aasc.assam.gov.in/",
+        "desc": "Official site of Assam Administrative Staff College (AASC), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-administrative-staff-college-aasc.svg"
+      },
+      {
+        "title": "Assam Admission and eCounselling Services",
+        "url": "https://itiassam.admissions.nic.in/",
+        "desc": "Official site of Assam Admission and eCounselling Services, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-admission-and-ecounselling-services.svg"
+      },
+      {
+        "title": "Assam Agricultural University",
+        "url": "https://www.aau.ac.in/",
+        "desc": "Official site of Assam Agricultural University, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-agricultural-university.svg"
+      },
+      {
+        "title": "Assam Apex Weavers and Artisans Cooperative Federation Ltd. (ARTFED)",
+        "url": "https://artfed.assam.gov.in/",
+        "desc": "Official site of Assam Apex Weavers and Artisans Cooperative Federation Ltd. (ARTFED), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-apex-weavers-and-artisans-cooperative-federation-ltd-artfed.svg"
+      },
+      {
+        "title": "Assam Electricity Grid Corporation Limited",
+        "url": "https://www.aegcl.co.in/",
+        "desc": "Official site of Assam Electricity Grid Corporation Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-electricity-grid-corporation-limited.svg"
+      },
+      {
+        "title": "Assam Electricity Regulatory Commission (AERC), Assam",
+        "url": "https://aerc.gov.in/",
+        "desc": "Official site of Assam Electricity Regulatory Commission (AERC), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-electricity-regulatory-commission-aerc-assam.svg"
+      },
+      {
+        "title": "Assam Energy Development Agency (AEDA)",
+        "url": "https://aeda.assam.gov.in/",
+        "desc": "Official site of Assam Energy Development Agency (AEDA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-energy-development-agency-aeda.svg"
+      },
+      {
+        "title": "Assam Engineering College (AEC)",
+        "url": "https://www.aec.ac.in/",
+        "desc": "Official site of Assam Engineering College (AEC), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-engineering-college-aec.svg"
+      },
+      {
+        "title": "Assam Farmer Registry",
+        "url": "https://asfr.agristack.gov.in/",
+        "desc": "Official site of Assam Farmer Registry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-farmer-registry.svg"
+      },
+      {
+        "title": "Assam Financial Corporation",
+        "url": "https://www.afconline.gov.in/",
+        "desc": "Official site of Assam Financial Corporation, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-financial-corporation.svg"
+      },
+      {
+        "title": "Assam Gas Company Limited",
+        "url": "https://assamgas.org/",
+        "desc": "Official site of Assam Gas Company Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-gas-company-limited.svg"
+      },
+      {
+        "title": "Assam Higher Secondary Education Council",
+        "url": "https://ahsec.assam.gov.in/",
+        "desc": "Official site of Assam Higher Secondary Education Council, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-higher-secondary-education-council.svg"
+      },
+      {
+        "title": "Assam Human Rights Commission",
+        "url": "https://www.ahrc.gov.in/",
+        "desc": "Official site of Assam Human Rights Commission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-human-rights-commission.svg"
+      },
+      {
+        "title": "Assam Industrial Development Corporation Ltd.",
+        "url": "https://aidcltd.assam.gov.in/",
+        "desc": "Official site of Assam Industrial Development Corporation Ltd., found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-industrial-development-corporation-ltd.svg"
+      },
+      {
+        "title": "Assam Infrastructure Financing Authority, Government of Assam",
+        "url": "https://aifa.assam.gov.in/",
+        "desc": "Official site of Assam Infrastructure Financing Authority, Government of Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-infrastructure-financing-authority-government-of-assam.svg"
+      },
+      {
+        "title": "Assam Institute of Management, Guwahati",
+        "url": "https://www.aimguwahati.edu.in/",
+        "desc": "Official site of Assam Institute of Management, Guwahati, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-institute-of-management-guwahati.svg"
+      },
+      {
+        "title": "Assam Livestock Development Agency, Assam",
+        "url": "https://livestock.assam.gov.in/",
+        "desc": "Official site of Assam Livestock Development Agency, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-livestock-development-agency-assam.svg"
+      },
+      {
+        "title": "Assam Medical College",
+        "url": "https://amch.edu.in/",
+        "desc": "Official site of Assam Medical College, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-medical-college.svg"
+      },
+      {
+        "title": "Assam Minorities Development Board",
+        "url": "https://amdb.assam.gov.in/",
+        "desc": "Official site of Assam Minorities Development Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-minorities-development-board.svg"
+      },
+      {
+        "title": "Assam Petro-chemicals Limited (APL)",
+        "url": "https://assampetrochemicals.co.in/",
+        "desc": "Official site of Assam Petro-chemicals Limited (APL), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-petro-chemicals-limited-apl.svg"
+      },
+      {
+        "title": "Assam Police",
+        "url": "https://police.assam.gov.in/",
+        "desc": "Official site of Assam Police, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-police.svg"
+      },
+      {
+        "title": "Assam Police Seva Setu",
+        "url": "https://polcitizen.assam.gov.in/",
+        "desc": "Official site of Assam Police Seva Setu, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-police-seva-setu.svg"
+      },
+      {
+        "title": "Assam Power Generation Corporation Limited (APGCL)",
+        "url": "https://www.apgcl.org/",
+        "desc": "Official site of Assam Power Generation Corporation Limited (APGCL), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-power-generation-corporation-limited-apgcl.svg"
+      },
+      {
+        "title": "Assam Prison Headquarters, Assam",
+        "url": "https://prisons.assam.gov.in/",
+        "desc": "Official site of Assam Prison Headquarters, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-prison-headquarters-assam.svg"
+      },
+      {
+        "title": "Assam Project on Forest and Biodiversity Conservation Society (APFBC Society)",
+        "url": "https://apfbcs.nic.in/",
+        "desc": "Official site of Assam Project on Forest and Biodiversity Conservation Society (APFBC Society), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-project-on-forest-and-biodiversity-conservation-society-apfbc-society.svg"
+      },
+      {
+        "title": "Assam Rajiv Gandhi University of Cooperative Management",
+        "url": "https://argucom.assam.gov.in/",
+        "desc": "Official site of Assam Rajiv Gandhi University of Cooperative Management, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-rajiv-gandhi-university-of-cooperative-management.svg"
+      },
+      {
+        "title": "Assam Rural Infrastructure and Agricultural Services Society, (ARIAS)",
+        "url": "https://arias.in/",
+        "desc": "Official site of Assam Rural Infrastructure and Agricultural Services Society, (ARIAS), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-rural-infrastructure-and-agricultural-services-society-arias.svg"
+      },
+      {
+        "title": "Assam Science Technology and environment Council",
+        "url": "https://astec.assam.gov.in/",
+        "desc": "Official site of Assam Science Technology and environment Council, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-science-technology-and-environment-council.svg"
+      },
+      {
+        "title": "Assam Skill Development Mission",
+        "url": "https://asdm.assam.gov.in/",
+        "desc": "Official site of Assam Skill Development Mission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-skill-development-mission.svg"
+      },
+      {
+        "title": "Assam Small Farmers Agri-Business Consortium (ASFAC)",
+        "url": "https://asfac.assam.gov.in/",
+        "desc": "Official site of Assam Small Farmers Agri-Business Consortium (ASFAC), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-small-farmers-agri-business-consortium-asfac.svg"
+      },
+      {
+        "title": "Assam Small Industries Development Corporation",
+        "url": "https://asidcltd.assam.gov.in/",
+        "desc": "Official site of Assam Small Industries Development Corporation, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-small-industries-development-corporation.svg"
+      },
+      {
+        "title": "Assam State Agricultural Marketing Board",
+        "url": "https://asamb.assam.gov.in/",
+        "desc": "Official site of Assam State Agricultural Marketing Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-agricultural-marketing-board.svg"
+      },
+      {
+        "title": "Assam State AIDS Control Society",
+        "url": "https://asacs.assam.gov.in/",
+        "desc": "Official site of Assam State AIDS Control Society, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-aids-control-society.svg"
+      },
+      {
+        "title": "Assam State Biodiversity Board (ASBB)",
+        "url": "https://asbb.assam.gov.in/",
+        "desc": "Official site of Assam State Biodiversity Board (ASBB), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-biodiversity-board-asbb.svg"
+      },
+      {
+        "title": "Assam State Blood Transfusion Council",
+        "url": "https://asbtc.assam.gov.in/",
+        "desc": "Official site of Assam State Blood Transfusion Council, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-blood-transfusion-council.svg"
+      },
+      {
+        "title": "Assam State Designated Agency (ASDA)",
+        "url": "https://asdagov.in/",
+        "desc": "Official site of Assam State Designated Agency (ASDA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-designated-agency-asda.svg"
+      },
+      {
+        "title": "Assam State Disaster Management Authority (ASDMA)",
+        "url": "https://asdma.assam.gov.in/",
+        "desc": "Official site of Assam State Disaster Management Authority (ASDMA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-disaster-management-authority-asdma.svg"
+      },
+      {
+        "title": "Assam State Legal Services Authority",
+        "url": "https://aslsa.assam.gov.in/",
+        "desc": "Official site of Assam State Legal Services Authority, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-legal-services-authority.svg"
+      },
+      {
+        "title": "Assam State Road Board",
+        "url": "https://asrb.assam.gov.in/",
+        "desc": "Official site of Assam State Road Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-road-board.svg"
+      },
+      {
+        "title": "Assam State Rural Livelihood Mission (ASRLM)",
+        "url": "https://asrlms.assam.gov.in/",
+        "desc": "Official site of Assam State Rural Livelihood Mission (ASRLM), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-rural-livelihood-mission-asrlm.svg"
+      },
+      {
+        "title": "Assam State Textbook Production and Publication Corporation Ltd.",
+        "url": "https://textbookcorporation.assam.gov.in/",
+        "desc": "Official site of Assam State Textbook Production and Publication Corporation Ltd., found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-textbook-production-and-publication-corporation-ltd.svg"
+      },
+      {
+        "title": "Assam State Warehousing Corporation",
+        "url": "https://warehouse.assam.gov.in/",
+        "desc": "Official site of Assam State Warehousing Corporation, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-state-warehousing-corporation.svg"
+      },
+      {
+        "title": "Assam Tea Employees Provident Fund Organization, Assam",
+        "url": "https://atppf.nic.in/",
+        "desc": "Official site of Assam Tea Employees Provident Fund Organization, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-tea-employees-provident-fund-organization-assam.svg"
+      },
+      {
+        "title": "Assam Tourism Development Corporation Limited",
+        "url": "https://tourismcorporation.assam.gov.in/",
+        "desc": "Official site of Assam Tourism Development Corporation Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-tourism-development-corporation-limited.svg"
+      },
+      {
+        "title": "Assam Urban Infrastructure Development and Finance Corporation",
+        "url": "https://auidfcl.assam.gov.in/",
+        "desc": "Official site of Assam Urban Infrastructure Development and Finance Corporation, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-urban-infrastructure-development-and-finance-corporation.svg"
+      },
+      {
+        "title": "Assam Urban Infrastructure Investment Program (AUIIP)",
+        "url": "https://auiip.nic.in/",
+        "desc": "Official site of Assam Urban Infrastructure Investment Program (AUIIP), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-urban-infrastructure-investment-program-auiip.svg"
+      },
+      {
+        "title": "Assam Urban Water Supply & Sewerage Board",
+        "url": "https://auwssb.assam.gov.in/",
+        "desc": "Official site of Assam Urban Water Supply & Sewerage Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-urban-water-supply-and-sewerage-board.svg"
+      },
+      {
+        "title": "Assam Water Research and Management Institute Society (AWRMIS)",
+        "url": "https://awrmis.assam.gov.in/",
+        "desc": "Official site of Assam Water Research and Management Institute Society (AWRMIS), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/assam-water-research-and-management-institute-society-awrmis.svg"
+      },
+      {
+        "title": "Bodoland Territorial Council",
+        "url": "https://education.bodoland.gov.in/",
+        "desc": "Official site of Bodoland Territorial Council, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/bodoland-territorial-council.svg"
+      },
+      {
+        "title": "Border Protection and Development Department, Assam",
+        "url": "https://bpdd.assam.gov.in/",
+        "desc": "Official site of Border Protection and Development Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/border-protection-and-development-department-assam.svg"
+      },
+      {
+        "title": "Chief Minister Samagra Gramya Unnayan Yojana, Assam",
+        "url": "https://mmscmsguy.assam.gov.in/",
+        "desc": "Official site of Chief Minister Samagra Gramya Unnayan Yojana, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/chief-minister-samagra-gramya-unnayan-yojana-assam.svg"
+      },
+      {
+        "title": "Chief Minister's Atmanirbhar Asom Abhijan 2.0, Assam",
+        "url": "https://cmaaa.assam.gov.in/",
+        "desc": "Official site of Chief Minister's Atmanirbhar Asom Abhijan 2.0, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/chief-minister-s-atmanirbhar-asom-abhijan-2-0-assam.svg"
+      },
+      {
+        "title": "Civil Defence & Home Guards, Assam",
+        "url": "https://dgcd.assam.gov.in/",
+        "desc": "Official site of Civil Defence & Home Guards, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/civil-defence-and-home-guards-assam.svg"
+      },
+      {
+        "title": "CM Dashboard, Assam",
+        "url": "https://cmdashboard.assam.gov.in/",
+        "desc": "Official site of CM Dashboard, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/cm-dashboard-assam.svg"
+      },
+      {
+        "title": "Commissionerate of Food & Drugs Administration, Assam",
+        "url": "https://fda.assam.gov.in/",
+        "desc": "Official site of Commissionerate of Food & Drugs Administration, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/commissionerate-of-food-and-drugs-administration-assam.svg"
+      },
+      {
+        "title": "Commissionerate of Industries & Commerce, Assam",
+        "url": "https://industriescom.assam.gov.in/",
+        "desc": "Official site of Commissionerate of Industries & Commerce, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/commissionerate-of-industries-and-commerce-assam.svg"
+      },
+      {
+        "title": "Commissionerate of Labour, Assam",
+        "url": "https://labourcommissioner.assam.gov.in/",
+        "desc": "Official site of Commissionerate of Labour, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/commissionerate-of-labour-assam.svg"
+      },
+      {
+        "title": "Commissionerate of Rural Development, Assam",
+        "url": "https://rural.assam.gov.in/",
+        "desc": "Official site of Commissionerate of Rural Development, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/commissionerate-of-rural-development-assam.svg"
+      },
+      {
+        "title": "Commissionerate of Taxes, Finance, Assam",
+        "url": "https://comtax.assam.gov.in/",
+        "desc": "Official site of Commissionerate of Taxes, Finance, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/commissionerate-of-taxes-finance-assam.svg"
+      },
+      {
+        "title": "Commissionerate of Transport, Assam",
+        "url": "https://comtransport.assam.gov.in/",
+        "desc": "Official site of Commissionerate of Transport, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/commissionerate-of-transport-assam.svg"
+      },
+      {
+        "title": "Cooperation Department, Assam",
+        "url": "https://coop.assam.gov.in/",
+        "desc": "Official site of Cooperation Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/cooperation-department-assam.svg"
+      },
+      {
+        "title": "Cultural Affairs Department, Assam",
+        "url": "https://culturalaffairs.assam.gov.in/",
+        "desc": "Official site of Cultural Affairs Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/cultural-affairs-department-assam.svg"
+      },
+      {
+        "title": "Directorate of Accounts & Treasuries, Assam",
+        "url": "https://doatfinance.assam.gov.in/",
+        "desc": "Official site of Directorate of Accounts & Treasuries, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-accounts-and-treasuries-assam.svg"
+      },
+      {
+        "title": "Directorate of Agriculture, Assam",
+        "url": "https://diragri.assam.gov.in/",
+        "desc": "Official site of Directorate of Agriculture, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-agriculture-assam.svg"
+      },
+      {
+        "title": "Directorate of Archives, Assam",
+        "url": "https://archives.assam.gov.in/",
+        "desc": "Official site of Directorate of Archives, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-archives-assam.svg"
+      },
+      {
+        "title": "Directorate of AYUSH, Assam",
+        "url": "https://ayush.assam.gov.in/",
+        "desc": "Official site of Directorate of AYUSH, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-ayush-assam.svg"
+      },
+      {
+        "title": "Directorate of Char Areas Development, Assam",
+        "url": "https://dircad.assam.gov.in/",
+        "desc": "Official site of Directorate of Char Areas Development, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-char-areas-development-assam.svg"
+      },
+      {
+        "title": "Directorate of Cultural Affairs, Assam",
+        "url": "https://directorculture.assam.gov.in/",
+        "desc": "Official site of Directorate of Cultural Affairs, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-cultural-affairs-assam.svg"
+      },
+      {
+        "title": "Directorate of Economics and Statistics, Assam",
+        "url": "https://des.assam.gov.in/",
+        "desc": "Official site of Directorate of Economics and Statistics, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-economics-and-statistics-assam.svg"
+      },
+      {
+        "title": "Directorate of Elementary Education,Assam",
+        "url": "https://dee.assam.gov.in/",
+        "desc": "Official site of Directorate of Elementary Education,Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-elementary-education-assam.svg"
+      },
+      {
+        "title": "Directorate of Employment and Craftsmen Training, Assam",
+        "url": "https://dect.assam.gov.in/",
+        "desc": "Official site of Directorate of Employment and Craftsmen Training, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-employment-and-craftsmen-training-assam.svg"
+      },
+      {
+        "title": "Directorate of Forensic Science, Government of Assam",
+        "url": "https://forensic.assam.gov.in/",
+        "desc": "Official site of Directorate of Forensic Science, Government of Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-forensic-science-government-of-assam.svg"
+      },
+      {
+        "title": "Directorate of Geology & Mining, Assam",
+        "url": "https://dgm.assam.gov.in/",
+        "desc": "Official site of Directorate of Geology & Mining, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-geology-and-mining-assam.svg"
+      },
+      {
+        "title": "Directorate of Health Service (Family Welfare), Assam",
+        "url": "https://dhsfw.assam.gov.in/",
+        "desc": "Official site of Directorate of Health Service (Family Welfare), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-health-service-family-welfare-assam.svg"
+      },
+      {
+        "title": "Directorate of Health Service, Assam",
+        "url": "https://dhs.assam.gov.in/",
+        "desc": "Official site of Directorate of Health Service, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-health-service-assam.svg"
+      },
+      {
+        "title": "Directorate of Historical and Antiquarian studies, Assam",
+        "url": "https://dhas.assam.gov.in/",
+        "desc": "Official site of Directorate of Historical and Antiquarian studies, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-historical-and-antiquarian-studies-assam.svg"
+      },
+      {
+        "title": "Directorate of Information and Public Relations, Assam",
+        "url": "https://dipr.assam.gov.in/",
+        "desc": "Official site of Directorate of Information and Public Relations, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-information-and-public-relations-assam.svg"
+      },
+      {
+        "title": "Directorate of Information Technology, Electronics & Communication, Assam",
+        "url": "https://ditec.assam.gov.in/",
+        "desc": "Official site of Directorate of Information Technology, Electronics & Communication, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-information-technology-electronics-and-communication-assam.svg"
+      },
+      {
+        "title": "Directorate of Land Records, Assam",
+        "url": "https://dlrs.assam.gov.in/",
+        "desc": "Official site of Directorate of Land Records, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-land-records-assam.svg"
+      },
+      {
+        "title": "Directorate of Land Requisition Acquisition & Reforms, Assam",
+        "url": "https://dlrar.assam.gov.in/",
+        "desc": "Official site of Directorate of Land Requisition Acquisition & Reforms, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-land-requisition-acquisition-and-reforms-assam.svg"
+      },
+      {
+        "title": "Directorate of Medical Education, Assam",
+        "url": "https://dme.assam.gov.in/",
+        "desc": "Official site of Directorate of Medical Education, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-medical-education-assam.svg"
+      },
+      {
+        "title": "Directorate of Municipal Administration, Assam",
+        "url": "https://dma.assam.gov.in/",
+        "desc": "Official site of Directorate of Municipal Administration, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/directorate-of-municipal-administration-assam.svg"
+      },
+      {
+        "title": "District Rural Development Agency (DRDA), Tinsukia, Assam",
+        "url": "https://www.drdatinsukia.org/",
+        "desc": "Official site of District Rural Development Agency (DRDA), Tinsukia, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/district-rural-development-agency-drda-tinsukia-assam.svg"
+      },
+      {
+        "title": "e - District, Assam",
+        "url": "https://edistrict.assam.gov.in/",
+        "desc": "Official site of e - District, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/e-district-assam.svg"
+      },
+      {
+        "title": "Ease of Doing Business Portal, Assam",
+        "url": "https://eodb.assam.gov.in/",
+        "desc": "Official site of Ease of Doing Business Portal, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/ease-of-doing-business-portal-assam.svg"
+      },
+      {
+        "title": "Elementary Education Department, Assam",
+        "url": "https://elementary.assam.gov.in/",
+        "desc": "Official site of Elementary Education Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/elementary-education-department-assam.svg"
+      },
+      {
+        "title": "Employment Exchange Portal, Assam",
+        "url": "https://employment.assam.gov.in/",
+        "desc": "Official site of Employment Exchange Portal, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/employment-exchange-portal-assam.svg"
+      },
+      {
+        "title": "English Language Teaching Institute, Assam",
+        "url": "https://eltiassam.assam.gov.in/",
+        "desc": "Official site of English Language Teaching Institute, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/english-language-teaching-institute-assam.svg"
+      },
+      {
+        "title": "Environment and Forest Department, Assam",
+        "url": "https://environmentandforest.assam.gov.in/",
+        "desc": "Official site of Environment and Forest Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/environment-and-forest-department-assam.svg"
+      },
+      {
+        "title": "Eprastuti, Assam",
+        "url": "https://eprastuti.assam.gov.in/",
+        "desc": "Official site of Eprastuti, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/eprastuti-assam.svg"
+      },
+      {
+        "title": "eProcurement Portal, Assam",
+        "url": "https://assamtenders.gov.in/",
+        "desc": "Official site of eProcurement Portal, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/eprocurement-portal-assam.svg"
+      },
+      {
+        "title": "Excise Department, Assam",
+        "url": "https://excise.assam.gov.in/",
+        "desc": "Official site of Excise Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/excise-department-assam.svg"
+      },
+      {
+        "title": "Extension Education Institute (NE Region), Assam",
+        "url": "https://eei-ner.org/",
+        "desc": "Official site of Extension Education Institute (NE Region), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/extension-education-institute-ne-region-assam.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Assam",
+        "url": "https://finance.assam.gov.in/",
+        "desc": "Official site of Finance Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/finance-department-assam.svg"
+      },
+      {
+        "title": "Fisheries Department, Assam",
+        "url": "https://fisheries.assam.gov.in/",
+        "desc": "Official site of Fisheries Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/fisheries-department-assam.svg"
+      },
+      {
+        "title": "Flood and River Erosion Management Agency of Assam (FREMAA), Assam",
+        "url": "https://fremaa.assam.gov.in/",
+        "desc": "Official site of Flood and River Erosion Management Agency of Assam (FREMAA), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/flood-and-river-erosion-management-agency-of-assam-fremaa-assam.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Affairs Department, Assam",
+        "url": "https://fcsca.assam.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Affairs Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/food-civil-supplies-and-consumer-affairs-department-assam.svg"
+      },
+      {
+        "title": "Gauhati Medical College and Hospital, Assam",
+        "url": "https://gmchassam.gov.in/",
+        "desc": "Official site of Gauhati Medical College and Hospital, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/gauhati-medical-college-and-hospital-assam.svg"
+      },
+      {
+        "title": "Gauhati University, Assam",
+        "url": "https://gauhati.ac.in/",
+        "desc": "Official site of Gauhati University, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/gauhati-university-assam.svg"
+      },
+      {
+        "title": "General Administration Department, Assam",
+        "url": "https://gad.assam.gov.in/",
+        "desc": "Official site of General Administration Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/general-administration-department-assam.svg"
+      },
+      {
+        "title": "Guwahati Developement Department, Assam",
+        "url": "https://gdd.assam.gov.in/",
+        "desc": "Official site of Guwahati Developement Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/guwahati-developement-department-assam.svg"
+      },
+      {
+        "title": "Guwahati Metropolitan Development Authority (GMDA), Assam",
+        "url": "https://gmda.assam.gov.in/",
+        "desc": "Official site of Guwahati Metropolitan Development Authority (GMDA), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/guwahati-metropolitan-development-authority-gmda-assam.svg"
+      },
+      {
+        "title": "Handloom,Textile and Sericulture Department, Assam",
+        "url": "https://hts.assam.gov.in/",
+        "desc": "Official site of Handloom,Textile and Sericulture Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/handloom-textile-and-sericulture-department-assam.svg"
+      },
+      {
+        "title": "Health and Family Welfare Department, Assam",
+        "url": "https://hfw.assam.gov.in/",
+        "desc": "Official site of Health and Family Welfare Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/health-and-family-welfare-department-assam.svg"
+      },
+      {
+        "title": "Higher Education Department, Assam",
+        "url": "https://highereducation.assam.gov.in/",
+        "desc": "Official site of Higher Education Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/higher-education-department-assam.svg"
+      },
+      {
+        "title": "Hill Areas Department, Assam",
+        "url": "https://had.assam.gov.in/",
+        "desc": "Official site of Hill Areas Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/hill-areas-department-assam.svg"
+      },
+      {
+        "title": "Home and Political Department, Assam",
+        "url": "https://homeandpolitical.assam.gov.in/",
+        "desc": "Official site of Home and Political Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/home-and-political-department-assam.svg"
+      },
+      {
+        "title": "Horticulture Department, Assam",
+        "url": "https://dirhorti.assam.gov.in/",
+        "desc": "Official site of Horticulture Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/horticulture-department-assam.svg"
+      },
+      {
+        "title": "Housing & Urban Affairs Department, Assam",
+        "url": "https://dohua.assam.gov.in/",
+        "desc": "Official site of Housing & Urban Affairs Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/housing-and-urban-affairs-department-assam.svg"
+      },
+      {
+        "title": "ICFRE - Rain Forest Research Institute, Jorhat, Assam",
+        "url": "https://rfri.icfre.gov.in/",
+        "desc": "Official site of ICFRE - Rain Forest Research Institute, Jorhat, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/icfre-rain-forest-research-institute-jorhat-assam.svg"
+      },
+      {
+        "title": "Implementation of Assam Accord, Assam",
+        "url": "https://assamaccord.assam.gov.in/",
+        "desc": "Official site of Implementation of Assam Accord, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/implementation-of-assam-accord-assam.svg"
+      },
+      {
+        "title": "Industries and Commerce Department, Assam",
+        "url": "https://industries.assam.gov.in/",
+        "desc": "Official site of Industries and Commerce Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/industries-and-commerce-department-assam.svg"
+      },
+      {
+        "title": "Information Technology Department, Assam",
+        "url": "https://it.assam.gov.in/",
+        "desc": "Official site of Information Technology Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/information-technology-department-assam.svg"
+      },
+      {
+        "title": "Information, Public Relations, Printing & Stationery Department, Assam",
+        "url": "https://iprd.assam.gov.in/",
+        "desc": "Official site of Information, Public Relations, Printing & Stationery Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/information-public-relations-printing-and-stationery-department-assam.svg"
+      },
+      {
+        "title": "Inland Water Transport, Assam",
+        "url": "https://iwtdirectorate.assam.gov.in/",
+        "desc": "Official site of Inland Water Transport, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/inland-water-transport-assam.svg"
+      },
+      {
+        "title": "Inspectorate of Boilers, Assam",
+        "url": "https://cib.assam.gov.in/",
+        "desc": "Official site of Inspectorate of Boilers, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/inspectorate-of-boilers-assam.svg"
+      },
+      {
+        "title": "Inspectorate of Electricity (IEC), Assam",
+        "url": "https://cei.assam.gov.in/",
+        "desc": "Official site of Inspectorate of Electricity (IEC), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/inspectorate-of-electricity-iec-assam.svg"
+      },
+      {
+        "title": "Inspectorate of Factories, Assam",
+        "url": "https://ciflabour.assam.gov.in/",
+        "desc": "Official site of Inspectorate of Factories, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/inspectorate-of-factories-assam.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Integrated Land Records Management System, Assam",
+        "url": "https://ilrms.assam.gov.in/",
+        "desc": "Official site of Integrated Land Records Management System, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/integrated-land-records-management-system-assam.svg"
+      },
+      {
+        "title": "Irrigation Department, Assam",
+        "url": "https://irrigation.assam.gov.in/",
+        "desc": "Official site of Irrigation Department, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/irrigation-department-assam.svg"
+      },
+      {
+        "title": "Jagrit Jorhat, Assam",
+        "url": "https://jagritjorhat.assam.gov.in/",
+        "desc": "Official site of Jagrit Jorhat, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/jagrit-jorhat-assam.svg"
+      },
+      {
+        "title": "Jorhat Engineering College, Assam",
+        "url": "https://jecassam.ac.in/",
+        "desc": "Official site of Jorhat Engineering College, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/jorhat-engineering-college-assam.svg"
+      },
+      {
+        "title": "Jorhat Medical College, Assam",
+        "url": "https://jorhatmedicalcollege.in/",
+        "desc": "Official site of Jorhat Medical College, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/jorhat-medical-college-assam.svg"
+      },
+      {
+        "title": "Kritagyata - Pension Sanction & Payment Tracking System",
+        "url": "https://kritagyata.assam.gov.in/",
+        "desc": "Official site of Kritagyata - Pension Sanction & Payment Tracking System, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/kritagyata-pension-sanction-and-payment-tracking-system.svg"
+      },
+      {
+        "title": "Lok Bhavan, Assam",
+        "url": "https://rajbhavan.assam.gov.in/",
+        "desc": "Official site of Lok Bhavan, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/lok-bhavan-assam.svg"
+      },
+      {
+        "title": "Medical Asset Management System (Med-AMS)",
+        "url": "https://medicalassets.assam.gov.in/",
+        "desc": "Official site of Medical Asset Management System (Med-AMS), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/medical-asset-management-system-med-ams.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Mission Basundhara, Assam",
+        "url": "https://basundhara.assam.gov.in/",
+        "desc": "Official site of Mission Basundhara, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/mission-basundhara-assam.svg"
+      },
+      {
+        "title": "MyGov Assam",
+        "url": "https://assam.mygov.in/",
+        "desc": "Official site of MyGov Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/mygov-assam.svg"
+      },
+      {
+        "title": "National Generic Document Registration System, Assam",
+        "url": "https://ngdrs.assam.gov.in/",
+        "desc": "Official site of National Generic Document Registration System, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/national-generic-document-registration-system-assam.svg"
+      },
+      {
+        "title": "National Health Mission (NHM), Assam",
+        "url": "https://nhm.assam.gov.in/",
+        "desc": "Official site of National Health Mission (NHM), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/national-health-mission-nhm-assam.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "National Law University and Judicial Academy, Assam",
+        "url": "https://www.nluassam.ac.in/",
+        "desc": "Official site of National Law University and Judicial Academy, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/national-law-university-and-judicial-academy-assam.svg"
+      },
+      {
+        "title": "National Mission on Edible Oils - Oil Palm (NMEO-OP), Assam",
+        "url": "https://nmeo-op.assam.gov.in/",
+        "desc": "Official site of National Mission on Edible Oils - Oil Palm (NMEO-OP), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/national-mission-on-edible-oils-oil-palm-nmeo-op-assam.svg"
+      },
+      {
+        "title": "Online Citizen Services Portal, Assam",
+        "url": "https://eservices.assam.gov.in/",
+        "desc": "Official site of Online Citizen Services Portal, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/online-citizen-services-portal-assam.svg"
+      },
+      {
+        "title": "Online Consent Management & Monitoring System, Assam",
+        "url": "https://asocmms.nic.in/",
+        "desc": "Official site of Online Consent Management & Monitoring System, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/online-consent-management-and-monitoring-system-assam.svg"
+      },
+      {
+        "title": "Orang National Park & Tiger Reserve, Assam",
+        "url": "https://orangnptr.in/",
+        "desc": "Official site of Orang National Park & Tiger Reserve, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/orang-national-park-and-tiger-reserve-assam.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/passport-seva.svg"
+      },
+      {
+        "title": "Public Distribution System, Assam",
+        "url": "https://pds.assam.gov.in/",
+        "desc": "Official site of Public Distribution System, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/public-distribution-system-assam.svg"
+      },
+      {
+        "title": "Ration Card Management System, Assam",
+        "url": "https://rcms.assam.gov.in/",
+        "desc": "Official site of Ration Card Management System, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/ration-card-management-system-assam.svg"
+      },
+      {
+        "title": "Regional College of Nursing, Guwahati, Assam",
+        "url": "https://www.rcnguwahati.ac.in/",
+        "desc": "Official site of Regional College of Nursing, Guwahati, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/regional-college-of-nursing-guwahati-assam.svg"
+      },
+      {
+        "title": "Registrar of Cooperative Societies, Assam",
+        "url": "https://rcs.assam.gov.in/",
+        "desc": "Official site of Registrar of Cooperative Societies, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/registrar-of-cooperative-societies-assam.svg"
+      },
+      {
+        "title": "Registrar of Firms & Societies, Assam",
+        "url": "https://rfsfinance.assam.gov.in/",
+        "desc": "Official site of Registrar of Firms & Societies, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/registrar-of-firms-and-societies-assam.svg"
+      },
+      {
+        "title": "Right to Information Online Portal, Assam",
+        "url": "https://rtionline.assam.gov.in/",
+        "desc": "Official site of Right to Information Online Portal, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/right-to-information-online-portal-assam.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Startup Assam",
+        "url": "https://startup.assam.gov.in/",
+        "desc": "Official site of Startup Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/startup-assam.svg"
+      },
+      {
+        "title": "State Award to Teachers, Assam",
+        "url": "https://shikshak.assam.gov.in/",
+        "desc": "Official site of State Award to Teachers, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/state-award-to-teachers-assam.svg"
+      },
+      {
+        "title": "State Finance Commission Cell, Assam",
+        "url": "https://sfcassam.nic.in/",
+        "desc": "Official site of State Finance Commission Cell, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/state-finance-commission-cell-assam.svg"
+      },
+      {
+        "title": "State Institute of Panchayat and Rural Development (SIPRD), Assam",
+        "url": "https://sird.assam.gov.in/",
+        "desc": "Official site of State Institute of Panchayat and Rural Development (SIPRD), Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/state-institute-of-panchayat-and-rural-development-siprd-assam.svg"
+      },
+      {
+        "title": "Vigilance & Anti Corruption, Assam",
+        "url": "https://dgvigilance.assam.gov.in/",
+        "desc": "Official site of Vigilance & Anti Corruption, Assam, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/vigilance-and-anti-corruption-assam.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Assam/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

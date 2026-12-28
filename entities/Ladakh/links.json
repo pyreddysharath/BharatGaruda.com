@@ -23,6 +23,218 @@
         "desc": "Monasteries, passes and adventure-travel information.",
         "image": "entities/Ladakh/icons/ladakh-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Agriculture Department, Ladakh",
+        "url": "https://ladakh.gov.in/agriculture",
+        "desc": "Official site of Agriculture Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/agriculture-department-ladakh.svg"
+      },
+      {
+        "title": "Animal/Sheep Husbandry Department, Ladakh",
+        "url": "https://ladakh.gov.in/animal-sheep-husbandry",
+        "desc": "Official site of Animal/Sheep Husbandry Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/animal-sheep-husbandry-department-ladakh.svg"
+      },
+      {
+        "title": "Cooperative Department, Ladakh",
+        "url": "https://ladakh.gov.in/cooperative",
+        "desc": "Official site of Cooperative Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/cooperative-department-ladakh.svg"
+      },
+      {
+        "title": "Culture Department, Ladakh",
+        "url": "https://ladakh.gov.in/culture-department",
+        "desc": "Official site of Culture Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/culture-department-ladakh.svg"
+      },
+      {
+        "title": "Employment Department, Ladakh",
+        "url": "https://ladakh.gov.in/employment",
+        "desc": "Official site of Employment Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/employment-department-ladakh.svg"
+      },
+      {
+        "title": "Excise Department, Ladakh",
+        "url": "https://ladakh.gov.in/excise-department",
+        "desc": "Official site of Excise Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/excise-department-ladakh.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Ladakh",
+        "url": "https://ladakh.gov.in/finance-department-2",
+        "desc": "Official site of Finance Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/finance-department-ladakh.svg"
+      },
+      {
+        "title": "Food Civil Supplies & Consumer Affairs Department, Ladakh",
+        "url": "https://ladakh.gov.in/food-civil-supplies-consumer-affairs",
+        "desc": "Official site of Food Civil Supplies & Consumer Affairs Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/food-civil-supplies-and-consumer-affairs-department-ladakh.svg"
+      },
+      {
+        "title": "Forest, Ecology & Environment Department",
+        "url": "https://ladakh.gov.in/forest-ecology-environment-department",
+        "desc": "Official site of Forest, Ecology & Environment Department, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/forest-ecology-and-environment-department.svg"
+      },
+      {
+        "title": "General Administration Department, Ladakh",
+        "url": "https://ladakh.gov.in/general-administration-department",
+        "desc": "Official site of General Administration Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/general-administration-department-ladakh.svg"
+      },
+      {
+        "title": "Health Department, Ladakh",
+        "url": "https://ladakh.gov.in/health-department",
+        "desc": "Official site of Health Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/health-department-ladakh.svg"
+      },
+      {
+        "title": "Higher Education Department, Ladakh",
+        "url": "https://ladakh.gov.in/higher-education",
+        "desc": "Official site of Higher Education Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/higher-education-department-ladakh.svg"
+      },
+      {
+        "title": "Home Department, Ladakh",
+        "url": "https://ladakh.gov.in/home",
+        "desc": "Official site of Home Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/home-department-ladakh.svg"
+      },
+      {
+        "title": "Housing and Urban Development Department, Ladakh",
+        "url": "https://ladakh.gov.in/housing-and-urban-development",
+        "desc": "Official site of Housing and Urban Development Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/housing-and-urban-development-department-ladakh.svg"
+      },
+      {
+        "title": "Industries & Commerce Department, Ladakh",
+        "url": "https://industries.ladakh.gov.in/",
+        "desc": "Official site of Industries & Commerce Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/industries-and-commerce-department-ladakh.svg"
+      },
+      {
+        "title": "Information Technology Department, Ladakh",
+        "url": "https://ladakh.gov.in/information-technology",
+        "desc": "Official site of Information Technology Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/information-technology-department-ladakh.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Labour Department, Ladakh",
+        "url": "https://ladakh.gov.in/labour-department",
+        "desc": "Official site of Labour Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/labour-department-ladakh.svg"
+      },
+      {
+        "title": "Ladakh Heli Services, Ladakh",
+        "url": "https://heliservice.ladakh.gov.in/",
+        "desc": "Official site of Ladakh Heli Services, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/ladakh-heli-services-ladakh.svg"
+      },
+      {
+        "title": "Law & Justice Department, Ladakh",
+        "url": "https://ladakh.gov.in/law-and-justice",
+        "desc": "Official site of Law & Justice Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/law-and-justice-department-ladakh.svg"
+      },
+      {
+        "title": "Library Department, Ladakh",
+        "url": "https://ladakh.gov.in/library",
+        "desc": "Official site of Library Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/library-department-ladakh.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "MyGov Ladakh",
+        "url": "https://ladakh.mygov.in/",
+        "desc": "Official site of MyGov Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/mygov-ladakh.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/passport-seva.svg"
+      },
+      {
+        "title": "PHE & IFC Department, Ladakh",
+        "url": "https://ladakh.gov.in/phe-department",
+        "desc": "Official site of PHE & IFC Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/phe-and-ifc-department-ladakh.svg"
+      },
+      {
+        "title": "Planning Dev. & Monitoring Department, Ladakh",
+        "url": "https://ladakh.gov.in/planning-department",
+        "desc": "Official site of Planning Dev. & Monitoring Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/planning-dev-and-monitoring-department-ladakh.svg"
+      },
+      {
+        "title": "Power Development Department, Ladakh",
+        "url": "https://ladakh.gov.in/power-development-department",
+        "desc": "Official site of Power Development Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/power-development-department-ladakh.svg"
+      },
+      {
+        "title": "Property Return System, Ladakh",
+        "url": "https://ehrmsladakh.in/",
+        "desc": "Official site of Property Return System, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/property-return-system-ladakh.svg"
+      },
+      {
+        "title": "Public Works Department, Ladakh",
+        "url": "https://ladakh.gov.in/public-works-department",
+        "desc": "Official site of Public Works Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/public-works-department-ladakh.svg"
+      },
+      {
+        "title": "Registrations Department, Ladakh",
+        "url": "https://ngdrs.ladakh.gov.in/",
+        "desc": "Official site of Registrations Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/registrations-department-ladakh.svg"
+      },
+      {
+        "title": "Revenue Department, Ladakh",
+        "url": "https://ladakh.gov.in/revenue-department",
+        "desc": "Official site of Revenue Department, Ladakh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/revenue-department-ladakh.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Ladakh/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {}

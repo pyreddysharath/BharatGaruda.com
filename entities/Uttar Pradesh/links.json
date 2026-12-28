@@ -37,6 +37,836 @@
         "desc": "Taj Mahal, Varanasi and heritage travel guides.",
         "image": "entities/Uttar Pradesh/icons/up-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Aadhaar enabled Public Distribution System, Uttar Pradesh",
+        "url": "https://smartpds.up.gov.in/",
+        "desc": "Official site of Aadhaar enabled Public Distribution System, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/aadhaar-enabled-public-distribution-system-uttar-pradesh.svg"
+      },
+      {
+        "title": "Acharya Narendra Deva University of Agriculture & Technology, Ayodhya, Uttar Pradesh",
+        "url": "https://www.nduat.org/",
+        "desc": "Official site of Acharya Narendra Deva University of Agriculture & Technology, Ayodhya, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/acharya-narendra-deva-university-of-agriculture-and-technology-ayodhya-uttar-pradesh.svg"
+      },
+      {
+        "title": "Additional Sources of Energy Department, Uttar Pradesh",
+        "url": "https://upneda.org.in/",
+        "desc": "Official site of Additional Sources of Energy Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/additional-sources-of-energy-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Administrative Reforms Department, Uttar Pradesh",
+        "url": "https://www.adminreform.upsdc.gov.in/",
+        "desc": "Official site of Administrative Reforms Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/administrative-reforms-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Agriculture Department, Uttar Pradesh",
+        "url": "https://upagripardarshi.gov.in/",
+        "desc": "Official site of Agriculture Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/agriculture-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Appointment and Personnel Department, Uttar Pradesh",
+        "url": "https://niyuktionline.upsdc.gov.in/",
+        "desc": "Official site of Appointment and Personnel Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/appointment-and-personnel-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Basic Education Department, Uttar Pradesh",
+        "url": "https://basiceducation.up.gov.in/",
+        "desc": "Official site of Basic Education Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/basic-education-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Basic Education Department, Uttar Pradesh",
+        "url": "https://rte25.upsdc.gov.in/",
+        "desc": "Official site of Basic Education Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/basic-education-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Bhulekh - Land Records Computerization, Board of Revenue, Uttar Pradesh",
+        "url": "https://upbhulekh.gov.in/",
+        "desc": "Official site of Bhulekh - Land Records Computerization, Board of Revenue, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/bhulekh-land-records-computerization-board-of-revenue-uttar-pradesh.svg"
+      },
+      {
+        "title": "BhuNaksha (Indian Cadastral Mapping Solution), Uttar Pradesh",
+        "url": "https://upbhunaksha.gov.in/",
+        "desc": "Official site of BhuNaksha (Indian Cadastral Mapping Solution), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/bhunaksha-indian-cadastral-mapping-solution-uttar-pradesh.svg"
+      },
+      {
+        "title": "Board Of Technical Education, Uttar Pradesh",
+        "url": "https://bteup.ac.in/",
+        "desc": "Official site of Board Of Technical Education, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/board-of-technical-education-uttar-pradesh.svg"
+      },
+      {
+        "title": "Budget, Uttar Pradesh",
+        "url": "https://budget.up.nic.in/",
+        "desc": "Official site of Budget, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/budget-uttar-pradesh.svg"
+      },
+      {
+        "title": "Center of BioMedical Research, Lucknow, Uttar Pradesh",
+        "url": "https://cbmr.res.in/",
+        "desc": "Official site of Center of BioMedical Research, Lucknow, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/center-of-biomedical-research-lucknow-uttar-pradesh.svg"
+      },
+      {
+        "title": "Chandra Shekhar Azad - University of Agriculture & Technology, Kanpur, Uttar Pradesh",
+        "url": "https://www.csauk.ac.in/",
+        "desc": "Official site of Chandra Shekhar Azad - University of Agriculture & Technology, Kanpur, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/chandra-shekhar-azad-university-of-agriculture-and-technology-kanpur-uttar-pradesh.svg"
+      },
+      {
+        "title": "Chaudhary Charan Singh University, Meerut, Uttar Pradesh",
+        "url": "https://www.ccsuniversity.ac.in/",
+        "desc": "Official site of Chaudhary Charan Singh University, Meerut, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/chaudhary-charan-singh-university-meerut-uttar-pradesh.svg"
+      },
+      {
+        "title": "Chhatrapati Shahu Ji Maharaj University, Kanpur, Uttar Pradesh",
+        "url": "https://csjmu.ac.in/",
+        "desc": "Official site of Chhatrapati Shahu Ji Maharaj University, Kanpur, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/chhatrapati-shahu-ji-maharaj-university-kanpur-uttar-pradesh.svg"
+      },
+      {
+        "title": "Commercial Tax Department, Uttar Pradesh",
+        "url": "https://comtax.up.nic.in/",
+        "desc": "Official site of Commercial Tax Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/commercial-tax-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Complaint and Appeal Tracking System, Uttar Pradesh",
+        "url": "https://upsic.up.gov.in/",
+        "desc": "Official site of Complaint and Appeal Tracking System, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/complaint-and-appeal-tracking-system-uttar-pradesh.svg"
+      },
+      {
+        "title": "Consolidation Department, Uttar Pradesh",
+        "url": "https://upconsolidation.gov.in/",
+        "desc": "Official site of Consolidation Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/consolidation-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Council of Science and Technology, Uttar Pradesh",
+        "url": "https://cst.up.gov.in/",
+        "desc": "Official site of Council of Science and Technology, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/council-of-science-and-technology-uttar-pradesh.svg"
+      },
+      {
+        "title": "COVID-19 updates by Office of the Relief Commissioner, Uttar Pradesh",
+        "url": "https://rahat.up.nic.in/",
+        "desc": "Official site of COVID-19 updates by Office of the Relief Commissioner, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/covid-19-updates-by-office-of-the-relief-commissioner-uttar-pradesh.svg"
+      },
+      {
+        "title": "Dairy Development Department, Uttar Pradesh",
+        "url": "https://updairydevelopment.gov.in/",
+        "desc": "Official site of Dairy Development Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/dairy-development-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Deendayal Upadhyaya State Institute of Rural Development, Lucknow, Uttar Pradesh",
+        "url": "https://www.sirdup.in/",
+        "desc": "Official site of Deendayal Upadhyaya State Institute of Rural Development, Lucknow, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/deendayal-upadhyaya-state-institute-of-rural-development-lucknow-uttar-pradesh.svg"
+      },
+      {
+        "title": "Department of IT & Electronics, Government of Uttar Pradesh",
+        "url": "https://upite.gov.in/",
+        "desc": "Official site of Department of IT & Electronics, Government of Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/department-of-it-and-electronics-government-of-uttar-pradesh.svg"
+      },
+      {
+        "title": "Department of Legal Metrology (Weights & Measures), Uttar Pradesh",
+        "url": "https://legalmetrology-up.gov.in/",
+        "desc": "Official site of Department of Legal Metrology (Weights & Measures), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/department-of-legal-metrology-weights-and-measures-uttar-pradesh.svg"
+      },
+      {
+        "title": "Devipatan Mandal, Gonda, Uttar Pradesh",
+        "url": "https://devipatanmandal.nic.in/",
+        "desc": "Official site of Devipatan Mandal, Gonda, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/devipatan-mandal-gonda-uttar-pradesh.svg"
+      },
+      {
+        "title": "DigiShakti Portal",
+        "url": "https://digishakti.up.gov.in/",
+        "desc": "Official site of DigiShakti Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/digishakti-portal.svg"
+      },
+      {
+        "title": "Digital Agriculture Realtime Services, Hassle free Assistance and New Initiatives (DARSHAN), Uttar Pradesh",
+        "url": "https://agridarshan.up.gov.in/",
+        "desc": "Official site of Digital Agriculture Realtime Services, Hassle free Assistance and New Initiatives (DARSHAN), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/digital-agriculture-realtime-services-hassle-free-assistance-and-new-initiatives-darshan-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Agricultural Marketing and Agriculture Foreign Trade, Uttar Pradesh",
+        "url": "https://www.upkrishivipran.in/",
+        "desc": "Official site of Directorate of Agricultural Marketing and Agriculture Foreign Trade, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-agricultural-marketing-and-agriculture-foreign-trade-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Geology & Mining, Uttar Pradesh",
+        "url": "https://dgmup.gov.in/",
+        "desc": "Official site of Directorate of Geology & Mining, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-geology-and-mining-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Industries and Enterprise Promotion, Uttar Pradesh",
+        "url": "https://msme.up.gov.in/",
+        "desc": "Official site of Directorate of Industries and Enterprise Promotion, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-industries-and-enterprise-promotion-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Local Bodies, Uttar Pradesh",
+        "url": "https://localbodies.up.nic.in/",
+        "desc": "Official site of Directorate of Local Bodies, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-local-bodies-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Medical Education and Training, Uttar Pradesh",
+        "url": "https://dgme.up.gov.in/",
+        "desc": "Official site of Directorate of Medical Education and Training, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-medical-education-and-training-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Printing and Stationery, Uttar Pradesh",
+        "url": "https://dpsup.up.gov.in/",
+        "desc": "Official site of Directorate of Printing and Stationery, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-printing-and-stationery-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Sainik Welfare and Rehabilitation, Uttar Pradesh",
+        "url": "https://skpn.up.gov.in/",
+        "desc": "Official site of Directorate of Sainik Welfare and Rehabilitation, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-sainik-welfare-and-rehabilitation-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Secondary Education, Uttar Pradesh",
+        "url": "https://dse.upmsp.edu.in/",
+        "desc": "Official site of Directorate of Secondary Education, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-secondary-education-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Treasuries, Uttar Pradesh",
+        "url": "https://treasuries.up.nic.in/",
+        "desc": "Official site of Directorate of Treasuries, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-treasuries-uttar-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Urban Transport, Uttar Pradesh",
+        "url": "https://uputd.gov.in/",
+        "desc": "Official site of Directorate of Urban Transport, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/directorate-of-urban-transport-uttar-pradesh.svg"
+      },
+      {
+        "title": "Dr. A.P.J. Abdul Kalam Technical University, Lucknow, Uttar Pradesh",
+        "url": "https://aktu.ac.in/",
+        "desc": "Official site of Dr. A.P.J. Abdul Kalam Technical University, Lucknow, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/dr-a-p-j-abdul-kalam-technical-university-lucknow-uttar-pradesh.svg"
+      },
+      {
+        "title": "Dr. Shakuntala Misra National Rehabilitation University, Lucknow",
+        "url": "https://dsmru.up.nic.in/",
+        "desc": "Official site of Dr. Shakuntala Misra National Rehabilitation University, Lucknow, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/dr-shakuntala-misra-national-rehabilitation-university-lucknow.svg"
+      },
+      {
+        "title": "e-Abhilekhagar (Uttar Pradesh State Archives), Uttar Pradesh",
+        "url": "https://uparchives.up.nic.in/",
+        "desc": "Official site of e-Abhilekhagar (Uttar Pradesh State Archives), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/e-abhilekhagar-uttar-pradesh-state-archives-uttar-pradesh.svg"
+      },
+      {
+        "title": "eKhasra Portal, Uttar Pradesh",
+        "url": "https://ekhasra.up.gov.in/",
+        "desc": "Official site of eKhasra Portal, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/ekhasra-portal-uttar-pradesh.svg"
+      },
+      {
+        "title": "Electronic Media Portal, Uttar Pradesh",
+        "url": "https://emp.upidadv.up.gov.in/Account",
+        "desc": "Official site of Electronic Media Portal, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/electronic-media-portal-uttar-pradesh.svg"
+      },
+      {
+        "title": "Empowerment of Persons With Disabilities Department, Uttar Pradesh",
+        "url": "https://uphwd.gov.in/",
+        "desc": "Official site of Empowerment of Persons With Disabilities Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/empowerment-of-persons-with-disabilities-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Environment, Forest and Climate Change Department, Uttar Pradesh",
+        "url": "https://upforest.gov.in/",
+        "desc": "Official site of Environment, Forest and Climate Change Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/environment-forest-and-climate-change-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "eProcurement System, Uttar Pradesh",
+        "url": "https://etender.up.nic.in/",
+        "desc": "Official site of eProcurement System, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/eprocurement-system-uttar-pradesh.svg"
+      },
+      {
+        "title": "Examination Results, Uttar Pradesh",
+        "url": "https://upresults.nic.in/",
+        "desc": "Official site of Examination Results, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/examination-results-uttar-pradesh.svg"
+      },
+      {
+        "title": "Excise Department, Uttar Pradesh",
+        "url": "https://excise.up.gov.in/",
+        "desc": "Official site of Excise Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/excise-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Export Promotion Bureau, Uttar Pradesh",
+        "url": "https://epbupindia.in/",
+        "desc": "Official site of Export Promotion Bureau, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/export-promotion-bureau-uttar-pradesh.svg"
+      },
+      {
+        "title": "Externally Aided Projects Department, Uttar Pradesh",
+        "url": "https://eap.up.gov.in/",
+        "desc": "Official site of Externally Aided Projects Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/externally-aided-projects-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "FamilyID Portal, Uttar Pradesh",
+        "url": "https://familyid.up.gov.in/",
+        "desc": "Official site of FamilyID Portal, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/familyid-portal-uttar-pradesh.svg"
+      },
+      {
+        "title": "Farmer Loan Redemption Scheme, Uttar Pradesh",
+        "url": "https://www.upkisankarjrahat.upsdc.gov.in/",
+        "desc": "Official site of Farmer Loan Redemption Scheme, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/farmer-loan-redemption-scheme-uttar-pradesh.svg"
+      },
+      {
+        "title": "Film Bandhu Department, Uttar Pradesh",
+        "url": "https://filmbandhuup.gov.in/",
+        "desc": "Official site of Film Bandhu Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/film-bandhu-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Food Safety and Drug Administration Department, Uttar Pradesh",
+        "url": "https://fsdaup.gov.in/",
+        "desc": "Official site of Food Safety and Drug Administration Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/food-safety-and-drug-administration-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Affairs Department, Uttar Pradesh",
+        "url": "https://fcs.up.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Affairs Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/food-civil-supplies-and-consumer-affairs-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "G.S.V.M. Medical College, Kanpur, Uttar Pradesh",
+        "url": "https://www.gsvmmedicalcollege.com/",
+        "desc": "Official site of G.S.V.M. Medical College, Kanpur, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/g-s-v-m-medical-college-kanpur-uttar-pradesh.svg"
+      },
+      {
+        "title": "Gautam Buddha University, Uttar Pradesh",
+        "url": "https://www.gbu.ac.in/",
+        "desc": "Official site of Gautam Buddha University, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/gautam-buddha-university-uttar-pradesh.svg"
+      },
+      {
+        "title": "Gorakhpur Industrial Development Authority (GIDA), Uttar Pradesh",
+        "url": "https://gidagkp.in/",
+        "desc": "Official site of Gorakhpur Industrial Development Authority (GIDA), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/gorakhpur-industrial-development-authority-gida-uttar-pradesh.svg"
+      },
+      {
+        "title": "Government Polytechnic, Fatehpur, Uttar Pradesh",
+        "url": "https://www.gpbindki.in/",
+        "desc": "Official site of Government Polytechnic, Fatehpur, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/government-polytechnic-fatehpur-uttar-pradesh.svg"
+      },
+      {
+        "title": "Government Polytechnic, Kursi Road, Barabanki , Uttar Pradesh",
+        "url": "https://gpkursibbk.com/",
+        "desc": "Official site of Government Polytechnic, Kursi Road, Barabanki , Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/government-polytechnic-kursi-road-barabanki-uttar-pradesh.svg"
+      },
+      {
+        "title": "Govind Ballabh Pant Social Science Institute, Allahabad, Uttar Pradesh",
+        "url": "https://www.gbpssi.in/",
+        "desc": "Official site of Govind Ballabh Pant Social Science Institute, Allahabad, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/govind-ballabh-pant-social-science-institute-allahabad-uttar-pradesh.svg"
+      },
+      {
+        "title": "Greater Noida Industrial Development Authority (GNIDA), Uttar Pradesh",
+        "url": "https://www.greaternoidaauthority.in/",
+        "desc": "Official site of Greater Noida Industrial Development Authority (GNIDA), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/greater-noida-industrial-development-authority-gnida-uttar-pradesh.svg"
+      },
+      {
+        "title": "Greater Noida Industrial Development Authority, Uttar Pradesh",
+        "url": "https://umd.nic.in/gnida",
+        "desc": "Official site of Greater Noida Industrial Development Authority, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/greater-noida-industrial-development-authority-uttar-pradesh.svg"
+      },
+      {
+        "title": "Ground Water Department, Uttar Pradesh",
+        "url": "https://upgwd.gov.in/",
+        "desc": "Official site of Ground Water Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/ground-water-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Harcourt Butler Technical University (HBTU), Kanpur, Uttar Pradesh",
+        "url": "https://hbtu.ac.in/",
+        "desc": "Official site of Harcourt Butler Technical University (HBTU), Kanpur, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/harcourt-butler-technical-university-hbtu-kanpur-uttar-pradesh.svg"
+      },
+      {
+        "title": "Harcourt Butler Technical University, Admission and eCounselling Services",
+        "url": "https://hbtu.admissions.nic.in/",
+        "desc": "Official site of Harcourt Butler Technical University, Admission and eCounselling Services, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/harcourt-butler-technical-university-admission-and-ecounselling-services.svg"
+      },
+      {
+        "title": "Higher Education Department, Uttar Pradesh",
+        "url": "https://uphed.gov.in/",
+        "desc": "Official site of Higher Education Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/higher-education-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Home Department, Uttar Pradesh",
+        "url": "https://uphome.gov.in/",
+        "desc": "Official site of Home Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/home-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Horticulture and Food Processing Department, Uttar Pradesh",
+        "url": "https://uphorticulture.in/",
+        "desc": "Official site of Horticulture and Food Processing Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/horticulture-and-food-processing-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "ICAR - Indian Institute of Seed Science, Mau, Uttar Pradesh",
+        "url": "https://seedres.icar.gov.in/",
+        "desc": "Official site of ICAR - Indian Institute of Seed Science, Mau, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/icar-indian-institute-of-seed-science-mau-uttar-pradesh.svg"
+      },
+      {
+        "title": "Information & Public Relations Department, Uttar Pradesh",
+        "url": "https://information.up.gov.in/en",
+        "desc": "Official site of Information & Public Relations Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/information-and-public-relations-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Institute of Co-operative and Corporate Management, Research & Training, Lucknow, Uttar Pradesh",
+        "url": "https://www.iccmrt.ac.in/",
+        "desc": "Official site of Institute of Co-operative and Corporate Management, Research & Training, Lucknow, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/institute-of-co-operative-and-corporate-management-research-and-training-lucknow-uttar-pradesh.svg"
+      },
+      {
+        "title": "Institute of Engineering and Technology, Lucknow, Uttar Pradesh",
+        "url": "https://www.ietlucknow.ac.in/",
+        "desc": "Official site of Institute of Engineering and Technology, Lucknow, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/institute-of-engineering-and-technology-lucknow-uttar-pradesh.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Invest Uttar Pradesh",
+        "url": "https://invest.up.gov.in/",
+        "desc": "Official site of Invest Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/invest-uttar-pradesh.svg"
+      },
+      {
+        "title": "Irrigation and Water Resources Department, Uttar Pradesh",
+        "url": "https://www.idup.gov.in/",
+        "desc": "Official site of Irrigation and Water Resources Department, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/irrigation-and-water-resources-department-uttar-pradesh.svg"
+      },
+      {
+        "title": "Jal Jeevan Mission, Uttar Pradesh",
+        "url": "https://jjm.up.gov.in/",
+        "desc": "Official site of Jal Jeevan Mission, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/jal-jeevan-mission-uttar-pradesh.svg"
+      },
+      {
+        "title": "Jal Kal Vibhag Nagar Nigam, Lucknow (Lucknow Jal Sansthan) Uttar Pradesh",
+        "url": "https://jklmc.gov.in/",
+        "desc": "Official site of Jal Kal Vibhag Nagar Nigam, Lucknow (Lucknow Jal Sansthan) Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/jal-kal-vibhag-nagar-nigam-lucknow-lucknow-jal-sansthan-uttar-pradesh.svg"
+      },
+      {
+        "title": "Joint Entrance Examination Council (Polytechnic), Uttar Pradesh",
+        "url": "https://jeecup.admissions.nic.in/",
+        "desc": "Official site of Joint Entrance Examination Council (Polytechnic), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/joint-entrance-examination-council-polytechnic-uttar-pradesh.svg"
+      },
+      {
+        "title": "Kamla Nehru Institute of Technology (KNIT), Sultanpur, Uttar Pradesh",
+        "url": "https://knit.ac.in/",
+        "desc": "Official site of Kamla Nehru Institute of Technology (KNIT), Sultanpur, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/kamla-nehru-institute-of-technology-knit-sultanpur-uttar-pradesh.svg"
+      },
+      {
+        "title": "Kendriya Hindi Sansthan, Agra",
+        "url": "https://www.hindisansthan.in/",
+        "desc": "Official site of Kendriya Hindi Sansthan, Agra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/kendriya-hindi-sansthan-agra.svg"
+      },
+      {
+        "title": "Koshvani web - A Gateway to Finance Activities, Uttar Pradesh",
+        "url": "https://koshvani.up.nic.in/",
+        "desc": "Official site of Koshvani web - A Gateway to Finance Activities, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/koshvani-web-a-gateway-to-finance-activities-uttar-pradesh.svg"
+      },
+      {
+        "title": "Login Management System, Uttar Pradesh",
+        "url": "https://rccms.up.gov.in/",
+        "desc": "Official site of Login Management System, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/login-management-system-uttar-pradesh.svg"
+      },
+      {
+        "title": "Madan Mohan Malaviya University of Technology, Uttar Pradesh",
+        "url": "https://mmmut.admissions.nic.in/",
+        "desc": "Official site of Madan Mohan Malaviya University of Technology, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/madan-mohan-malaviya-university-of-technology-uttar-pradesh.svg"
+      },
+      {
+        "title": "Maha Kumbh Mela 2025",
+        "url": "https://kumbh.gov.in/",
+        "desc": "Official site of Maha Kumbh Mela 2025, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/maha-kumbh-mela-2025.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Moradabad Development Authority, Uttar Pradesh",
+        "url": "https://mdamoradabad.up.gov.in/",
+        "desc": "Official site of Moradabad Development Authority, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/moradabad-development-authority-uttar-pradesh.svg"
+      },
+      {
+        "title": "Mukhyamantri Kanya Sumangla Yojana, Uttar Pradesh",
+        "url": "https://mksy.up.gov.in/",
+        "desc": "Official site of Mukhyamantri Kanya Sumangla Yojana, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/mukhyamantri-kanya-sumangla-yojana-uttar-pradesh.svg"
+      },
+      {
+        "title": "Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM-KAMAL)",
+        "url": "https://cmkamal.up.gov.in/",
+        "desc": "Official site of Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM-KAMAL), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/mukhyamantri-karmasheel-atmanirbhar-mahila-labh-yojana-cm-kamal.svg"
+      },
+      {
+        "title": "MyGov Uttar Pradesh",
+        "url": "https://up.mygov.in/",
+        "desc": "Official site of MyGov Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/mygov-uttar-pradesh.svg"
+      },
+      {
+        "title": "National Health Mission (NHM), Uttar Pradesh",
+        "url": "https://upnrhm.gov.in/",
+        "desc": "Official site of National Health Mission (NHM), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/national-health-mission-nhm-uttar-pradesh.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "New Okhla Industrial Development Authority (NOIDA), Uttar Pradesh",
+        "url": "https://umd.nic.in/noida",
+        "desc": "Official site of New Okhla Industrial Development Authority (NOIDA), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/new-okhla-industrial-development-authority-noida-uttar-pradesh.svg"
+      },
+      {
+        "title": "Nivesh Mitra 3.0, Uttar Pradesh",
+        "url": "https://niveshmitra.up.gov.in/",
+        "desc": "Official site of Nivesh Mitra 3.0, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/nivesh-mitra-3-0-uttar-pradesh.svg"
+      },
+      {
+        "title": "Office of the Divisional Commissioner, Meerut Division, Uttar Pradesh",
+        "url": "https://meerutdivision.nic.in/",
+        "desc": "Official site of Office of the Divisional Commissioner, Meerut Division, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/office-of-the-divisional-commissioner-meerut-division-uttar-pradesh.svg"
+      },
+      {
+        "title": "Online Consent Management & Monitoring System, Uttar Pradesh",
+        "url": "https://upocmms.nic.in/",
+        "desc": "Official site of Online Consent Management & Monitoring System, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/online-consent-management-and-monitoring-system-uttar-pradesh.svg"
+      },
+      {
+        "title": "Online Mining Services, Uttar Pradesh",
+        "url": "https://upminemitra.in/",
+        "desc": "Official site of Online Mining Services, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/online-mining-services-uttar-pradesh.svg"
+      },
+      {
+        "title": "Online Posting of Government Teacher, Uttar Pradesh",
+        "url": "https://seceduonlineposting.up.gov.in/",
+        "desc": "Official site of Online Posting of Government Teacher, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/online-posting-of-government-teacher-uttar-pradesh.svg"
+      },
+      {
+        "title": "Paschimanchal Vidyut Vitaran Nigam Limited (PVVNL) , Uttar Pradesh",
+        "url": "https://pvvnl.org/",
+        "desc": "Official site of Paschimanchal Vidyut Vitaran Nigam Limited (PVVNL) , Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/paschimanchal-vidyut-vitaran-nigam-limited-pvvnl-uttar-pradesh.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/passport-seva.svg"
+      },
+      {
+        "title": "Print Media Portal, Uttar Pradesh",
+        "url": "https://upidadv.up.gov.in/",
+        "desc": "Official site of Print Media Portal, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/print-media-portal-uttar-pradesh.svg"
+      },
+      {
+        "title": "Purvanchal Vidyut Vitaran Nigam Limited, Uttar Pradesh",
+        "url": "https://puvvnl.up.nic.in/",
+        "desc": "Official site of Purvanchal Vidyut Vitaran Nigam Limited, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/purvanchal-vidyut-vitaran-nigam-limited-uttar-pradesh.svg"
+      },
+      {
+        "title": "Real Estate Regulatory Authority (RERA), Uttar Pradesh",
+        "url": "https://up-rera.in/index",
+        "desc": "Official site of Real Estate Regulatory Authority (RERA), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/real-estate-regulatory-authority-rera-uttar-pradesh.svg"
+      },
+      {
+        "title": "RTI Online, Uttar Pradesh",
+        "url": "https://rtionline.up.gov.in/",
+        "desc": "Official site of RTI Online, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/rti-online-uttar-pradesh.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Sewa Mitra, Uttar Pradesh",
+        "url": "https://sewamitra.up.gov.in/",
+        "desc": "Official site of Sewa Mitra, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/sewa-mitra-uttar-pradesh.svg"
+      },
+      {
+        "title": "StartInUP Portal",
+        "url": "https://startinup.up.gov.in/",
+        "desc": "Official site of StartInUP Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/startinup-portal.svg"
+      },
+      {
+        "title": "State Transformation Commission, Uttar Pradesh",
+        "url": "https://transform.up.gov.in/",
+        "desc": "Official site of State Transformation Commission, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/state-transformation-commission-uttar-pradesh.svg"
+      },
+      {
+        "title": "State Urban Development Agency (SUDA), Uttar Pradesh",
+        "url": "https://suda.up.gov.in/",
+        "desc": "Official site of State Urban Development Agency (SUDA), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/state-urban-development-agency-suda-uttar-pradesh.svg"
+      },
+      {
+        "title": "Survey of Villages Abadi and Mapping with Improvised Technology in Village Areas (SVAMITVA)",
+        "url": "https://svamitva.up.gov.in/",
+        "desc": "Official site of Survey of Villages Abadi and Mapping with Improvised Technology in Village Areas (SVAMITVA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/survey-of-villages-abadi-and-mapping-with-improvised-technology-in-village-areas-svamitva.svg"
+      },
+      {
+        "title": "U.P. Academy of Administration & Management, Uttar Pradesh",
+        "url": "https://upati.gov.in/",
+        "desc": "Official site of U.P. Academy of Administration & Management, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/u-p-academy-of-administration-and-management-uttar-pradesh.svg"
+      },
+      {
+        "title": "U.P. Livestock Development Board, Uttar Pradesh",
+        "url": "https://upldb.up.gov.in/",
+        "desc": "Official site of U.P. Livestock Development Board, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/u-p-livestock-development-board-uttar-pradesh.svg"
+      },
+      {
+        "title": "Unified Reimagined Innovation for Students Empowerment, Uttar Pradesh",
+        "url": "https://urise.up.gov.in/",
+        "desc": "Official site of Unified Reimagined Innovation for Students Empowerment, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/unified-reimagined-innovation-for-students-empowerment-uttar-pradesh.svg"
+      },
+      {
+        "title": "UP e-Pension Portal, Uttar Pradesh",
+        "url": "https://epension.up.nic.in/",
+        "desc": "Official site of UP e-Pension Portal, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/up-e-pension-portal-uttar-pradesh.svg"
+      },
+      {
+        "title": "UP Housing and Development Board, Uttar Pradesh",
+        "url": "https://upavp.in/",
+        "desc": "Official site of UP Housing and Development Board, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/up-housing-and-development-board-uttar-pradesh.svg"
+      },
+      {
+        "title": "UP MSME 1-Connect Portal",
+        "url": "https://msme1connect.up.gov.in/",
+        "desc": "Official site of UP MSME 1-Connect Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/up-msme-1-connect-portal.svg"
+      },
+      {
+        "title": "Uttar Pradesh Eco-Tourism Development Board",
+        "url": "https://upecoboard.up.gov.in/en",
+        "desc": "Official site of Uttar Pradesh Eco-Tourism Development Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-eco-tourism-development-board.svg"
+      },
+      {
+        "title": "Uttar Pradesh Electricity Regulatory Commission, Uttar Pradesh",
+        "url": "https://www.uperc.org/",
+        "desc": "Official site of Uttar Pradesh Electricity Regulatory Commission, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-electricity-regulatory-commission-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh Electronics Corporation Limited",
+        "url": "https://uplc.up.gov.in/en",
+        "desc": "Official site of Uttar Pradesh Electronics Corporation Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-electronics-corporation-limited.svg"
+      },
+      {
+        "title": "Uttar Pradesh Expressways Industrial Development Authority (UPEIDA), Uttar Pradesh",
+        "url": "https://upeida.up.gov.in/",
+        "desc": "Official site of Uttar Pradesh Expressways Industrial Development Authority (UPEIDA), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-expressways-industrial-development-authority-upeida-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh Home Guards",
+        "url": "https://homeguard.up.gov.in/",
+        "desc": "Official site of Uttar Pradesh Home Guards, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-home-guards.svg"
+      },
+      {
+        "title": "Uttar Pradesh Information Commission, Uttar Pradesh",
+        "url": "https://upic.gov.in/",
+        "desc": "Official site of Uttar Pradesh Information Commission, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-information-commission-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh Jal Nigam (Urban), Uttar Pradesh",
+        "url": "https://jn.upsdc.gov.in/",
+        "desc": "Official site of Uttar Pradesh Jal Nigam (Urban), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-jal-nigam-urban-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh Pharmacy Council",
+        "url": "https://uppc.up.gov.in/",
+        "desc": "Official site of Uttar Pradesh Pharmacy Council, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-pharmacy-council.svg"
+      },
+      {
+        "title": "Uttar Pradesh Police Recruitment & Promotion Board, Uttar Pradesh",
+        "url": "https://uppbpb.gov.in/",
+        "desc": "Official site of Uttar Pradesh Police Recruitment & Promotion Board, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-police-recruitment-and-promotion-board-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh Power Corporation Limited (UPPCL), Uttar Pradesh",
+        "url": "https://www.uppcl.org/",
+        "desc": "Official site of Uttar Pradesh Power Corporation Limited (UPPCL), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-power-corporation-limited-uppcl-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh Rajkiya Nirman Nigam, Uttar Pradesh",
+        "url": "https://www.uprnn.upsdc.gov.in/",
+        "desc": "Official site of Uttar Pradesh Rajkiya Nirman Nigam, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-rajkiya-nirman-nigam-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh Sainik Punarwas Nidhi, Uttar Pradesh",
+        "url": "https://upspnlko.up.gov.in/",
+        "desc": "Official site of Uttar Pradesh Sainik Punarwas Nidhi, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-sainik-punarwas-nidhi-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh Skill Development Mission, Uttar Pradesh",
+        "url": "https://upsdm.gov.in/",
+        "desc": "Official site of Uttar Pradesh Skill Development Mission, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-skill-development-mission-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh State Backward Classes Commission, Uttar Pradesh.",
+        "url": "https://upsbcc.in/",
+        "desc": "Official site of Uttar Pradesh State Backward Classes Commission, Uttar Pradesh., found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-state-backward-classes-commission-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh State Cooperative Society Election Commission, Uttar Pradesh",
+        "url": "https://upscec.gov.in/",
+        "desc": "Official site of Uttar Pradesh State Cooperative Society Election Commission, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-state-cooperative-society-election-commission-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh State Haj Committee",
+        "url": "https://www.hajcommittee.up.gov.in/",
+        "desc": "Official site of Uttar Pradesh State Haj Committee, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-state-haj-committee.svg"
+      },
+      {
+        "title": "Uttar Pradesh State Human Rights Commission",
+        "url": "https://uphrc.up.nic.in/",
+        "desc": "Official site of Uttar Pradesh State Human Rights Commission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-state-human-rights-commission.svg"
+      },
+      {
+        "title": "Uttar Pradesh State Industrial Development Authority (UPSIDA), Uttar Pradesh",
+        "url": "https://upsida.in/Home/AboutDepartment",
+        "desc": "Official site of Uttar Pradesh State Industrial Development Authority (UPSIDA), Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-state-industrial-development-authority-upsida-uttar-pradesh.svg"
+      },
+      {
+        "title": "Uttar Pradesh State Road Transport Corporation, Uttar Pradesh",
+        "url": "https://upsrtc.up.gov.in/",
+        "desc": "Official site of Uttar Pradesh State Road Transport Corporation, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/uttar-pradesh-state-road-transport-corporation-uttar-pradesh.svg"
+      },
+      {
+        "title": "Vishwakarma Artisan Connect Portal, Uttar Pradesh",
+        "url": "https://vishwakarma.up.gov.in/",
+        "desc": "Official site of Vishwakarma Artisan Connect Portal, Uttar Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/vishwakarma-artisan-connect-portal-uttar-pradesh.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Uttar Pradesh/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

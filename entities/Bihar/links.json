@@ -37,6 +37,818 @@
         "desc": "Buddhist circuit, Nalanda and heritage travel information.",
         "image": "entities/Bihar/icons/bihar-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Aadhaar enabled Public Distribution System (AePDS), Bihar",
+        "url": "https://epos.bihar.gov.in/",
+        "desc": "Official site of Aadhaar enabled Public Distribution System (AePDS), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/aadhaar-enabled-public-distribution-system-aepds-bihar.svg"
+      },
+      {
+        "title": "Aapada Sampoorti, Bihar",
+        "url": "https://aapda.bihar.gov.in/",
+        "desc": "Official site of Aapada Sampoorti, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/aapada-sampoorti-bihar.svg"
+      },
+      {
+        "title": "Agriculture Department, Bihar",
+        "url": "https://state.bihar.gov.in/krishi",
+        "desc": "Official site of Agriculture Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/agriculture-department-bihar.svg"
+      },
+      {
+        "title": "Agriculture Technology Management Agency (ATMA), Samastipur, Bihar",
+        "url": "https://atmasamastipur.com/",
+        "desc": "Official site of Agriculture Technology Management Agency (ATMA), Samastipur, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/agriculture-technology-management-agency-atma-samastipur-bihar.svg"
+      },
+      {
+        "title": "ASHA Workers Performance and Incentives Portal, Bihar",
+        "url": "https://ashwin.bihar.gov.in/",
+        "desc": "Official site of ASHA Workers Performance and Incentives Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/asha-workers-performance-and-incentives-portal-bihar.svg"
+      },
+      {
+        "title": "Babasaheb Bhimrao Ambedkar Bihar University",
+        "url": "https://brabu.ac.in/",
+        "desc": "Official site of Babasaheb Bhimrao Ambedkar Bihar University, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/babasaheb-bhimrao-ambedkar-bihar-university.svg"
+      },
+      {
+        "title": "BC and EBC Welfare Department, Bihar",
+        "url": "https://bcebconline.bihar.gov.in/",
+        "desc": "Official site of BC and EBC Welfare Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bc-and-ebc-welfare-department-bihar.svg"
+      },
+      {
+        "title": "Bhu AbhiLekh Portal, Bihar",
+        "url": "https://bhuabhilekh.bihar.gov.in/",
+        "desc": "Official site of Bhu AbhiLekh Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bhu-abhilekh-portal-bihar.svg"
+      },
+      {
+        "title": "Bhu-Samadhan Portal, Bihar",
+        "url": "https://homeonline.bihar.gov.in/",
+        "desc": "Official site of Bhu-Samadhan Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bhu-samadhan-portal-bihar.svg"
+      },
+      {
+        "title": "Bhulagan Portal, Bihar",
+        "url": "https://www.bhulagan.bihar.gov.in/",
+        "desc": "Official site of Bhulagan Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bhulagan-portal-bihar.svg"
+      },
+      {
+        "title": "Bihar Admission and eCounselling Services",
+        "url": "https://bcece.admissions.nic.in/",
+        "desc": "Official site of Bihar Admission and eCounselling Services, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-admission-and-ecounselling-services.svg"
+      },
+      {
+        "title": "Bihar Agricultural University, Sabour",
+        "url": "https://www.bausabour.ac.in/",
+        "desc": "Official site of Bihar Agricultural University, Sabour, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-agricultural-university-sabour.svg"
+      },
+      {
+        "title": "Bihar Animal Sciences University (BASU)",
+        "url": "https://www.basu.org.in/",
+        "desc": "Official site of Bihar Animal Sciences University (BASU), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-animal-sciences-university-basu.svg"
+      },
+      {
+        "title": "Bihar Bhawan",
+        "url": "https://biharbhawan.gov.in/",
+        "desc": "Official site of Bihar Bhawan, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-bhawan.svg"
+      },
+      {
+        "title": "Bihar Board of Open Schooling & Examination",
+        "url": "https://bboseonline.bihar.gov.in/",
+        "desc": "Official site of Bihar Board of Open Schooling & Examination, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-board-of-open-schooling-and-examination.svg"
+      },
+      {
+        "title": "Bihar Building & Other Construction Workers Welfare Board",
+        "url": "https://bocwscheme.bihar.gov.in/",
+        "desc": "Official site of Bihar Building & Other Construction Workers Welfare Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-building-and-other-construction-workers-welfare-board.svg"
+      },
+      {
+        "title": "Bihar Combined Entrance Competitive Examination Board (BCECEB)",
+        "url": "https://bceceboard.bihar.gov.in/",
+        "desc": "Official site of Bihar Combined Entrance Competitive Examination Board (BCECEB), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-combined-entrance-competitive-examination-board-bceceb.svg"
+      },
+      {
+        "title": "Bihar Education Project Council (BEPC)",
+        "url": "https://www.bepcssa.in/en",
+        "desc": "Official site of Bihar Education Project Council (BEPC), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-education-project-council-bepc.svg"
+      },
+      {
+        "title": "Bihar Electricity Regulatory Commission",
+        "url": "https://berc.co.in/",
+        "desc": "Official site of Bihar Electricity Regulatory Commission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-electricity-regulatory-commission.svg"
+      },
+      {
+        "title": "Bihar Government Servant Grievance Redressal System",
+        "url": "https://sevasamadhan.bihar.gov.in/",
+        "desc": "Official site of Bihar Government Servant Grievance Redressal System, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-government-servant-grievance-redressal-system.svg"
+      },
+      {
+        "title": "Bihar Human Rights Commission",
+        "url": "https://bhrc.bihar.gov.in/",
+        "desc": "Official site of Bihar Human Rights Commission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-human-rights-commission.svg"
+      },
+      {
+        "title": "Bihar Industrial Area Development Authority (BIADA)",
+        "url": "https://biada1.bihar.gov.in/",
+        "desc": "Official site of Bihar Industrial Area Development Authority (BIADA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-industrial-area-development-authority-biada.svg"
+      },
+      {
+        "title": "Bihar Institute of Public Administration and Rural Development (BIPARD)",
+        "url": "https://bipard.bihar.gov.in/",
+        "desc": "Official site of Bihar Institute of Public Administration and Rural Development (BIPARD), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-institute-of-public-administration-and-rural-development-bipard.svg"
+      },
+      {
+        "title": "Bihar National College, Patna",
+        "url": "https://www.bncollegepatna.com/",
+        "desc": "Official site of Bihar National College, Patna, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-national-college-patna.svg"
+      },
+      {
+        "title": "Bihar Police",
+        "url": "https://police.bihar.gov.in/",
+        "desc": "Official site of Bihar Police, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-police.svg"
+      },
+      {
+        "title": "Bihar Police Sub-ordinate Services Commission (BPSSC)",
+        "url": "https://bpssc.bihar.gov.in/",
+        "desc": "Official site of Bihar Police Sub-ordinate Services Commission (BPSSC), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-police-sub-ordinate-services-commission-bpssc.svg"
+      },
+      {
+        "title": "Bihar Prashasnik Sudhar Mission Society",
+        "url": "https://bpsm.bihar.gov.in/",
+        "desc": "Official site of Bihar Prashasnik Sudhar Mission Society, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-prashasnik-sudhar-mission-society.svg"
+      },
+      {
+        "title": "Bihar Rajya Beej Nigam Limited",
+        "url": "https://brbn.bihar.gov.in/",
+        "desc": "Official site of Bihar Rajya Beej Nigam Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-rajya-beej-nigam-limited.svg"
+      },
+      {
+        "title": "Bihar Renewable Energy Development Agency (BREDA)",
+        "url": "https://breda.co.in/",
+        "desc": "Official site of Bihar Renewable Energy Development Agency (BREDA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-renewable-energy-development-agency-breda.svg"
+      },
+      {
+        "title": "Bihar Rural Development Society (BRDS)",
+        "url": "https://brds.bihar.gov.in/",
+        "desc": "Official site of Bihar Rural Development Society (BRDS), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-rural-development-society-brds.svg"
+      },
+      {
+        "title": "Bihar State Archives Directorate",
+        "url": "https://archives.bihar.gov.in/",
+        "desc": "Official site of Bihar State Archives Directorate, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-archives-directorate.svg"
+      },
+      {
+        "title": "Bihar State Building Construction Corporation Limited (BSBCCL)",
+        "url": "https://bsbccl.bihar.gov.in/",
+        "desc": "Official site of Bihar State Building Construction Corporation Limited (BSBCCL), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-building-construction-corporation-limited-bsbccl.svg"
+      },
+      {
+        "title": "Bihar State Co-operative Bank Limited (BSCB)",
+        "url": "https://biharscb.co.in/",
+        "desc": "Official site of Bihar State Co-operative Bank Limited (BSCB), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-co-operative-bank-limited-bscb.svg"
+      },
+      {
+        "title": "Bihar State Coordination Portal",
+        "url": "https://samanvay.bihar.gov.in/",
+        "desc": "Official site of Bihar State Coordination Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-coordination-portal.svg"
+      },
+      {
+        "title": "Bihar State Election Authority (BSEA)",
+        "url": "https://bsea.bihar.gov.in/",
+        "desc": "Official site of Bihar State Election Authority (BSEA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-election-authority-bsea.svg"
+      },
+      {
+        "title": "Bihar State Electronics Development Corporation Limited, Beltron, Patna",
+        "url": "https://bsedc.bihar.gov.in/",
+        "desc": "Official site of Bihar State Electronics Development Corporation Limited, Beltron, Patna, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-electronics-development-corporation-limited-beltron-patna.svg"
+      },
+      {
+        "title": "Bihar State Financial Corporation (BSFC), Patna",
+        "url": "https://bsfc.co.in/",
+        "desc": "Official site of Bihar State Financial Corporation (BSFC), Patna, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-financial-corporation-bsfc-patna.svg"
+      },
+      {
+        "title": "Bihar State Housing Board (BSHB)",
+        "url": "https://bshb.bihar.gov.in/",
+        "desc": "Official site of Bihar State Housing Board (BSHB), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-housing-board-bshb.svg"
+      },
+      {
+        "title": "Bihar State Panchayat Resource Institute (BSPRI)",
+        "url": "https://bgsys.bihar.gov.in/",
+        "desc": "Official site of Bihar State Panchayat Resource Institute (BSPRI), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-panchayat-resource-institute-bspri.svg"
+      },
+      {
+        "title": "Bihar State Planning Board (BSPB)",
+        "url": "https://bspb.bihar.gov.in/",
+        "desc": "Official site of Bihar State Planning Board (BSPB), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-planning-board-bspb.svg"
+      },
+      {
+        "title": "Bihar State Pollution Control Board (BSPCB)",
+        "url": "https://bspcb.bihar.gov.in/",
+        "desc": "Official site of Bihar State Pollution Control Board (BSPCB), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-pollution-control-board-bspcb.svg"
+      },
+      {
+        "title": "Bihar State Power Holding Company Limited (BSPHCL), Patna, Bihar",
+        "url": "https://www.bsphcl.co.in/",
+        "desc": "Official site of Bihar State Power Holding Company Limited (BSPHCL), Patna, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-power-holding-company-limited-bsphcl-patna-bihar.svg"
+      },
+      {
+        "title": "Bihar State Power Transmission Company Limited (BSPTCL)",
+        "url": "https://www.bsptcl.in/",
+        "desc": "Official site of Bihar State Power Transmission Company Limited (BSPTCL), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-power-transmission-company-limited-bsptcl.svg"
+      },
+      {
+        "title": "Bihar State Road Development Corporation Ltd (BSRDCL)",
+        "url": "https://bsrdcl.bihar.gov.in/",
+        "desc": "Official site of Bihar State Road Development Corporation Ltd (BSRDCL), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-road-development-corporation-ltd-bsrdcl.svg"
+      },
+      {
+        "title": "Bihar State Text Book Publishing Corporation Ltd. (BSTBPCL)",
+        "url": "https://bstbpc.bihar.gov.in/",
+        "desc": "Official site of Bihar State Text Book Publishing Corporation Ltd. (BSTBPCL), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-state-text-book-publishing-corporation-ltd-bstbpcl.svg"
+      },
+      {
+        "title": "Bihar Tourism",
+        "url": "https://tourism.bihar.gov.in/",
+        "desc": "Official site of Bihar Tourism, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bihar-tourism.svg"
+      },
+      {
+        "title": "Board of Revenue, Bihar",
+        "url": "https://boardofrevenue.bihar.gov.in/",
+        "desc": "Official site of Board of Revenue, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/board-of-revenue-bihar.svg"
+      },
+      {
+        "title": "BPSC Online Application Portal",
+        "url": "https://bpsconline.bihar.gov.in/",
+        "desc": "Official site of BPSC Online Application Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/bpsc-online-application-portal.svg"
+      },
+      {
+        "title": "Budget, Bihar",
+        "url": "https://budget.bihar.gov.in/",
+        "desc": "Official site of Budget, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/budget-bihar.svg"
+      },
+      {
+        "title": "Building Construction Department, Bihar",
+        "url": "https://bcdbooking.bihar.gov.in/",
+        "desc": "Official site of Building Construction Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/building-construction-department-bihar.svg"
+      },
+      {
+        "title": "Cabinet Secretariate Department, Bihar",
+        "url": "https://state.bihar.gov.in/csd",
+        "desc": "Official site of Cabinet Secretariate Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/cabinet-secretariate-department-bihar.svg"
+      },
+      {
+        "title": "Cane Care Software, Bihar",
+        "url": "https://ccs.bihar.gov.in/",
+        "desc": "Official site of Cane Care Software, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/cane-care-software-bihar.svg"
+      },
+      {
+        "title": "Central Excise and Service Tax, Ranchi Zone, Patna",
+        "url": "https://cgstranchizone.gov.in/",
+        "desc": "Official site of Central Excise and Service Tax, Ranchi Zone, Patna, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/central-excise-and-service-tax-ranchi-zone-patna.svg"
+      },
+      {
+        "title": "Central Selection Board of Constable, Patna, Bihar",
+        "url": "https://csbc.bihar.gov.in/",
+        "desc": "Official site of Central Selection Board of Constable, Patna, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/central-selection-board-of-constable-patna-bihar.svg"
+      },
+      {
+        "title": "Chief Commissioner CGST and CE Ranchi Zone Patna",
+        "url": "https://cgstranchizone.gov.in/index.html",
+        "desc": "Official site of Chief Commissioner CGST and CE Ranchi Zone Patna, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/chief-commissioner-cgst-and-ce-ranchi-zone-patna.svg"
+      },
+      {
+        "title": "Co-operative Department, Bihar",
+        "url": "https://state.bihar.gov.in/cooperative/CitizenHome.html",
+        "desc": "Official site of Co-operative Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/co-operative-department-bihar.svg"
+      },
+      {
+        "title": "Commercial Taxes Department, Bihar",
+        "url": "https://www.biharcommercialtax.gov.in/bweb",
+        "desc": "Official site of Commercial Taxes Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/commercial-taxes-department-bihar.svg"
+      },
+      {
+        "title": "Commissioner of Customs (Prevention), Patna, Bihar",
+        "url": "https://patnacustomszone.gov.in/",
+        "desc": "Official site of Commissioner of Customs (Prevention), Patna, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/commissioner-of-customs-prevention-patna-bihar.svg"
+      },
+      {
+        "title": "Comprehensive Financial Management System (CFMS), Bihar",
+        "url": "https://e-nidhi-v2.bihar.gov.in/cfmsPortal",
+        "desc": "Official site of Comprehensive Financial Management System (CFMS), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/comprehensive-financial-management-system-cfms-bihar.svg"
+      },
+      {
+        "title": "Court Case Monitoring System, Bihar",
+        "url": "https://ccms.bihar.gov.in/CMS/Login.aspx",
+        "desc": "Official site of Court Case Monitoring System, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/court-case-monitoring-system-bihar.svg"
+      },
+      {
+        "title": "Direct Benefit Transfer (DBT), Agriculture Department, Bihar",
+        "url": "https://dbtagriculture.bihar.gov.in/",
+        "desc": "Official site of Direct Benefit Transfer (DBT), Agriculture Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/direct-benefit-transfer-dbt-agriculture-department-bihar.svg"
+      },
+      {
+        "title": "Direct Benefit Transfer (DBT), Bihar",
+        "url": "https://dbt.bihar.gov.in/",
+        "desc": "Official site of Direct Benefit Transfer (DBT), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/direct-benefit-transfer-dbt-bihar.svg"
+      },
+      {
+        "title": "Directorate of Drugs Control, Bihar",
+        "url": "https://xln.bihar.gov.in/",
+        "desc": "Official site of Directorate of Drugs Control, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/directorate-of-drugs-control-bihar.svg"
+      },
+      {
+        "title": "Directorate of Economics and Statistics, Bihar",
+        "url": "https://statedata.bihar.gov.in/",
+        "desc": "Official site of Directorate of Economics and Statistics, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/directorate-of-economics-and-statistics-bihar.svg"
+      },
+      {
+        "title": "Directorate of Fisheries, Bihar",
+        "url": "https://fisheries.bihar.gov.in/",
+        "desc": "Official site of Directorate of Fisheries, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/directorate-of-fisheries-bihar.svg"
+      },
+      {
+        "title": "Directorate of Land Records & Survey, Bihar",
+        "url": "https://dlrs.bihar.gov.in/",
+        "desc": "Official site of Directorate of Land Records & Survey, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/directorate-of-land-records-and-survey-bihar.svg"
+      },
+      {
+        "title": "Disaster Management Department, Bihar",
+        "url": "https://state.bihar.gov.in/disastermgmt",
+        "desc": "Official site of Disaster Management Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/disaster-management-department-bihar.svg"
+      },
+      {
+        "title": "Divisional Commissioner, Darbhanga Division, Bihar",
+        "url": "https://darbhangadivision.bih.nic.in/",
+        "desc": "Official site of Divisional Commissioner, Darbhanga Division, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/divisional-commissioner-darbhanga-division-bihar.svg"
+      },
+      {
+        "title": "e-Bhawan Portal, Bihar",
+        "url": "https://e-bhawan.bihar.gov.in/",
+        "desc": "Official site of e-Bhawan Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/e-bhawan-portal-bihar.svg"
+      },
+      {
+        "title": "E-Cooperative, Bihar",
+        "url": "https://esahkari.bihar.gov.in/",
+        "desc": "Official site of E-Cooperative, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/e-cooperative-bihar.svg"
+      },
+      {
+        "title": "e-Gazette, Bihar",
+        "url": "https://egazette.bihar.gov.in/",
+        "desc": "Official site of e-Gazette, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/e-gazette-bihar.svg"
+      },
+      {
+        "title": "e-Kalyan Portal, Bihar",
+        "url": "https://scstonline.bihar.gov.in/cay/Login.aspx?Id=6",
+        "desc": "Official site of e-Kalyan Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/e-kalyan-portal-bihar.svg"
+      },
+      {
+        "title": "e-Labharthi, Bihar",
+        "url": "https://elabharthi.bihar.gov.in/",
+        "desc": "Official site of e-Labharthi, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/e-labharthi-bihar.svg"
+      },
+      {
+        "title": "e-mapi Portal, Bihar",
+        "url": "https://emapi.bihar.gov.in/",
+        "desc": "Official site of e-mapi Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/e-mapi-portal-bihar.svg"
+      },
+      {
+        "title": "e-Procurement System, Bihar",
+        "url": "https://eproc2.bihar.gov.in/",
+        "desc": "Official site of e-Procurement System, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/e-procurement-system-bihar.svg"
+      },
+      {
+        "title": "e-Statistics Portal, Bihar",
+        "url": "https://e-statistics.bihar.gov.in/",
+        "desc": "Official site of e-Statistics Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/e-statistics-portal-bihar.svg"
+      },
+      {
+        "title": "Education Department, Bihar",
+        "url": "https://state.bihar.gov.in/educationbihar/CitizenHome.html",
+        "desc": "Official site of Education Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/education-department-bihar.svg"
+      },
+      {
+        "title": "eMaaptaul, Bihar",
+        "url": "https://wemmis.bihar.gov.in/app",
+        "desc": "Official site of eMaaptaul, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/emaaptaul-bihar.svg"
+      },
+      {
+        "title": "Energy Department, Bihar",
+        "url": "https://state.bihar.gov.in/energy",
+        "desc": "Official site of Energy Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/energy-department-bihar.svg"
+      },
+      {
+        "title": "eNibandhan Portal, Bihar",
+        "url": "https://enibandhan.bihar.gov.in/",
+        "desc": "Official site of eNibandhan Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/enibandhan-portal-bihar.svg"
+      },
+      {
+        "title": "eNiwas - Quarter Allotment Management System, Bihar",
+        "url": "https://eniwas.bihar.gov.in/",
+        "desc": "Official site of eNiwas - Quarter Allotment Management System, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/eniwas-quarter-allotment-management-system-bihar.svg"
+      },
+      {
+        "title": "Environment & Forest Department, Bihar",
+        "url": "https://state.bihar.gov.in/forest",
+        "desc": "Official site of Environment & Forest Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/environment-and-forest-department-bihar.svg"
+      },
+      {
+        "title": "ePanchayat, State Accounting Application, Bihar",
+        "url": "https://epanchayat.bihar.gov.in/",
+        "desc": "Official site of ePanchayat, State Accounting Application, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/epanchayat-state-accounting-application-bihar.svg"
+      },
+      {
+        "title": "Executive Court Information System, Bihar",
+        "url": "https://ecis.bihar.gov.in/",
+        "desc": "Official site of Executive Court Information System, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/executive-court-information-system-bihar.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Bihar",
+        "url": "https://state.bihar.gov.in/finance",
+        "desc": "Official site of Finance Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/finance-department-bihar.svg"
+      },
+      {
+        "title": "Flood Management Improvement Support Centre (FMISC), Bihar",
+        "url": "https://fmiscwrdbihar.gov.in/",
+        "desc": "Official site of Flood Management Improvement Support Centre (FMISC), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/flood-management-improvement-support-centre-fmisc-bihar.svg"
+      },
+      {
+        "title": "Food and Consumer Protection Department, Bihar",
+        "url": "https://epds.bihar.gov.in/",
+        "desc": "Official site of Food and Consumer Protection Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/food-and-consumer-protection-department-bihar.svg"
+      },
+      {
+        "title": "General Administration Department, Bihar",
+        "url": "https://state.bihar.gov.in/gad",
+        "desc": "Official site of General Administration Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/general-administration-department-bihar.svg"
+      },
+      {
+        "title": "Gopal Narayan Public Library, Bharatpura, Bihar",
+        "url": "https://www.bharatpuralibrary.org/",
+        "desc": "Official site of Gopal Narayan Public Library, Bharatpura, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/gopal-narayan-public-library-bharatpura-bihar.svg"
+      },
+      {
+        "title": "Government Polytechnic, Muzaffarpur, Bihar",
+        "url": "https://www.gpmuz.ac.in/",
+        "desc": "Official site of Government Polytechnic, Muzaffarpur, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/government-polytechnic-muzaffarpur-bihar.svg"
+      },
+      {
+        "title": "Health & Family Welfare Department, Bihar",
+        "url": "https://state.bihar.gov.in/health",
+        "desc": "Official site of Health & Family Welfare Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/health-and-family-welfare-department-bihar.svg"
+      },
+      {
+        "title": "Home Department, Bihar",
+        "url": "https://state.bihar.gov.in/home",
+        "desc": "Official site of Home Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/home-department-bihar.svg"
+      },
+      {
+        "title": "Horticulture Directorate, Agriculture Department, Bihar",
+        "url": "https://horticulture.bihar.gov.in/",
+        "desc": "Official site of Horticulture Directorate, Agriculture Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/horticulture-directorate-agriculture-department-bihar.svg"
+      },
+      {
+        "title": "Indira Gandhi Institute of Medical Sciences (IGIMS), Patna, Bihar",
+        "url": "https://www.igims.org/",
+        "desc": "Official site of Indira Gandhi Institute of Medical Sciences (IGIMS), Patna, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/indira-gandhi-institute-of-medical-sciences-igims-patna-bihar.svg"
+      },
+      {
+        "title": "Industry Department, Bihar",
+        "url": "https://state.bihar.gov.in/industries",
+        "desc": "Official site of Industry Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/industry-department-bihar.svg"
+      },
+      {
+        "title": "Information & Public Relations Department, Bihar",
+        "url": "https://state.bihar.gov.in/prdbihar",
+        "desc": "Official site of Information & Public Relations Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/information-and-public-relations-department-bihar.svg"
+      },
+      {
+        "title": "Information Technology Department, Bihar",
+        "url": "https://state.bihar.gov.in/dit",
+        "desc": "Official site of Information Technology Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/information-technology-department-bihar.svg"
+      },
+      {
+        "title": "Infrastructure Development Authority (IDA), Bihar",
+        "url": "https://www.idabihar.com/",
+        "desc": "Official site of Infrastructure Development Authority (IDA), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/infrastructure-development-authority-ida-bihar.svg"
+      },
+      {
+        "title": "Integrated Child Development Services (ICDS) Scheme, Bihar",
+        "url": "https://icdsaangan.bihar.gov.in/",
+        "desc": "Official site of Integrated Child Development Services (ICDS) Scheme, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/integrated-child-development-services-icds-scheme-bihar.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Jai Prakash Vishwavidyala (University), Bihar",
+        "url": "https://jpv.ac.in/",
+        "desc": "Official site of Jai Prakash Vishwavidyala (University), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/jai-prakash-vishwavidyala-university-bihar.svg"
+      },
+      {
+        "title": "Jan Shikayat Portal, Bihar",
+        "url": "https://biharbhumiplus.bihar.gov.in/pg",
+        "desc": "Official site of Jan Shikayat Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/jan-shikayat-portal-bihar.svg"
+      },
+      {
+        "title": "JEEViKA - Bihar Rural Livelihoods Project (BRLP)",
+        "url": "https://brlps.in/",
+        "desc": "Official site of JEEViKA - Bihar Rural Livelihoods Project (BRLP), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/jeevika-bihar-rural-livelihoods-project-brlp.svg"
+      },
+      {
+        "title": "Koshi Division, Saharsa, Bihar",
+        "url": "https://kosidivision.bih.nic.in/",
+        "desc": "Official site of Koshi Division, Saharsa, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/koshi-division-saharsa-bihar.svg"
+      },
+      {
+        "title": "Labour Resources (Employment and Training) Department, Bihar",
+        "url": "https://state.bihar.gov.in/labour",
+        "desc": "Official site of Labour Resources (Employment and Training) Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/labour-resources-employment-and-training-department-bihar.svg"
+      },
+      {
+        "title": "Lalit Narayan Mithila University, Darbhanga, Bihar",
+        "url": "https://lnmu.ac.in/",
+        "desc": "Official site of Lalit Narayan Mithila University, Darbhanga, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/lalit-narayan-mithila-university-darbhanga-bihar.svg"
+      },
+      {
+        "title": "Land Conversion Portal, Bihar",
+        "url": "https://landconversion.bihar.gov.in/",
+        "desc": "Official site of Land Conversion Portal, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/land-conversion-portal-bihar.svg"
+      },
+      {
+        "title": "Law Department, Bihar",
+        "url": "https://state.bihar.gov.in/law",
+        "desc": "Official site of Law Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/law-department-bihar.svg"
+      },
+      {
+        "title": "Lohiya Swachh Bihar Abhiyan (LSBA), Bihar",
+        "url": "https://lsba.bihar.gov.in/",
+        "desc": "Official site of Lohiya Swachh Bihar Abhiyan (LSBA), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/lohiya-swachh-bihar-abhiyan-lsba-bihar.svg"
+      },
+      {
+        "title": "Loknayak Jai Prakash Institute Of Technology (LNJPIT)",
+        "url": "https://www.lnjpitchapra.ac.in/",
+        "desc": "Official site of Loknayak Jai Prakash Institute Of Technology (LNJPIT), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/loknayak-jai-prakash-institute-of-technology-lnjpit.svg"
+      },
+      {
+        "title": "Madhubani Arts, Bihar",
+        "url": "https://madhubaniarts.bihar.gov.in/",
+        "desc": "Official site of Madhubani Arts, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/madhubani-arts-bihar.svg"
+      },
+      {
+        "title": "Medha Soft - Education Department Bihar",
+        "url": "https://medhasoft.bihar.gov.in/",
+        "desc": "Official site of Medha Soft - Education Department Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/medha-soft-education-department-bihar.svg"
+      },
+      {
+        "title": "Mines & Geology Department, Bihar",
+        "url": "https://state.bihar.gov.in/mines",
+        "desc": "Official site of Mines & Geology Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/mines-and-geology-department-bihar.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Minor Water Resources Department, Bihar",
+        "url": "https://minorirrigation.bihar.gov.in/",
+        "desc": "Official site of Minor Water Resources Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/minor-water-resources-department-bihar.svg"
+      },
+      {
+        "title": "Minority Welfare Department, Bihar",
+        "url": "https://state.bihar.gov.in/minoritywelfare/CitizenHome.html",
+        "desc": "Official site of Minority Welfare Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/minority-welfare-department-bihar.svg"
+      },
+      {
+        "title": "Mukhyamantri Niji Nalkup Yojna, Bihar",
+        "url": "https://mwrd.bihar.gov.in/",
+        "desc": "Official site of Mukhyamantri Niji Nalkup Yojna, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/mukhyamantri-niji-nalkup-yojna-bihar.svg"
+      },
+      {
+        "title": "Mukhyamantri Nishchay Swayam Sahayata Bhata Yojana (MNSSBY), Bihar",
+        "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+        "desc": "Official site of Mukhyamantri Nishchay Swayam Sahayata Bhata Yojana (MNSSBY), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/mukhyamantri-nishchay-swayam-sahayata-bhata-yojana-mnssby-bihar.svg"
+      },
+      {
+        "title": "Munger Division, Bihar",
+        "url": "https://mungerdivision.bih.nic.in/",
+        "desc": "Official site of Munger Division, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/munger-division-bihar.svg"
+      },
+      {
+        "title": "Muzaffarpur Institute of Technology, Bihar",
+        "url": "https://www.mitmuzaffarpur.org/",
+        "desc": "Official site of Muzaffarpur Institute of Technology, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/muzaffarpur-institute-of-technology-bihar.svg"
+      },
+      {
+        "title": "Nalanda Open University, Bihar",
+        "url": "https://www.nou.ac.in/",
+        "desc": "Official site of Nalanda Open University, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/nalanda-open-university-bihar.svg"
+      },
+      {
+        "title": "Nalanda University",
+        "url": "https://www.nalandauniv.edu.in/",
+        "desc": "Official site of Nalanda University, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/nalanda-university.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Online Farm Mechanization Application Software (OFMAS), Bihar",
+        "url": "https://farmech.bihar.gov.in/",
+        "desc": "Official site of Online Farm Mechanization Application Software (OFMAS), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/online-farm-mechanization-application-software-ofmas-bihar.svg"
+      },
+      {
+        "title": "Panchayat Raj Department, Bihar",
+        "url": "https://state.bihar.gov.in/biharprd",
+        "desc": "Official site of Panchayat Raj Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/panchayat-raj-department-bihar.svg"
+      },
+      {
+        "title": "Pariksha Sudhar Visheshagya Samiti, Bihar",
+        "url": "https://parikshasudhar.bihar.gov.in/",
+        "desc": "Official site of Pariksha Sudhar Visheshagya Samiti, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/pariksha-sudhar-visheshagya-samiti-bihar.svg"
+      },
+      {
+        "title": "Parliamentary Affairs Department, Bihar",
+        "url": "https://state.bihar.gov.in/pad",
+        "desc": "Official site of Parliamentary Affairs Department, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/parliamentary-affairs-department-bihar.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/passport-seva.svg"
+      },
+      {
+        "title": "Patna Science College, Bihar",
+        "url": "https://patnasciencecollege.ac.in/",
+        "desc": "Official site of Patna Science College, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/patna-science-college-bihar.svg"
+      },
+      {
+        "title": "Patna University, Bihar",
+        "url": "https://pup.ac.in/",
+        "desc": "Official site of Patna University, Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/patna-university-bihar.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "State Board of Technical Education (SBTE), Bihar",
+        "url": "https://sbte.bihar.gov.in/",
+        "desc": "Official site of State Board of Technical Education (SBTE), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/state-board-of-technical-education-sbte-bihar.svg"
+      },
+      {
+        "title": "Tilka Manjhi Bhagalpur University (TMBU), Bihar",
+        "url": "https://www.tmbuniv.ac.in/",
+        "desc": "Official site of Tilka Manjhi Bhagalpur University (TMBU), Bihar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/tilka-manjhi-bhagalpur-university-tmbu-bihar.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Bihar/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

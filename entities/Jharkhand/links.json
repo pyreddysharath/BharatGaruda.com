@@ -37,6 +37,482 @@
         "desc": "Waterfalls, forests and tribal-heritage travel guides.",
         "image": "entities/Jharkhand/icons/jharkhand-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Aadhaar enabled Public Distribution System (AePDS), Jharkhand",
+        "url": "https://smartpds.jharkhand.gov.in/",
+        "desc": "Official site of Aadhaar enabled Public Distribution System (AePDS), Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/aadhaar-enabled-public-distribution-system-aepds-jharkhand.svg"
+      },
+      {
+        "title": "Abua Budget Portal, Jharkhand",
+        "url": "https://finance.jharkhand.gov.in/budgetvichar/default.aspx",
+        "desc": "Official site of Abua Budget Portal, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/abua-budget-portal-jharkhand.svg"
+      },
+      {
+        "title": "Agriculture, Animal Husbandry and Cooperative Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/agriculture",
+        "desc": "Official site of Agriculture, Animal Husbandry and Cooperative Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/agriculture-animal-husbandry-and-cooperative-department-jharkhand.svg"
+      },
+      {
+        "title": "Birsa Agricultural University, Ranchi, Jharkhand",
+        "url": "https://www.bauranchi.org/",
+        "desc": "Official site of Birsa Agricultural University, Ranchi, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/birsa-agricultural-university-ranchi-jharkhand.svg"
+      },
+      {
+        "title": "Birsa Munda Tribal University, Jharkhand",
+        "url": "https://bmtu.ac.in/",
+        "desc": "Official site of Birsa Munda Tribal University, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/birsa-munda-tribal-university-jharkhand.svg"
+      },
+      {
+        "title": "Cabinet (Vigilance) Department, Jharkhand",
+        "url": "https://jharkhand.gov.in/cabinet-secretariat",
+        "desc": "Official site of Cabinet (Vigilance) Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/cabinet-vigilance-department-jharkhand.svg"
+      },
+      {
+        "title": "Chancellor Portal, Jharkhand",
+        "url": "https://universities.jharkhand.gov.in/",
+        "desc": "Official site of Chancellor Portal, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/chancellor-portal-jharkhand.svg"
+      },
+      {
+        "title": "Chief Minister's Office, Jharkhand",
+        "url": "https://cm.jharkhand.gov.in/",
+        "desc": "Official site of Chief Minister's Office, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/chief-minister-s-office-jharkhand.svg"
+      },
+      {
+        "title": "CM Fellowship Scheme for Academic Excellence, Jharkhand",
+        "url": "https://scholarshipsdhte.jharkhand.gov.in/",
+        "desc": "Official site of CM Fellowship Scheme for Academic Excellence, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/cm-fellowship-scheme-for-academic-excellence-jharkhand.svg"
+      },
+      {
+        "title": "Department of Commercial Taxes, Jharkhand",
+        "url": "https://ctax.jharkhand.gov.in/",
+        "desc": "Official site of Department of Commercial Taxes, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/department-of-commercial-taxes-jharkhand.svg"
+      },
+      {
+        "title": "Department of Forest, Environment & Climate Change, Jharkhand",
+        "url": "https://forest.jharkhand.gov.in/",
+        "desc": "Official site of Department of Forest, Environment & Climate Change, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/department-of-forest-environment-and-climate-change-jharkhand.svg"
+      },
+      {
+        "title": "Department of Health, Medical Education & Family Welfare, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/health",
+        "desc": "Official site of Department of Health, Medical Education & Family Welfare, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/department-of-health-medical-education-and-family-welfare-jharkhand.svg"
+      },
+      {
+        "title": "Division of Legal Metrology, Jharkhand",
+        "url": "https://elegalmetrology.jharkhand.gov.in/",
+        "desc": "Official site of Division of Legal Metrology, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/division-of-legal-metrology-jharkhand.svg"
+      },
+      {
+        "title": "Drinking Water and Sanitation Department, Jharkhand",
+        "url": "https://jharjal.jharkhand.gov.in/",
+        "desc": "Official site of Drinking Water and Sanitation Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/drinking-water-and-sanitation-department-jharkhand.svg"
+      },
+      {
+        "title": "e-GRAS Online Government Receipts Accounting System, Jharkhand",
+        "url": "https://finance.jharkhand.gov.in/jegras",
+        "desc": "Official site of e-GRAS Online Government Receipts Accounting System, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/e-gras-online-government-receipts-accounting-system-jharkhand.svg"
+      },
+      {
+        "title": "e-Kalyan - Student Scholarships by Welfare Department, Jharkhand",
+        "url": "https://ekalyan.cgg.gov.in/",
+        "desc": "Official site of e-Kalyan - Student Scholarships by Welfare Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/e-kalyan-student-scholarships-by-welfare-department-jharkhand.svg"
+      },
+      {
+        "title": "E-Uparjan, Jharkhand",
+        "url": "https://uparjan.jharkhand.gov.in/",
+        "desc": "Official site of E-Uparjan, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/e-uparjan-jharkhand.svg"
+      },
+      {
+        "title": "e-Vidyavahini Portal, Jharkhand",
+        "url": "https://evidyavahini.jharkhand.gov.in/",
+        "desc": "Official site of e-Vidyavahini Portal, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/e-vidyavahini-portal-jharkhand.svg"
+      },
+      {
+        "title": "EIACP HUB: Jharkhand Status of Environment and Related Issues, Jharkhand",
+        "url": "https://jharenvis.nic.in/",
+        "desc": "Official site of EIACP HUB: Jharkhand Status of Environment and Related Issues, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/eiacp-hub-jharkhand-status-of-environment-and-related-issues-jharkhand.svg"
+      },
+      {
+        "title": "Energy Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/energy",
+        "desc": "Official site of Energy Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/energy-department-jharkhand.svg"
+      },
+      {
+        "title": "eProcurement System, Jharkhand",
+        "url": "https://jharkhandtenders.gov.in/",
+        "desc": "Official site of eProcurement System, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/eprocurement-system-jharkhand.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Jharkhand",
+        "url": "https://finance.jharkhand.gov.in/",
+        "desc": "Official site of Finance Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/finance-department-jharkhand.svg"
+      },
+      {
+        "title": "Food, Public Distribution and Consumer affairs Department, Jharkhand",
+        "url": "https://aahar.jharkhand.gov.in/",
+        "desc": "Official site of Food, Public Distribution and Consumer affairs Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/food-public-distribution-and-consumer-affairs-department-jharkhand.svg"
+      },
+      {
+        "title": "Guest Verification System, Jharkhand",
+        "url": "https://jhpoliceverification.nic.in/",
+        "desc": "Official site of Guest Verification System, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/guest-verification-system-jharkhand.svg"
+      },
+      {
+        "title": "Guruji Student Credit Card (GSCC) Scheme",
+        "url": "https://gscc.jharkhand.gov.in/",
+        "desc": "Official site of Guruji Student Credit Card (GSCC) Scheme, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/guruji-student-credit-card-gscc-scheme.svg"
+      },
+      {
+        "title": "Higher and Techical Education Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/hte",
+        "desc": "Official site of Higher and Techical Education Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/higher-and-techical-education-department-jharkhand.svg"
+      },
+      {
+        "title": "Industries Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/industries",
+        "desc": "Official site of Industries Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/industries-department-jharkhand.svg"
+      },
+      {
+        "title": "Information and Public Relations Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/iprd",
+        "desc": "Official site of Information and Public Relations Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/information-and-public-relations-department-jharkhand.svg"
+      },
+      {
+        "title": "Information Technology & e-Governance Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/dept-of-information-technology-jharkhand",
+        "desc": "Official site of Information Technology & e-Governance Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/information-technology-and-e-governance-department-jharkhand.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Jharkhand Council on Science, Technology and Innovation",
+        "url": "https://jcsti.jharkhand.gov.in/",
+        "desc": "Official site of Jharkhand Council on Science, Technology and Innovation, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-council-on-science-technology-and-innovation.svg"
+      },
+      {
+        "title": "Jharkhand Online FIR System",
+        "url": "https://jofs.jhpolice.gov.in/",
+        "desc": "Official site of Jharkhand Online FIR System, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-online-fir-system.svg"
+      },
+      {
+        "title": "Jharkhand Recruitment Portal",
+        "url": "https://recruitment.jharkhand.gov.in/",
+        "desc": "Official site of Jharkhand Recruitment Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-recruitment-portal.svg"
+      },
+      {
+        "title": "Jharkhand Renewable Energy Development Agency, Jharkhand",
+        "url": "https://www.jreda.com/",
+        "desc": "Official site of Jharkhand Renewable Energy Development Agency, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-renewable-energy-development-agency-jharkhand.svg"
+      },
+      {
+        "title": "Jharkhand Rural Health Mission Society",
+        "url": "https://jrhms.jharkhand.gov.in/",
+        "desc": "Official site of Jharkhand Rural Health Mission Society, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-rural-health-mission-society.svg"
+      },
+      {
+        "title": "Jharkhand Space Applications Center (JSAC), Jharkhand",
+        "url": "https://jsac.jharkhand.gov.in/",
+        "desc": "Official site of Jharkhand Space Applications Center (JSAC), Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-space-applications-center-jsac-jharkhand.svg"
+      },
+      {
+        "title": "Jharkhand Staff Selection Commission, Jharkhand",
+        "url": "https://jssc.jharkhand.gov.in/",
+        "desc": "Official site of Jharkhand Staff Selection Commission, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-staff-selection-commission-jharkhand.svg"
+      },
+      {
+        "title": "Jharkhand State AIDS Control Society, Jharkhand",
+        "url": "https://jsacs.org.in/",
+        "desc": "Official site of Jharkhand State AIDS Control Society, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-state-aids-control-society-jharkhand.svg"
+      },
+      {
+        "title": "Jharkhand State Electricity Regulatory Commission, Jharkhand",
+        "url": "https://jserc.org/",
+        "desc": "Official site of Jharkhand State Electricity Regulatory Commission, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-state-electricity-regulatory-commission-jharkhand.svg"
+      },
+      {
+        "title": "Jharkhand State Housing Board",
+        "url": "https://jshbelottery.jharkhand.gov.in/",
+        "desc": "Official site of Jharkhand State Housing Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-state-housing-board.svg"
+      },
+      {
+        "title": "Jharkhand State Information Commission, Jharkhand",
+        "url": "https://onlinejsic.jharkhand.gov.in/",
+        "desc": "Official site of Jharkhand State Information Commission, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-state-information-commission-jharkhand.svg"
+      },
+      {
+        "title": "Jharkhand State Mid-Day Meal Authority",
+        "url": "https://pmposhan.jharkhand.gov.in/",
+        "desc": "Official site of Jharkhand State Mid-Day Meal Authority, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-state-mid-day-meal-authority.svg"
+      },
+      {
+        "title": "Jharkhand State Mineral Development Corporation Ltd. (JSMDC), Jharkhand",
+        "url": "https://www.jsmdc.in/",
+        "desc": "Official site of Jharkhand State Mineral Development Corporation Ltd. (JSMDC), Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-state-mineral-development-corporation-ltd-jsmdc-jharkhand.svg"
+      },
+      {
+        "title": "Jharkhand State Pollution Control Board, Jharkhand",
+        "url": "https://jspcb.org.in/",
+        "desc": "Official site of Jharkhand State Pollution Control Board, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/jharkhand-state-pollution-control-board-jharkhand.svg"
+      },
+      {
+        "title": "Kuber Integrated Financial Management System, Jharkhand",
+        "url": "https://jkuber.jharkhand.gov.in/",
+        "desc": "Official site of Kuber Integrated Financial Management System, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/kuber-integrated-financial-management-system-jharkhand.svg"
+      },
+      {
+        "title": "Labour, Employment, Training and Skill Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/labour",
+        "desc": "Official site of Labour, Employment, Training and Skill Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/labour-employment-training-and-skill-department-jharkhand.svg"
+      },
+      {
+        "title": "Maiya Samman Yojana, Jharkhand",
+        "url": "https://mmmsy.jharkhand.gov.in/",
+        "desc": "Official site of Maiya Samman Yojana, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/maiya-samman-yojana-jharkhand.svg"
+      },
+      {
+        "title": "Manav Sampada - Human Resource Management System for Jharkhand Government Employees, Jharkhand",
+        "url": "https://hrms.jharkhand.gov.in/",
+        "desc": "Official site of Manav Sampada - Human Resource Management System for Jharkhand Government Employees, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/manav-sampada-human-resource-management-system-for-jharkhand-government-employees-jharkhand.svg"
+      },
+      {
+        "title": "Mines and Geology Department, Jharkhand",
+        "url": "https://minerals.jharkhand.gov.in/",
+        "desc": "Official site of Mines and Geology Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/mines-and-geology-department-jharkhand.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Mukhyamantri Rojgaar Srijan Yojana, Jharkhand",
+        "url": "https://cmegp.jharkhand.gov.in/",
+        "desc": "Official site of Mukhyamantri Rojgaar Srijan Yojana, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/mukhyamantri-rojgaar-srijan-yojana-jharkhand.svg"
+      },
+      {
+        "title": "MyGov Jharkhand",
+        "url": "https://jharkhand.mygov.in/",
+        "desc": "Official site of MyGov Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/mygov-jharkhand.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Online RTI Portal, Jharkhand",
+        "url": "https://rti.jharkhand.gov.in/",
+        "desc": "Official site of Online RTI Portal, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/online-rti-portal-jharkhand.svg"
+      },
+      {
+        "title": "Online State Permit System, Jharkhand",
+        "url": "https://spermit.jharkhand.gov.in/",
+        "desc": "Official site of Online State Permit System, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/online-state-permit-system-jharkhand.svg"
+      },
+      {
+        "title": "Panchayati Raj and NREP Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/panchayatiraj",
+        "desc": "Official site of Panchayati Raj and NREP Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/panchayati-raj-and-nrep-department-jharkhand.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/passport-seva.svg"
+      },
+      {
+        "title": "Personnel, Administrative Reforms and Raj Bhasa Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/dop",
+        "desc": "Official site of Personnel, Administrative Reforms and Raj Bhasa Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/personnel-administrative-reforms-and-raj-bhasa-department-jharkhand.svg"
+      },
+      {
+        "title": "Ranchi Institute of Neuro-Psychiatry & Allied Sciences (RINPAS), Jharkhand",
+        "url": "https://rinpas.jharkhand.gov.in/",
+        "desc": "Official site of Ranchi Institute of Neuro-Psychiatry & Allied Sciences (RINPAS), Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/ranchi-institute-of-neuro-psychiatry-and-allied-sciences-rinpas-jharkhand.svg"
+      },
+      {
+        "title": "Ranchi University, Jharkhand",
+        "url": "https://www.ranchiuniversity.ac.in/",
+        "desc": "Official site of Ranchi University, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/ranchi-university-jharkhand.svg"
+      },
+      {
+        "title": "Real Estate Regulatory Authority, Jharkhand",
+        "url": "https://jharera.jharkhand.gov.in/",
+        "desc": "Official site of Real Estate Regulatory Authority, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/real-estate-regulatory-authority-jharkhand.svg"
+      },
+      {
+        "title": "Revenue, Registration and Land Reforms Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/revenue",
+        "desc": "Official site of Revenue, Registration and Land Reforms Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/revenue-registration-and-land-reforms-department-jharkhand.svg"
+      },
+      {
+        "title": "Road Construction Department, Jharkhand",
+        "url": "https://rcd.jharkhand.gov.in/",
+        "desc": "Official site of Road Construction Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/road-construction-department-jharkhand.svg"
+      },
+      {
+        "title": "Rural Development Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/rdd",
+        "desc": "Official site of Rural Development Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/rural-development-department-jharkhand.svg"
+      },
+      {
+        "title": "Rural Works Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/rwd",
+        "desc": "Official site of Rural Works Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/rural-works-department-jharkhand.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "SHRAMADHAN - Comprehensive Labour Management System, Jharkhand",
+        "url": "https://shramadhan.jharkhand.gov.in/",
+        "desc": "Official site of SHRAMADHAN - Comprehensive Labour Management System, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/shramadhan-comprehensive-labour-management-system-jharkhand.svg"
+      },
+      {
+        "title": "Shri Krishna Institute of Public Administration (SKIPA), Jharkhand",
+        "url": "https://skipa.jharkhand.gov.in/",
+        "desc": "Official site of Shri Krishna Institute of Public Administration (SKIPA), Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/shri-krishna-institute-of-public-administration-skipa-jharkhand.svg"
+      },
+      {
+        "title": "Sports Authority of Jharkhand, Jharkhand",
+        "url": "https://sajha.in/",
+        "desc": "Official site of Sports Authority of Jharkhand, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/sports-authority-of-jharkhand-jharkhand.svg"
+      },
+      {
+        "title": "State Agricultural Management and Extension Training Institute (SAMETI), Jharkhand",
+        "url": "https://sameti.org/",
+        "desc": "Official site of State Agricultural Management and Extension Training Institute (SAMETI), Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/state-agricultural-management-and-extension-training-institute-sameti-jharkhand.svg"
+      },
+      {
+        "title": "Tourism Department, Jharkhand",
+        "url": "https://tourism.jharkhand.gov.in/",
+        "desc": "Official site of Tourism Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/tourism-department-jharkhand.svg"
+      },
+      {
+        "title": "Transport Department, Jharkhand",
+        "url": "https://www.jharkhand.gov.in/transport",
+        "desc": "Official site of Transport Department, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/transport-department-jharkhand.svg"
+      },
+      {
+        "title": "UID - Aadhaar Portal, Jharkhand",
+        "url": "https://aadhaar.jharkhand.gov.in/",
+        "desc": "Official site of UID - Aadhaar Portal, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/uid-aadhaar-portal-jharkhand.svg"
+      },
+      {
+        "title": "Urban Development & Housing Department, Government of Jharkhand",
+        "url": "https://udhd.jharkhand.gov.in/",
+        "desc": "Official site of Urban Development & Housing Department, Government of Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/urban-development-and-housing-department-government-of-jharkhand.svg"
+      },
+      {
+        "title": "Vidhi Portal, Law Department & Advocate General Office, Jharkhand",
+        "url": "https://vidhi.jharkhand.gov.in/",
+        "desc": "Official site of Vidhi Portal, Law Department & Advocate General Office, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/vidhi-portal-law-department-and-advocate-general-office-jharkhand.svg"
+      },
+      {
+        "title": "Vinoba Bhave University, Hazaribag, Jharkhand",
+        "url": "https://vbu.ac.in/",
+        "desc": "Official site of Vinoba Bhave University, Hazaribag, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/vinoba-bhave-university-hazaribag-jharkhand.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      },
+      {
+        "title": "Your Scheme - Your Government - At Your Doorstep, Jharkhand",
+        "url": "https://sarkaraapkedwar.jharkhand.gov.in/",
+        "desc": "Official site of Your Scheme - Your Government - At Your Doorstep, Jharkhand, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Jharkhand/icons/your-scheme-your-government-at-your-doorstep-jharkhand.svg"
+      }
     ]
   },
   "stateServices": {

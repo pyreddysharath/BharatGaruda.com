@@ -23,6 +23,242 @@
         "desc": "Island-hopping, diving and heritage travel information.",
         "image": "entities/Andaman and Nicobar/icons/andaman-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Agriculture Department, Andaman & Nicobar",
+        "url": "https://agri.andamannicobar.gov.in/",
+        "desc": "Official site of Agriculture Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/agriculture-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "AIDS Control Society (ANACS), Andaman and Nicobar",
+        "url": "https://anacs.andamannicobar.gov.in/",
+        "desc": "Official site of AIDS Control Society (ANACS), Andaman and Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/aids-control-society-anacs-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Andaman and Nicobar State Cooperative Bank Limited (ANSCB)",
+        "url": "https://www.anscbank.in/",
+        "desc": "Official site of Andaman and Nicobar State Cooperative Bank Limited (ANSCB), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/andaman-and-nicobar-state-cooperative-bank-limited-anscb.svg"
+      },
+      {
+        "title": "Andaman Nicobar State Transport Services",
+        "url": "https://ants.andamannicobar.gov.in/",
+        "desc": "Official site of Andaman Nicobar State Transport Services, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/andaman-nicobar-state-transport-services.svg"
+      },
+      {
+        "title": "Andaman Public Works Department (APWD), Andaman & Nicobar",
+        "url": "https://apwd.and.nic.in/",
+        "desc": "Official site of Andaman Public Works Department (APWD), Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/andaman-public-works-department-apwd-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Animal Husbandry and Veterinary Services Department, Andaman & Nicobar",
+        "url": "https://ahvs.andamannicobar.gov.in/",
+        "desc": "Official site of Animal Husbandry and Veterinary Services Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/animal-husbandry-and-veterinary-services-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Anti Corruption and Vigilance Department, Andaman & Nicobar",
+        "url": "https://vigilance.and.nic.in/",
+        "desc": "Official site of Anti Corruption and Vigilance Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/anti-corruption-and-vigilance-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Automatic Allotment of Government Accommodation, Andaman & Nicobar Islands",
+        "url": "https://aaga.andamannicobar.gov.in/",
+        "desc": "Official site of Automatic Allotment of Government Accommodation, Andaman & Nicobar Islands, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/automatic-allotment-of-government-accommodation-andaman-and-nicobar-islands.svg"
+      },
+      {
+        "title": "Cooperative Department, Andaman & Nicobar",
+        "url": "https://rcs.andamannicobar.gov.in/",
+        "desc": "Official site of Cooperative Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/cooperative-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "DHS - Drug Licensing, Andaman & Nicobar Islands",
+        "url": "https://druglicense.andamannicobar.gov.in/",
+        "desc": "Official site of DHS - Drug Licensing, Andaman & Nicobar Islands, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/dhs-drug-licensing-andaman-and-nicobar-islands.svg"
+      },
+      {
+        "title": "Dr. B.R. Ambedkar Institute of Technology, Andaman & Nicobar Admistration",
+        "url": "https://dbrait.andamannicobar.gov.in/",
+        "desc": "Official site of Dr. B.R. Ambedkar Institute of Technology, Andaman & Nicobar Admistration, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/dr-b-r-ambedkar-institute-of-technology-andaman-and-nicobar-admistration.svg"
+      },
+      {
+        "title": "e-District Project, Andaman & Nicobar Administration",
+        "url": "https://edistrict.andamannicobar.gov.in/",
+        "desc": "Official site of e-District Project, Andaman & Nicobar Administration, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/e-district-project-andaman-and-nicobar-administration.svg"
+      },
+      {
+        "title": "Economics & Statistics Department, Andaman & Nicobar",
+        "url": "https://ecostat.andamannicobar.gov.in/",
+        "desc": "Official site of Economics & Statistics Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/economics-and-statistics-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Education Department, Andaman & Nicobar",
+        "url": "https://education.andamannicobar.gov.in/",
+        "desc": "Official site of Education Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/education-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Electricity Department, Andaman & Nicobar",
+        "url": "https://vidyut.andamannicobar.gov.in/",
+        "desc": "Official site of Electricity Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/electricity-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Environment & Forest Department, Andaman & Nicobar",
+        "url": "https://forest.and.nic.in/",
+        "desc": "Official site of Environment & Forest Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/environment-and-forest-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Fisheries Department, Andaman & Nicobar",
+        "url": "https://anifisheries.andamannicobar.gov.in/",
+        "desc": "Official site of Fisheries Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/fisheries-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Health Department, Andaman & Nicobar",
+        "url": "https://dhs.andamannicobar.gov.in/",
+        "desc": "Official site of Health Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/health-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Industries Department, Andaman & Nicobar",
+        "url": "https://industries.andamannicobar.gov.in/",
+        "desc": "Official site of Industries Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/industries-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Jantha Darshan, Andaman & Nicobar Islands",
+        "url": "https://testuat.andamannicobar.gov.in/janthadarshan",
+        "desc": "Official site of Jantha Darshan, Andaman & Nicobar Islands, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/jantha-darshan-andaman-and-nicobar-islands.svg"
+      },
+      {
+        "title": "Jawaharlal Nehru Rajkeeya Mahavidyalaya, Andaman & Nicobar Islands",
+        "url": "https://jnrm.and.nic.in/",
+        "desc": "Official site of Jawaharlal Nehru Rajkeeya Mahavidyalaya, Andaman & Nicobar Islands, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/jawaharlal-nehru-rajkeeya-mahavidyalaya-andaman-and-nicobar-islands.svg"
+      },
+      {
+        "title": "Labour, Employment & Training Department, Andaman & Nicobar",
+        "url": "https://labour.and.nic.in/",
+        "desc": "Official site of Labour, Employment & Training Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/labour-employment-and-training-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Mahatma Gandhi Government College, Mayabunder, Andaman & Nicobar Islands",
+        "url": "https://mggcm.and.nic.in/",
+        "desc": "Official site of Mahatma Gandhi Government College, Mayabunder, Andaman & Nicobar Islands, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/mahatma-gandhi-government-college-mayabunder-andaman-and-nicobar-islands.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Online Recruitment Portal, Andaman and Nicobar Administration",
+        "url": "https://karmic.andamannicobar.gov.in/",
+        "desc": "Official site of Online Recruitment Portal, Andaman and Nicobar Administration, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/online-recruitment-portal-andaman-and-nicobar-administration.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/passport-seva.svg"
+      },
+      {
+        "title": "Police Department, Andaman & Nicobar",
+        "url": "https://police.andamannicobar.gov.in/",
+        "desc": "Official site of Police Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/police-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Relief and Rehabilitation & Disaster Management Department, Andaman & Nicobar",
+        "url": "https://ddm.andamannicobar.gov.in/",
+        "desc": "Official site of Relief and Rehabilitation & Disaster Management Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/relief-and-rehabilitation-and-disaster-management-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Revenue Department, Andaman & Nicobar",
+        "url": "https://dweepbhoomi.andamannicobar.gov.in/",
+        "desc": "Official site of Revenue Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/revenue-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Rural Development & Panchayat Department, Andaman",
+        "url": "https://rdpri.andamannicobar.gov.in/",
+        "desc": "Official site of Rural Development & Panchayat Department, Andaman, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/rural-development-and-panchayat-department-andaman.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Science & Technology Department, Andaman & Nicobar",
+        "url": "https://dstpcc.andamannicobar.gov.in/",
+        "desc": "Official site of Science & Technology Department, Andaman & Nicobar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/science-and-technology-department-andaman-and-nicobar.svg"
+      },
+      {
+        "title": "Tagore Government College of Education (TGCE), Port Blair",
+        "url": "https://tgce.and.nic.in/",
+        "desc": "Official site of Tagore Government College of Education (TGCE), Port Blair, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/tagore-government-college-of-education-tgce-port-blair.svg"
+      },
+      {
+        "title": "The Daily Telegrams, Andaman & Nicobar Islands",
+        "url": "https://dt.andamannicobar.gov.in/",
+        "desc": "Official site of The Daily Telegrams, Andaman & Nicobar Islands, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/the-daily-telegrams-andaman-and-nicobar-islands.svg"
+      },
+      {
+        "title": "Urja Pay (Electricity Bill Payment), Andaman & Nicobar Islands",
+        "url": "https://urjapay.andamannicobar.gov.in/",
+        "desc": "Official site of Urja Pay (Electricity Bill Payment), Andaman & Nicobar Islands, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/urja-pay-electricity-bill-payment-andaman-and-nicobar-islands.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Andaman and Nicobar/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {}

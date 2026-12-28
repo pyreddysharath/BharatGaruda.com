@@ -37,6 +37,638 @@
         "desc": "Golden Temple and heritage-site travel guides.",
         "image": "entities/Punjab/icons/punjab-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Amritsar Development Authority (ADA), Punjab",
+        "url": "https://www.adaamritsar.gov.in/",
+        "desc": "Official site of Amritsar Development Authority (ADA), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/amritsar-development-authority-ada-punjab.svg"
+      },
+      {
+        "title": "Amritsar Police, Punjab",
+        "url": "https://amritsarcity.punjabpolice.gov.in/",
+        "desc": "Official site of Amritsar Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/amritsar-police-punjab.svg"
+      },
+      {
+        "title": "Amritsar Rural Police, Punjab",
+        "url": "https://amritsarrural.punjabpolice.gov.in/",
+        "desc": "Official site of Amritsar Rural Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/amritsar-rural-police-punjab.svg"
+      },
+      {
+        "title": "Animal Husbandry Department, Punjab",
+        "url": "https://animalhusbandry.punjab.gov.in/",
+        "desc": "Official site of Animal Husbandry Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/animal-husbandry-department-punjab.svg"
+      },
+      {
+        "title": "Baba Farid University of Health Sciences, Faridkot, Punjab",
+        "url": "https://bfuhs.ac.in/",
+        "desc": "Official site of Baba Farid University of Health Sciences, Faridkot, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/baba-farid-university-of-health-sciences-faridkot-punjab.svg"
+      },
+      {
+        "title": "Barnala Police, Punjab",
+        "url": "https://barnala.punjabpolice.gov.in/",
+        "desc": "Official site of Barnala Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/barnala-police-punjab.svg"
+      },
+      {
+        "title": "Batala Police, Punjab",
+        "url": "https://batala.punjabpolice.gov.in/",
+        "desc": "Official site of Batala Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/batala-police-punjab.svg"
+      },
+      {
+        "title": "Bathinda Police, Punjab",
+        "url": "https://bathinda.punjabpolice.gov.in/",
+        "desc": "Official site of Bathinda Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/bathinda-police-punjab.svg"
+      },
+      {
+        "title": "Board of Ayurvedic and Unani Systems of Medicine, Punjab",
+        "url": "https://ayboard.in/",
+        "desc": "Official site of Board of Ayurvedic and Unani Systems of Medicine, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/board-of-ayurvedic-and-unani-systems-of-medicine-punjab.svg"
+      },
+      {
+        "title": "Chief Electoral Officer, Punjab",
+        "url": "https://www.ceopunjab.gov.in/",
+        "desc": "Official site of Chief Electoral Officer, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/chief-electoral-officer-punjab.svg"
+      },
+      {
+        "title": "Civil Aviation Department, Punjab",
+        "url": "https://punjab.gov.in/government/departments/department-of-civil-aviation",
+        "desc": "Official site of Civil Aviation Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/civil-aviation-department-punjab.svg"
+      },
+      {
+        "title": "Co-operative Department, Punjab",
+        "url": "https://punjabcooperation.punjab.gov.in/en",
+        "desc": "Official site of Co-operative Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/co-operative-department-punjab.svg"
+      },
+      {
+        "title": "Court Cases Monitoring System, Punjab",
+        "url": "https://ccmspb.punjab.gov.in/",
+        "desc": "Official site of Court Cases Monitoring System, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/court-cases-monitoring-system-punjab.svg"
+      },
+      {
+        "title": "Department of School Education, Punjab",
+        "url": "https://ssapunjab.org/",
+        "desc": "Official site of Department of School Education, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/department-of-school-education-punjab.svg"
+      },
+      {
+        "title": "Department of Sports, Punjab",
+        "url": "https://pbsports.punjab.gov.in/",
+        "desc": "Official site of Department of Sports, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/department-of-sports-punjab.svg"
+      },
+      {
+        "title": "Director State Transport, Punjab",
+        "url": "https://punjabroadways.punjab.gov.in/en",
+        "desc": "Official site of Director State Transport, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/director-state-transport-punjab.svg"
+      },
+      {
+        "title": "Directorate of Environment and Climate Change, Punjab",
+        "url": "https://decc.punjab.gov.in/",
+        "desc": "Official site of Directorate of Environment and Climate Change, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/directorate-of-environment-and-climate-change-punjab.svg"
+      },
+      {
+        "title": "Directorate of Information & Public Relation, Punjab",
+        "url": "https://ipr.punjab.gov.in/",
+        "desc": "Official site of Directorate of Information & Public Relation, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/directorate-of-information-and-public-relation-punjab.svg"
+      },
+      {
+        "title": "Dr B.R. Ambedkar State Institute of Medical Sciences, Punjab",
+        "url": "https://aimsmohali.punjab.gov.in/",
+        "desc": "Official site of Dr B.R. Ambedkar State Institute of Medical Sciences, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/dr-b-r-ambedkar-state-institute-of-medical-sciences-punjab.svg"
+      },
+      {
+        "title": "e-Awas Accommodation Management System, Punjab",
+        "url": "https://eawas.punjab.gov.in/",
+        "desc": "Official site of e-Awas Accommodation Management System, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/e-awas-accommodation-management-system-punjab.svg"
+      },
+      {
+        "title": "e-Mapan, Legal Metrology Department, Punjab",
+        "url": "https://www.emapan.punjab.gov.in/",
+        "desc": "Official site of e-Mapan, Legal Metrology Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/e-mapan-legal-metrology-department-punjab.svg"
+      },
+      {
+        "title": "E-Municipal Naksha, Punjab",
+        "url": "https://enaksha.lgpunjab.gov.in/",
+        "desc": "Official site of E-Municipal Naksha, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/e-municipal-naksha-punjab.svg"
+      },
+      {
+        "title": "Employment Generation, Skill Development and Training Department, Punjab",
+        "url": "https://pbemployment.punjab.gov.in/",
+        "desc": "Official site of Employment Generation, Skill Development and Training Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/employment-generation-skill-development-and-training-department-punjab.svg"
+      },
+      {
+        "title": "eProcurement System, Punjab",
+        "url": "https://eproc.punjab.gov.in/",
+        "desc": "Official site of eProcurement System, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/eprocurement-system-punjab.svg"
+      },
+      {
+        "title": "ePunjabSchool (Management Information System - MIS), Punjab",
+        "url": "https://www.epunjabschool.gov.in/",
+        "desc": "Official site of ePunjabSchool (Management Information System - MIS), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/epunjabschool-management-information-system-mis-punjab.svg"
+      },
+      {
+        "title": "eServices, Punjab",
+        "url": "https://eservices.punjab.gov.in/",
+        "desc": "Official site of eServices, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/eservices-punjab.svg"
+      },
+      {
+        "title": "Excise and Taxation Department, Punjab",
+        "url": "https://taxation.punjab.gov.in/",
+        "desc": "Official site of Excise and Taxation Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/excise-and-taxation-department-punjab.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "FastTrack Punjab Portal",
+        "url": "https://fasttrack.punjab.gov.in/",
+        "desc": "Official site of FastTrack Punjab Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/fasttrack-punjab-portal.svg"
+      },
+      {
+        "title": "Fatehgarh Sahib Police, Punjab",
+        "url": "https://fatehgarhsahib.punjabpolice.gov.in/",
+        "desc": "Official site of Fatehgarh Sahib Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/fatehgarh-sahib-police-punjab.svg"
+      },
+      {
+        "title": "Fazilka Police, Punjab",
+        "url": "https://fazilka.punjabpolice.gov.in/",
+        "desc": "Official site of Fazilka Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/fazilka-police-punjab.svg"
+      },
+      {
+        "title": "Finance Department, Punjab",
+        "url": "https://finance.punjab.gov.in/",
+        "desc": "Official site of Finance Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/finance-department-punjab.svg"
+      },
+      {
+        "title": "Forests and Wildlife Preservation Department, Punjab",
+        "url": "https://forest.punjab.gov.in/en",
+        "desc": "Official site of Forests and Wildlife Preservation Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/forests-and-wildlife-preservation-department-punjab.svg"
+      },
+      {
+        "title": "General Administration Department, Punjab",
+        "url": "https://punjab.gov.in/government/departments/department-of-general-administration",
+        "desc": "Official site of General Administration Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/general-administration-department-punjab.svg"
+      },
+      {
+        "title": "Government Polytechnic College, Bathinda, Punjab",
+        "url": "https://gpcbathinda.ac.in/",
+        "desc": "Official site of Government Polytechnic College, Bathinda, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/government-polytechnic-college-bathinda-punjab.svg"
+      },
+      {
+        "title": "Government Polytechnic College, Ferozepur, Punjab",
+        "url": "https://www.gpcfzr.in/",
+        "desc": "Official site of Government Polytechnic College, Ferozepur, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/government-polytechnic-college-ferozepur-punjab.svg"
+      },
+      {
+        "title": "Government Polytechnic, Amritsar, Punjab",
+        "url": "https://gpcgasr.in/",
+        "desc": "Official site of Government Polytechnic, Amritsar, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/government-polytechnic-amritsar-punjab.svg"
+      },
+      {
+        "title": "Greater Mohali Area Development Authority (GMADA), Mohali, Punjab",
+        "url": "https://www.gmada.gov.in/",
+        "desc": "Official site of Greater Mohali Area Development Authority (GMADA), Mohali, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/greater-mohali-area-development-authority-gmada-mohali-punjab.svg"
+      },
+      {
+        "title": "Guru Angad Dev Veterinary and Animal Sciences University (GADVASU), Ludhiana Punjab",
+        "url": "https://www.gadvasu.in/",
+        "desc": "Official site of Guru Angad Dev Veterinary and Animal Sciences University (GADVASU), Ludhiana Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/guru-angad-dev-veterinary-and-animal-sciences-university-gadvasu-ludhiana-punjab.svg"
+      },
+      {
+        "title": "Guru Nanak Dev University, Amritsar, Punjab",
+        "url": "https://www.gndu.ac.in/",
+        "desc": "Official site of Guru Nanak Dev University, Amritsar, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/guru-nanak-dev-university-amritsar-punjab.svg"
+      },
+      {
+        "title": "Health and Family Welfare Department, Punjab",
+        "url": "https://sha.punjab.gov.in/",
+        "desc": "Official site of Health and Family Welfare Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/health-and-family-welfare-department-punjab.svg"
+      },
+      {
+        "title": "Higher Education and Languages Department, Punjab",
+        "url": "https://punjab.gov.in/government/departments/department-of-higher-education-and-languages",
+        "desc": "Official site of Higher Education and Languages Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/higher-education-and-languages-department-punjab.svg"
+      },
+      {
+        "title": "Home Affairs and Justice Department, Punjab",
+        "url": "https://punjab.gov.in/government/departments/department-of-home-affairs-and-justice",
+        "desc": "Official site of Home Affairs and Justice Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/home-affairs-and-justice-department-punjab.svg"
+      },
+      {
+        "title": "Hoshiarpur Police, Punjab",
+        "url": "https://hoshiarpur.punjabpolice.gov.in/",
+        "desc": "Official site of Hoshiarpur Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/hoshiarpur-police-punjab.svg"
+      },
+      {
+        "title": "Housing and Urban Development Department, Punjab",
+        "url": "https://www.pbhousing.gov.in/en",
+        "desc": "Official site of Housing and Urban Development Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/housing-and-urban-development-department-punjab.svg"
+      },
+      {
+        "title": "HUNAR Punjab",
+        "url": "https://hunar.punjab.gov.in/",
+        "desc": "Official site of HUNAR Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/hunar-punjab.svg"
+      },
+      {
+        "title": "I. K. Gujral Punjab Technical University, Jalandhar, Punjab",
+        "url": "https://ptu.ac.in/",
+        "desc": "Official site of I. K. Gujral Punjab Technical University, Jalandhar, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/i-k-gujral-punjab-technical-university-jalandhar-punjab.svg"
+      },
+      {
+        "title": "Industries and Commerce Department, Punjab",
+        "url": "https://pbindustries.gov.in/",
+        "desc": "Official site of Industries and Commerce Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/industries-and-commerce-department-punjab.svg"
+      },
+      {
+        "title": "Institute of Hotel Management Catering Technology and Applied Nutrition, Bathinda, Punjab",
+        "url": "https://www.ihmbti.com/",
+        "desc": "Official site of Institute of Hotel Management Catering Technology and Applied Nutrition, Bathinda, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/institute-of-hotel-management-catering-technology-and-applied-nutrition-bathinda-punjab.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Integrated Human Resource Management System, Punjab",
+        "url": "https://hrms.punjab.gov.in/",
+        "desc": "Official site of Integrated Human Resource Management System, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/integrated-human-resource-management-system-punjab.svg"
+      },
+      {
+        "title": "Kapurthala Police, Punjab",
+        "url": "https://kapurthalapolice.gov.in/",
+        "desc": "Official site of Kapurthala Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/kapurthala-police-punjab.svg"
+      },
+      {
+        "title": "Khanna Police, Punjab",
+        "url": "https://khanna.punjabpolice.gov.in/",
+        "desc": "Official site of Khanna Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/khanna-police-punjab.svg"
+      },
+      {
+        "title": "Legal and Legislative Affairs Department, Punjab",
+        "url": "https://punjab.gov.in/government/departments/department-of-legal-and-legislative-affairs",
+        "desc": "Official site of Legal and Legislative Affairs Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/legal-and-legislative-affairs-department-punjab.svg"
+      },
+      {
+        "title": "Local Government Department, Punjab",
+        "url": "https://punjab.gov.in/government/departments/department-of-local-government",
+        "desc": "Official site of Local Government Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/local-government-department-punjab.svg"
+      },
+      {
+        "title": "Ludhiana City Police, Punjab",
+        "url": "https://ludhianacity.punjabpolice.gov.in/",
+        "desc": "Official site of Ludhiana City Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/ludhiana-city-police-punjab.svg"
+      },
+      {
+        "title": "Mahatma Gandhi State Institute of Public Administration (MGSIPAP), Punjab",
+        "url": "https://mgsipa.punjab.gov.in/",
+        "desc": "Official site of Mahatma Gandhi State Institute of Public Administration (MGSIPAP), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/mahatma-gandhi-state-institute-of-public-administration-mgsipap-punjab.svg"
+      },
+      {
+        "title": "Medical Education and Research Department, Punjab",
+        "url": "https://www.punjabmedicaleducation.org/",
+        "desc": "Official site of Medical Education and Research Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/medical-education-and-research-department-punjab.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Moga Police, Punjab",
+        "url": "https://moga.punjabpolice.gov.in/",
+        "desc": "Official site of Moga Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/moga-police-punjab.svg"
+      },
+      {
+        "title": "Mukh Mantri Punjab Cancer Raahat Kosh (MMPCRK), Punjab",
+        "url": "https://mmpcrk.gov.in/",
+        "desc": "Official site of Mukh Mantri Punjab Cancer Raahat Kosh (MMPCRK), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/mukh-mantri-punjab-cancer-raahat-kosh-mmpcrk-punjab.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Next Gen Integrated Financial Management System - IFMS, Punjab",
+        "url": "https://ifms.punjab.gov.in/",
+        "desc": "Official site of Next Gen Integrated Financial Management System - IFMS, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/next-gen-integrated-financial-management-system-ifms-punjab.svg"
+      },
+      {
+        "title": "NRI Affairs Department, Punjab",
+        "url": "https://nri.punjab.gov.in/en",
+        "desc": "Official site of NRI Affairs Department, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/nri-affairs-department-punjab.svg"
+      },
+      {
+        "title": "Online Admission Facilitation Portal, Punjab",
+        "url": "https://admission.punjab.gov.in/",
+        "desc": "Official site of Online Admission Facilitation Portal, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/online-admission-facilitation-portal-punjab.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/passport-seva.svg"
+      },
+      {
+        "title": "Pensioner Sewa Portal, Punjab",
+        "url": "https://pensionersewa.punjab.gov.in/",
+        "desc": "Official site of Pensioner Sewa Portal, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/pensioner-sewa-portal-punjab.svg"
+      },
+      {
+        "title": "Pepsu Road Transport Corporation, Patiala, Punjab",
+        "url": "https://www.pepsurtc.com/",
+        "desc": "Official site of Pepsu Road Transport Corporation, Patiala, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/pepsu-road-transport-corporation-patiala-punjab.svg"
+      },
+      {
+        "title": "Phulkari Web Portal",
+        "url": "https://phulkari.punjab.gov.in/",
+        "desc": "Official site of Phulkari Web Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/phulkari-web-portal.svg"
+      },
+      {
+        "title": "Police Commissionerate Jalandhar, Punjab",
+        "url": "https://jalandharcity.punjabpolice.gov.in/",
+        "desc": "Official site of Police Commissionerate Jalandhar, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/police-commissionerate-jalandhar-punjab.svg"
+      },
+      {
+        "title": "Public Grievances Division, Punjab Police, Punjab",
+        "url": "https://pgd.punjabpolice.gov.in/",
+        "desc": "Official site of Public Grievances Division, Punjab Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/public-grievances-division-punjab-police-punjab.svg"
+      },
+      {
+        "title": "Punjab Agro Industries Corporation Limited (PAIC), Punjab",
+        "url": "https://punjabagro.gov.in/",
+        "desc": "Official site of Punjab Agro Industries Corporation Limited (PAIC), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-agro-industries-corporation-limited-paic-punjab.svg"
+      },
+      {
+        "title": "Punjab Backward Classes Land Development and Finance Corporation (Backfinco), Punjab",
+        "url": "https://backfinco.punjab.gov.in/",
+        "desc": "Official site of Punjab Backward Classes Land Development and Finance Corporation (Backfinco), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-backward-classes-land-development-and-finance-corporation-backfinco-punjab.svg"
+      },
+      {
+        "title": "Punjab Energy Development Agencies (PEDA), Punjab",
+        "url": "https://www.peda.gov.in/",
+        "desc": "Official site of Punjab Energy Development Agencies (PEDA), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-energy-development-agencies-peda-punjab.svg"
+      },
+      {
+        "title": "Punjab Farmer Registry",
+        "url": "https://pbfr.agristack.gov.in/",
+        "desc": "Official site of Punjab Farmer Registry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-farmer-registry.svg"
+      },
+      {
+        "title": "Punjab Ghar Ghar Rozgar & Karobar Mission, Punjab",
+        "url": "https://www.pgrkam.com/",
+        "desc": "Official site of Punjab Ghar Ghar Rozgar & Karobar Mission, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-ghar-ghar-rozgar-and-karobar-mission-punjab.svg"
+      },
+      {
+        "title": "Punjab Institute of Liver & Biliary Sciences",
+        "url": "https://pilbs.punjab.gov.in/",
+        "desc": "Official site of Punjab Institute of Liver & Biliary Sciences, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-institute-of-liver-and-biliary-sciences.svg"
+      },
+      {
+        "title": "Punjab Land Records Society (PLRS), Punjab",
+        "url": "https://www.plrs.org.in/",
+        "desc": "Official site of Punjab Land Records Society (PLRS), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-land-records-society-plrs-punjab.svg"
+      },
+      {
+        "title": "Punjab Medical Council, Punjab",
+        "url": "https://punjabmedicalcouncil.in/",
+        "desc": "Official site of Punjab Medical Council, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-medical-council-punjab.svg"
+      },
+      {
+        "title": "Punjab Nurses Registration Council, Punjab",
+        "url": "https://www.pnrconline.in/",
+        "desc": "Official site of Punjab Nurses Registration Council, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-nurses-registration-council-punjab.svg"
+      },
+      {
+        "title": "Punjab Pollution Control Board (PPCB), Punjab",
+        "url": "https://ppcb.punjab.gov.in/",
+        "desc": "Official site of Punjab Pollution Control Board (PPCB), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-pollution-control-board-ppcb-punjab.svg"
+      },
+      {
+        "title": "Punjab Prisons, Punjab",
+        "url": "https://prisons.punjab.gov.in/",
+        "desc": "Official site of Punjab Prisons, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-prisons-punjab.svg"
+      },
+      {
+        "title": "Punjab Remote Sensing Centre (PRSC), Ludhiana, Punjab",
+        "url": "https://prsc.punjab.gov.in/",
+        "desc": "Official site of Punjab Remote Sensing Centre (PRSC), Ludhiana, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-remote-sensing-centre-prsc-ludhiana-punjab.svg"
+      },
+      {
+        "title": "Punjab Roads and Bridges Development Board (PRBDB), Punjab",
+        "url": "https://prbdb.punjab.gov.in/",
+        "desc": "Official site of Punjab Roads and Bridges Development Board (PRBDB), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-roads-and-bridges-development-board-prbdb-punjab.svg"
+      },
+      {
+        "title": "Punjab Scheduled Castes Land Development & Finance Corporation, Punjab",
+        "url": "https://pbscfc.punjab.gov.in/",
+        "desc": "Official site of Punjab Scheduled Castes Land Development & Finance Corporation, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-scheduled-castes-land-development-and-finance-corporation-punjab.svg"
+      },
+      {
+        "title": "Punjab Skill Development Mission, Punjab",
+        "url": "https://psdmhq.in/",
+        "desc": "Official site of Punjab Skill Development Mission, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-skill-development-mission-punjab.svg"
+      },
+      {
+        "title": "Punjab State Agricultural Marketing Board (Punjab Mandi Board, PSAMB), Punjab",
+        "url": "https://emandikaran-pb.in/",
+        "desc": "Official site of Punjab State Agricultural Marketing Board (Punjab Mandi Board, PSAMB), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-state-agricultural-marketing-board-punjab-mandi-board-psamb-punjab.svg"
+      },
+      {
+        "title": "Punjab State Council for Science and Technology, Punjab",
+        "url": "https://pscst.punjab.gov.in/en",
+        "desc": "Official site of Punjab State Council for Science and Technology, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-state-council-for-science-and-technology-punjab.svg"
+      },
+      {
+        "title": "Punjab State Electricity Regulatory Commission (PSERC), Punjab",
+        "url": "https://pserc.punjab.gov.in/",
+        "desc": "Official site of Punjab State Electricity Regulatory Commission (PSERC), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-state-electricity-regulatory-commission-pserc-punjab.svg"
+      },
+      {
+        "title": "Punjab State Human Rights Commission",
+        "url": "https://www.pshrc.net/",
+        "desc": "Official site of Punjab State Human Rights Commission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-state-human-rights-commission.svg"
+      },
+      {
+        "title": "Punjab State Load Dispatch Centre (SLDC), Punjab",
+        "url": "https://www.punjabsldc.org/",
+        "desc": "Official site of Punjab State Load Dispatch Centre (SLDC), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-state-load-dispatch-centre-sldc-punjab.svg"
+      },
+      {
+        "title": "Punjab State Transmission Corporation Limited (PSTCL), Punjab",
+        "url": "https://www.pstcl.org/",
+        "desc": "Official site of Punjab State Transmission Corporation Limited (PSTCL), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-state-transmission-corporation-limited-pstcl-punjab.svg"
+      },
+      {
+        "title": "Punjab University, P.U. Swami Sarvanand Giri Regional Centre, Punjab",
+        "url": "https://ssgpurch.puchd.ac.in/",
+        "desc": "Official site of Punjab University, P.U. Swami Sarvanand Giri Regional Centre, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-university-p-u-swami-sarvanand-giri-regional-centre-punjab.svg"
+      },
+      {
+        "title": "Punjab Urban Planning and Development Authority (PUDA), Punjab",
+        "url": "https://www.puda.gov.in/",
+        "desc": "Official site of Punjab Urban Planning and Development Authority (PUDA), Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-urban-planning-and-development-authority-puda-punjab.svg"
+      },
+      {
+        "title": "Punjab Water Supply & Sewerage Board",
+        "url": "https://pwssb.punjab.gov.in/",
+        "desc": "Official site of Punjab Water Supply & Sewerage Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/punjab-water-supply-and-sewerage-board.svg"
+      },
+      {
+        "title": "Revenue Court Management System, Punjab",
+        "url": "https://rcms.punjab.gov.in/",
+        "desc": "Official site of Revenue Court Management System, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/revenue-court-management-system-punjab.svg"
+      },
+      {
+        "title": "Rupnagar Police, Punjab",
+        "url": "https://rupnagar.punjabpolice.gov.in/",
+        "desc": "Official site of Rupnagar Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/rupnagar-police-punjab.svg"
+      },
+      {
+        "title": "S.R.S Govt. Polytechnic College, Ludhiana, Punjab",
+        "url": "https://www.gpcgldh.ac.in/",
+        "desc": "Official site of S.R.S Govt. Polytechnic College, Ludhiana, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/s-r-s-govt-polytechnic-college-ludhiana-punjab.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Sangrur Police, Punjab",
+        "url": "https://sangrur.punjabpolice.gov.in/",
+        "desc": "Official site of Sangrur Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/sangrur-police-punjab.svg"
+      },
+      {
+        "title": "Shahid Bhagat Singh Nagar Police, Punjab",
+        "url": "https://sbsnagar.punjabpolice.gov.in/",
+        "desc": "Official site of Shahid Bhagat Singh Nagar Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/shahid-bhagat-singh-nagar-police-punjab.svg"
+      },
+      {
+        "title": "Sri Muktsar Sahib Police, Punjab",
+        "url": "https://srimuktsarsahib.punjabpolice.gov.in/",
+        "desc": "Official site of Sri Muktsar Sahib Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/sri-muktsar-sahib-police-punjab.svg"
+      },
+      {
+        "title": "State Armed Police, Punjab",
+        "url": "https://armedpolice.punjab.gov.in/",
+        "desc": "Official site of State Armed Police, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/state-armed-police-punjab.svg"
+      },
+      {
+        "title": "Vigilance Bureau, Punjab",
+        "url": "https://vigilancebureau.punjab.gov.in/",
+        "desc": "Official site of Vigilance Bureau, Punjab, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/vigilance-bureau-punjab.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Punjab/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

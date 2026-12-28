@@ -37,6 +37,368 @@
         "desc": "Rock Garden, lake-front and city travel guides.",
         "image": "entities/Chandigarh/icons/chandigarh-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "A. C. Joshi Library, Panjab University, Chandigarh",
+        "url": "https://www.library.puchd.ac.in/",
+        "desc": "Official site of A. C. Joshi Library, Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/a-c-joshi-library-panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "Agriculture Department, Chandigarh",
+        "url": "https://chandigarh.gov.in/departments/other-departments/agriculture",
+        "desc": "Official site of Agriculture Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/agriculture-department-chandigarh.svg"
+      },
+      {
+        "title": "Animal Husbandry and Fisheries Department, Chandigarh",
+        "url": "https://chdanimalhusbandry.gov.in/",
+        "desc": "Official site of Animal Husbandry and Fisheries Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/animal-husbandry-and-fisheries-department-chandigarh.svg"
+      },
+      {
+        "title": "Centralized Online Admission Portal, Chandigarh",
+        "url": "https://online.chdeducation.gov.in/",
+        "desc": "Official site of Centralized Online Admission Portal, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/centralized-online-admission-portal-chandigarh.svg"
+      },
+      {
+        "title": "Centre for Distance and Online Education, Panjab University, Chandigarh",
+        "url": "https://cdoe.puchd.ac.in/",
+        "desc": "Official site of Centre for Distance and Online Education, Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/centre-for-distance-and-online-education-panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "Centre for Research in Rural and Industrial Development (CRRID), Chandigarh",
+        "url": "https://www.crrid.res.in/",
+        "desc": "Official site of Centre for Research in Rural and Industrial Development (CRRID), Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/centre-for-research-in-rural-and-industrial-development-crrid-chandigarh.svg"
+      },
+      {
+        "title": "Chandigarh College of Engineering and Technology (Degree Wing)",
+        "url": "https://ccet.ac.in/",
+        "desc": "Official site of Chandigarh College of Engineering and Technology (Degree Wing), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/chandigarh-college-of-engineering-and-technology-degree-wing.svg"
+      },
+      {
+        "title": "Chandigarh College of Engineering and Technology (Diploma Wing)",
+        "url": "https://www.ccetdiploma.edu.in/",
+        "desc": "Official site of Chandigarh College of Engineering and Technology (Diploma Wing), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/chandigarh-college-of-engineering-and-technology-diploma-wing.svg"
+      },
+      {
+        "title": "Chandigarh Engineering and Architecture Counselling",
+        "url": "https://chdenggadmissions.nic.in/",
+        "desc": "Official site of Chandigarh Engineering and Architecture Counselling, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/chandigarh-engineering-and-architecture-counselling.svg"
+      },
+      {
+        "title": "Chandigarh Industrial and Tourism Development Corporation (CITCO) - Luxury Hotels in Chandigarh",
+        "url": "https://citcochandigarh.com/",
+        "desc": "Official site of Chandigarh Industrial and Tourism Development Corporation (CITCO) - Luxury Hotels in Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/chandigarh-industrial-and-tourism-development-corporation-citco-luxury-hotels-in-chandigarh.svg"
+      },
+      {
+        "title": "Chandigarh Pollution Control Committee",
+        "url": "https://chocmms.nic.in/",
+        "desc": "Official site of Chandigarh Pollution Control Committee, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/chandigarh-pollution-control-committee.svg"
+      },
+      {
+        "title": "Chandigarh Transport Undertaking",
+        "url": "https://chdctu.gov.in/",
+        "desc": "Official site of Chandigarh Transport Undertaking, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/chandigarh-transport-undertaking.svg"
+      },
+      {
+        "title": "Cultural Affairs Department, Chandigarh",
+        "url": "https://chdca.gov.in/",
+        "desc": "Official site of Cultural Affairs Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/cultural-affairs-department-chandigarh.svg"
+      },
+      {
+        "title": "Department of Economics, Panjab University, Chandigarh",
+        "url": "https://economics.puchd.ac.in/",
+        "desc": "Official site of Department of Economics, Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/department-of-economics-panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "Department of Gandhian and Peace Studies, Panjab University, Chandigarh",
+        "url": "https://gandhianstudies.puchd.ac.in/",
+        "desc": "Official site of Department of Gandhian and Peace Studies, Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/department-of-gandhian-and-peace-studies-panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "Department of Geology, Panjab University, Chandigarh",
+        "url": "https://geology.puchd.ac.in/",
+        "desc": "Official site of Department of Geology, Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/department-of-geology-panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "Department of Laws, Panjab University, Chandigarh",
+        "url": "https://laws.puchd.ac.in/",
+        "desc": "Official site of Department of Laws, Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/department-of-laws-panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "e-Awas - Accommodations Management System Administration, Chandigarh",
+        "url": "https://eawas.chd.gov.in/",
+        "desc": "Official site of e-Awas - Accommodations Management System Administration, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/e-awas-accommodations-management-system-administration-chandigarh.svg"
+      },
+      {
+        "title": "e-Gazette, Chandigarh",
+        "url": "https://egazette.chd.gov.in/",
+        "desc": "Official site of e-Gazette, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/e-gazette-chandigarh.svg"
+      },
+      {
+        "title": "e-Procurement Portal, Chandigarh",
+        "url": "https://etenders.chd.nic.in/",
+        "desc": "Official site of e-Procurement Portal, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/e-procurement-portal-chandigarh.svg"
+      },
+      {
+        "title": "e-Vigilance, Chandigarh",
+        "url": "https://evigilance.chd.gov.in/",
+        "desc": "Official site of e-Vigilance, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/e-vigilance-chandigarh.svg"
+      },
+      {
+        "title": "Education Department, Chandigarh",
+        "url": "https://www.chdeducation.gov.in/",
+        "desc": "Official site of Education Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/education-department-chandigarh.svg"
+      },
+      {
+        "title": "Engineering Department, Chandigarh",
+        "url": "https://chdengineering.gov.in/",
+        "desc": "Official site of Engineering Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/engineering-department-chandigarh.svg"
+      },
+      {
+        "title": "Environment Department, Chandigarh",
+        "url": "https://chandigarhenvis.gov.in/",
+        "desc": "Official site of Environment Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/environment-department-chandigarh.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Food & Supplies and Consumer Affairs & Legal Metrology Department, Chandigarh",
+        "url": "https://etula.chdfood.gov.in/",
+        "desc": "Official site of Food & Supplies and Consumer Affairs & Legal Metrology Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/food-and-supplies-and-consumer-affairs-and-legal-metrology-department-chandigarh.svg"
+      },
+      {
+        "title": "Forest and Wildlife Department, Chandigarh",
+        "url": "https://chandigarhforest.gov.in/",
+        "desc": "Official site of Forest and Wildlife Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/forest-and-wildlife-department-chandigarh.svg"
+      },
+      {
+        "title": "Goverment Polytechnic for Women, Chandigarh",
+        "url": "https://gpwchd.edu.in/",
+        "desc": "Official site of Goverment Polytechnic for Women, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/goverment-polytechnic-for-women-chandigarh.svg"
+      },
+      {
+        "title": "Government Medical College and Hospital, Chandigarh",
+        "url": "https://gmch.gov.in/",
+        "desc": "Official site of Government Medical College and Hospital, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/government-medical-college-and-hospital-chandigarh.svg"
+      },
+      {
+        "title": "Government Rehabilitation Institute for Intellectual Disabilities (GRIID), Chandigarh",
+        "url": "https://www.griid.edu.in/",
+        "desc": "Official site of Government Rehabilitation Institute for Intellectual Disabilities (GRIID), Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/government-rehabilitation-institute-for-intellectual-disabilities-griid-chandigarh.svg"
+      },
+      {
+        "title": "Health Department, Chandigarh",
+        "url": "https://chandigarh.gov.in/departments/other-departments/health",
+        "desc": "Official site of Health Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/health-department-chandigarh.svg"
+      },
+      {
+        "title": "Home Department, Chandigarh",
+        "url": "https://chandigarh.gov.in/departments/other-departments/department-home",
+        "desc": "Official site of Home Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/home-department-chandigarh.svg"
+      },
+      {
+        "title": "Industries Department, Chandigarh",
+        "url": "https://eodb.chd.gov.in/",
+        "desc": "Official site of Industries Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/industries-department-chandigarh.svg"
+      },
+      {
+        "title": "Information Technology Department, Chandigarh",
+        "url": "https://chdit.gov.in/",
+        "desc": "Official site of Information Technology Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/information-technology-department-chandigarh.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Joint Admission Committee, Chandigarh",
+        "url": "https://jacchd.admissions.nic.in/",
+        "desc": "Official site of Joint Admission Committee, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/joint-admission-committee-chandigarh.svg"
+      },
+      {
+        "title": "Labour Department, Chandigarh",
+        "url": "https://labour.chd.gov.in/",
+        "desc": "Official site of Labour Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/labour-department-chandigarh.svg"
+      },
+      {
+        "title": "Law and Prosecution Department, Chandigarh",
+        "url": "https://chandigarh.gov.in/departments/other-departments/law-prosecution",
+        "desc": "Official site of Law and Prosecution Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/law-and-prosecution-department-chandigarh.svg"
+      },
+      {
+        "title": "Market Committee, Chandigarh",
+        "url": "https://chdmktcommittee.gov.in/",
+        "desc": "Official site of Market Committee, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/market-committee-chandigarh.svg"
+      },
+      {
+        "title": "Mathematics Department, Panjab University, Chandigarh",
+        "url": "https://maths.puchd.ac.in/",
+        "desc": "Official site of Mathematics Department, Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/mathematics-department-panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "P.U. Swami Sarvanand Giri Regional Centre, Panjab University, Chandigarh",
+        "url": "https://purch.puchd.ac.in/",
+        "desc": "Official site of P.U. Swami Sarvanand Giri Regional Centre, Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/p-u-swami-sarvanand-giri-regional-centre-panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "Panjab University Examination Results, Chandigarh",
+        "url": "https://results.puexam.in/",
+        "desc": "Official site of Panjab University Examination Results, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/panjab-university-examination-results-chandigarh.svg"
+      },
+      {
+        "title": "Panjab University, Chandigarh",
+        "url": "https://puchd.ac.in/",
+        "desc": "Official site of Panjab University, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/panjab-university-chandigarh.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/passport-seva.svg"
+      },
+      {
+        "title": "Personnel Department, Chandigarh",
+        "url": "https://chandigarh.gov.in/departments/other-departments/personnel",
+        "desc": "Official site of Personnel Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/personnel-department-chandigarh.svg"
+      },
+      {
+        "title": "Post Graduate Government College For Girls Sector-42, Chandigarh",
+        "url": "https://www.gcg42.ac.in/",
+        "desc": "Official site of Post Graduate Government College For Girls Sector-42, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/post-graduate-government-college-for-girls-sector-42-chandigarh.svg"
+      },
+      {
+        "title": "Post Graduate Government College for Girls, Sector 11, Chandigarh",
+        "url": "https://gcg11.ac.in/",
+        "desc": "Official site of Post Graduate Government College for Girls, Sector 11, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/post-graduate-government-college-for-girls-sector-11-chandigarh.svg"
+      },
+      {
+        "title": "Post Graduate Government College, Sector 11, Chandigarh",
+        "url": "https://www.gc11.ac.in/",
+        "desc": "Official site of Post Graduate Government College, Sector 11, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/post-graduate-government-college-sector-11-chandigarh.svg"
+      },
+      {
+        "title": "Printing and Stationery Department, Chandigarh",
+        "url": "https://chandigarh.gov.in/departments/other-departments/printing-stationary",
+        "desc": "Official site of Printing and Stationery Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/printing-and-stationery-department-chandigarh.svg"
+      },
+      {
+        "title": "Public Relations Department, Chandigarh",
+        "url": "https://chdpr.gov.in/",
+        "desc": "Official site of Public Relations Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/public-relations-department-chandigarh.svg"
+      },
+      {
+        "title": "Punjab Engineering College (PEC), Chandigarh",
+        "url": "https://pec.ac.in/",
+        "desc": "Official site of Punjab Engineering College (PEC), Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/punjab-engineering-college-pec-chandigarh.svg"
+      },
+      {
+        "title": "Revenue Department, Chandigarh",
+        "url": "https://revenue.chd.gov.in/",
+        "desc": "Official site of Revenue Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/revenue-department-chandigarh.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Samagra Shiksha, Chandigarh",
+        "url": "https://www.ssachd.nic.in/",
+        "desc": "Official site of Samagra Shiksha, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/samagra-shiksha-chandigarh.svg"
+      },
+      {
+        "title": "Science & Technology & Renewable Energy Department, Chandigarh",
+        "url": "https://chandigarh.gov.in/departments/other-departments/science-technology-renewable-energy",
+        "desc": "Official site of Science & Technology & Renewable Energy Department, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/science-and-technology-and-renewable-energy-department-chandigarh.svg"
+      },
+      {
+        "title": "Social Welfare, Women & Child Development, Chandigarh",
+        "url": "https://chdsw.gov.in/",
+        "desc": "Official site of Social Welfare, Women & Child Development, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/social-welfare-women-and-child-development-chandigarh.svg"
+      },
+      {
+        "title": "State Consumer Disputes Redressal Commission, Chandigarh",
+        "url": "https://chdconsumercourt.gov.in/",
+        "desc": "Official site of State Consumer Disputes Redressal Commission, Chandigarh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/state-consumer-disputes-redressal-commission-chandigarh.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Chandigarh/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {}

@@ -23,6 +23,380 @@
         "desc": "Loktak Lake and valley-culture travel guides.",
         "image": "entities/Manipur/icons/manipur-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Agriculture Department, Manipur",
+        "url": "https://agrimanipur.mn.gov.in/",
+        "desc": "Official site of Agriculture Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/agriculture-department-manipur.svg"
+      },
+      {
+        "title": "Art and Culture Department, Manipur",
+        "url": "https://artnculturemanipur.mn.gov.in/en",
+        "desc": "Official site of Art and Culture Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/art-and-culture-department-manipur.svg"
+      },
+      {
+        "title": "CMIS Employee Corner, Manipur",
+        "url": "https://employee.man.nic.in/",
+        "desc": "Official site of CMIS Employee Corner, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/cmis-employee-corner-manipur.svg"
+      },
+      {
+        "title": "Co-operative Department, Manipur",
+        "url": "https://rcsmanipur.gov.in/",
+        "desc": "Official site of Co-operative Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/co-operative-department-manipur.svg"
+      },
+      {
+        "title": "Consumer Affairs, Food and Public Distribution Department, Manipur",
+        "url": "https://pdsmanipur.nic.in/en",
+        "desc": "Official site of Consumer Affairs, Food and Public Distribution Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/consumer-affairs-food-and-public-distribution-department-manipur.svg"
+      },
+      {
+        "title": "Council of Higher Secondary Education, Manipur",
+        "url": "https://cohsem.nic.in/",
+        "desc": "Official site of Council of Higher Secondary Education, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/council-of-higher-secondary-education-manipur.svg"
+      },
+      {
+        "title": "Council of Higher Secondary Education, Manipur (COHSEM), Manipur",
+        "url": "https://cohsemmanipur.nic.in/",
+        "desc": "Official site of Council of Higher Secondary Education, Manipur (COHSEM), Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/council-of-higher-secondary-education-manipur-cohsem-manipur.svg"
+      },
+      {
+        "title": "Department of Horticulture & Soil Conservation, Manipur",
+        "url": "https://www.horticulture.mn.gov.in/",
+        "desc": "Official site of Department of Horticulture & Soil Conservation, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/department-of-horticulture-and-soil-conservation-manipur.svg"
+      },
+      {
+        "title": "Department of Information & Communication Technology, Manipur",
+        "url": "https://dict.mizoram.gov.in/",
+        "desc": "Official site of Department of Information & Communication Technology, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/department-of-information-and-communication-technology-manipur.svg"
+      },
+      {
+        "title": "Directorate of Adult Education, Manipur",
+        "url": "https://www.adulteducation.mn.gov.in/en",
+        "desc": "Official site of Directorate of Adult Education, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/directorate-of-adult-education-manipur.svg"
+      },
+      {
+        "title": "Directorate of Health Services, Manipur",
+        "url": "https://manipurhealthdirectorate.mn.gov.in/",
+        "desc": "Official site of Directorate of Health Services, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/directorate-of-health-services-manipur.svg"
+      },
+      {
+        "title": "Directorate of Printing and Stationary, Manipur",
+        "url": "https://manipurgovtpress.nic.in/",
+        "desc": "Official site of Directorate of Printing and Stationary, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/directorate-of-printing-and-stationary-manipur.svg"
+      },
+      {
+        "title": "Directorate of SCERT, Manipur",
+        "url": "https://scertmanipur.nic.in/",
+        "desc": "Official site of Directorate of SCERT, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/directorate-of-scert-manipur.svg"
+      },
+      {
+        "title": "e-Budget, Manipur",
+        "url": "https://ebudgetmanipur.mn.gov.in/",
+        "desc": "Official site of e-Budget, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/e-budget-manipur.svg"
+      },
+      {
+        "title": "e-District, Manipur",
+        "url": "https://eservicesmanipur.gov.in/",
+        "desc": "Official site of e-District, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/e-district-manipur.svg"
+      },
+      {
+        "title": "Education (School) Department, Manipur",
+        "url": "https://manipureducation.gov.in/",
+        "desc": "Official site of Education (School) Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/education-school-department-manipur.svg"
+      },
+      {
+        "title": "eGazette Manipur",
+        "url": "https://egazettemanipur.mn.gov.in/",
+        "desc": "Official site of eGazette Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/egazette-manipur.svg"
+      },
+      {
+        "title": "Electricity (Power) Department, Manipur",
+        "url": "https://billing.mspdcl.info/",
+        "desc": "Official site of Electricity (Power) Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/electricity-power-department-manipur.svg"
+      },
+      {
+        "title": "Environment and Forest Department, Manipur",
+        "url": "https://forest.manipurforest.gov.in/",
+        "desc": "Official site of Environment and Forest Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/environment-and-forest-department-manipur.svg"
+      },
+      {
+        "title": "ENVIS Hub, Manipur",
+        "url": "https://manenvis.nic.in/",
+        "desc": "Official site of ENVIS Hub, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/envis-hub-manipur.svg"
+      },
+      {
+        "title": "eProcurement System, Manipur",
+        "url": "https://manipurtenders.gov.in/",
+        "desc": "Official site of eProcurement System, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/eprocurement-system-manipur.svg"
+      },
+      {
+        "title": "Examination Results, Manipur",
+        "url": "https://manresults.nic.in/",
+        "desc": "Official site of Examination Results, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/examination-results-manipur.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Family Welfare Department, Manipur",
+        "url": "https://familywelfare.mn.gov.in/",
+        "desc": "Official site of Family Welfare Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/family-welfare-department-manipur.svg"
+      },
+      {
+        "title": "Finance Department, Manipur",
+        "url": "https://finance.mn.gov.in/",
+        "desc": "Official site of Finance Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/finance-department-manipur.svg"
+      },
+      {
+        "title": "Fisheries Department, Manipur",
+        "url": "https://www.fisheries.mn.gov.in/",
+        "desc": "Official site of Fisheries Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/fisheries-department-manipur.svg"
+      },
+      {
+        "title": "General Administration Department, Manipur",
+        "url": "https://gadmanipur.nic.in/",
+        "desc": "Official site of General Administration Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/general-administration-department-manipur.svg"
+      },
+      {
+        "title": "GRAS-Government Receipt Accounting System, Manipur",
+        "url": "https://egrasmanipur.nic.in/",
+        "desc": "Official site of GRAS-Government Receipt Accounting System, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/gras-government-receipt-accounting-system-manipur.svg"
+      },
+      {
+        "title": "Hill College - Tadubi, Senapati District, Manipur",
+        "url": "https://hillcollegetadubi.nic.in/",
+        "desc": "Official site of Hill College - Tadubi, Senapati District, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/hill-college-tadubi-senapati-district-manipur.svg"
+      },
+      {
+        "title": "Information Technology Department, Manipur",
+        "url": "https://www.ditmanipur.gov.in/",
+        "desc": "Official site of Information Technology Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/information-technology-department-manipur.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Language Planning and Implementation Department, Manipur",
+        "url": "https://www.dlpi.mn.gov.in/",
+        "desc": "Official site of Language Planning and Implementation Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/language-planning-and-implementation-department-manipur.svg"
+      },
+      {
+        "title": "Liberal College, Luwangsangbam, Manipur",
+        "url": "https://liberalcollege.ac.in/",
+        "desc": "Official site of Liberal College, Luwangsangbam, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/liberal-college-luwangsangbam-manipur.svg"
+      },
+      {
+        "title": "LouchaPathap - Land Record Information System, Manipur",
+        "url": "https://louchapathap.nic.in/",
+        "desc": "Official site of LouchaPathap - Land Record Information System, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/louchapathap-land-record-information-system-manipur.svg"
+      },
+      {
+        "title": "Manipur Heli Service Portal",
+        "url": "https://heliservice.manipurtransport.gov.in/",
+        "desc": "Official site of Manipur Heli Service Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/manipur-heli-service-portal.svg"
+      },
+      {
+        "title": "Manipur Police, Manipur",
+        "url": "https://manipurpolice.gov.in/",
+        "desc": "Official site of Manipur Police, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/manipur-police-manipur.svg"
+      },
+      {
+        "title": "Manipur Pollution Control Board (MPCB), Manipur",
+        "url": "https://manipcb.nic.in/",
+        "desc": "Official site of Manipur Pollution Control Board (MPCB), Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/manipur-pollution-control-board-mpcb-manipur.svg"
+      },
+      {
+        "title": "Manipur Renewable Energy Development Agency (MANIREDA), Manipur",
+        "url": "https://manireda.mn.gov.in/",
+        "desc": "Official site of Manipur Renewable Energy Development Agency (MANIREDA), Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/manipur-renewable-energy-development-agency-manireda-manipur.svg"
+      },
+      {
+        "title": "Manipur Science and Technology Council",
+        "url": "https://mastec.nic.in/",
+        "desc": "Official site of Manipur Science and Technology Council, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/manipur-science-and-technology-council.svg"
+      },
+      {
+        "title": "Manipur State Information of Technology Society",
+        "url": "https://www.msits.gov.in/",
+        "desc": "Official site of Manipur State Information of Technology Society, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/manipur-state-information-of-technology-society.svg"
+      },
+      {
+        "title": "Manipur State Power Distribution Company Ltd. (MSPDCL), Manipur",
+        "url": "https://mspdcl.in/home",
+        "desc": "Official site of Manipur State Power Distribution Company Ltd. (MSPDCL), Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/manipur-state-power-distribution-company-ltd-mspdcl-manipur.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Minority Affairs Department, Manipur",
+        "url": "https://manipurminority.gov.in/",
+        "desc": "Official site of Minority Affairs Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/minority-affairs-department-manipur.svg"
+      },
+      {
+        "title": "MyGov Manipur",
+        "url": "https://manipur.mygov.in/",
+        "desc": "Official site of MyGov Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/mygov-manipur.svg"
+      },
+      {
+        "title": "National Generic Document Registration System, Manipur",
+        "url": "https://ngdrsmanipur.nic.in/",
+        "desc": "Official site of National Generic Document Registration System, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/national-generic-document-registration-system-manipur.svg"
+      },
+      {
+        "title": "National Health Mission, Manipur",
+        "url": "https://nrhmmanipur.org/",
+        "desc": "Official site of National Health Mission, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/national-health-mission-manipur.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Office of Labour Commissioner, Manipur",
+        "url": "https://manipurlabour.mn.gov.in/",
+        "desc": "Official site of Office of Labour Commissioner, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/office-of-labour-commissioner-manipur.svg"
+      },
+      {
+        "title": "Online Pension Payment System, Manipur",
+        "url": "https://pensionmanipur.nic.in/",
+        "desc": "Official site of Online Pension Payment System, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/online-pension-payment-system-manipur.svg"
+      },
+      {
+        "title": "Online Recruitment Application System, Manipur",
+        "url": "https://megrecruitment.nic.in/",
+        "desc": "Official site of Online Recruitment Application System, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/online-recruitment-application-system-manipur.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/passport-seva.svg"
+      },
+      {
+        "title": "Pension Portal, Manipur",
+        "url": "https://pensionmanipur.nic.in/pension/index",
+        "desc": "Official site of Pension Portal, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/pension-portal-manipur.svg"
+      },
+      {
+        "title": "Planning Department, Manipur",
+        "url": "https://planningmanipur.gov.in/",
+        "desc": "Official site of Planning Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/planning-department-manipur.svg"
+      },
+      {
+        "title": "PM - Jay & Chief Minister-GI Hakshelgi Tengbang (CMHT) - Health Assurance Scheme, Manipur",
+        "url": "https://cmhtmanipur.gov.in/",
+        "desc": "Official site of PM - Jay & Chief Minister-GI Hakshelgi Tengbang (CMHT) - Health Assurance Scheme, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/pm-jay-and-chief-minister-gi-hakshelgi-tengbang-cmht-health-assurance-scheme-manipur.svg"
+      },
+      {
+        "title": "Public Health Engineering Department, Manipur",
+        "url": "https://www.phedmanipur.gov.in/",
+        "desc": "Official site of Public Health Engineering Department, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/public-health-engineering-department-manipur.svg"
+      },
+      {
+        "title": "Public Works Department (PWD), Manipur",
+        "url": "https://pwdmanipur.mn.gov.in/",
+        "desc": "Official site of Public Works Department (PWD), Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/public-works-department-pwd-manipur.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Sarva Shiksha Abhiyan (SSA), Manipur",
+        "url": "https://ssamanipur.nic.in/",
+        "desc": "Official site of Sarva Shiksha Abhiyan (SSA), Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/sarva-shiksha-abhiyan-ssa-manipur.svg"
+      },
+      {
+        "title": "State Academy of Training (SAT), Manipur",
+        "url": "https://satmanipur.nic.in/",
+        "desc": "Official site of State Academy of Training (SAT), Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/state-academy-of-training-sat-manipur.svg"
+      },
+      {
+        "title": "The Modern College, Imphal East, Manipur",
+        "url": "https://www.moderncollegeimphal.ac.in/",
+        "desc": "Official site of The Modern College, Imphal East, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/the-modern-college-imphal-east-manipur.svg"
+      },
+      {
+        "title": "Tourist Pass Issuance & Monitoring System, Manipur",
+        "url": "https://touristpass.mn.gov.in/",
+        "desc": "Official site of Tourist Pass Issuance & Monitoring System, Manipur, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/tourist-pass-issuance-and-monitoring-system-manipur.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Manipur/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

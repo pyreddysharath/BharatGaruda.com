@@ -38,6 +38,824 @@
         "abbrFull": "Maharashtra Tourism Development Corporation (MTDC)",
         "image": "entities/Maharashtra/icons/maharashtra-tourism-mtdc.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Aadhaar enabled Public Distribution System (AePDS), Maharashtra",
+        "url": "https://mahaepos.gov.in/",
+        "desc": "Official site of Aadhaar enabled Public Distribution System (AePDS), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/aadhaar-enabled-public-distribution-system-aepds-maharashtra.svg"
+      },
+      {
+        "title": "Aaple Sarkar DBT Portal (Direct Benefit Transfer), Maharashtra",
+        "url": "https://mahadbt.maharashtra.gov.in/",
+        "desc": "Official site of Aaple Sarkar DBT Portal (Direct Benefit Transfer), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/aaple-sarkar-dbt-portal-direct-benefit-transfer-maharashtra.svg"
+      },
+      {
+        "title": "Aaple Sarkar, Maharashtra state Application for Grievances Information and Collaboration, Maharashtra",
+        "url": "https://aaplesarkar.maharashtra.gov.in/",
+        "desc": "Official site of Aaple Sarkar, Maharashtra state Application for Grievances Information and Collaboration, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/aaple-sarkar-maharashtra-state-application-for-grievances-information-and-collaboration-maharashtra.svg"
+      },
+      {
+        "title": "Akola Police, Maharashtra",
+        "url": "https://akolapolice.gov.in/",
+        "desc": "Official site of Akola Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/akola-police-maharashtra.svg"
+      },
+      {
+        "title": "Amravati City Police, Maharashtra",
+        "url": "https://amravaticitypolice.gov.in/",
+        "desc": "Official site of Amravati City Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/amravati-city-police-maharashtra.svg"
+      },
+      {
+        "title": "Amravati Rural Police, Maharashtra",
+        "url": "https://amravatiruralpolice.gov.in/",
+        "desc": "Official site of Amravati Rural Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/amravati-rural-police-maharashtra.svg"
+      },
+      {
+        "title": "Animal Husbandry Department, Maharashtra",
+        "url": "https://dahd.maharashtra.gov.in/",
+        "desc": "Official site of Animal Husbandry Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/animal-husbandry-department-maharashtra.svg"
+      },
+      {
+        "title": "ARTHWAHINI - Management System for TreasuryNet, Maharashtra",
+        "url": "https://arthwahini.mahakosh.gov.in/",
+        "desc": "Official site of ARTHWAHINI - Management System for TreasuryNet, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/arthwahini-management-system-for-treasurynet-maharashtra.svg"
+      },
+      {
+        "title": "Atomic Energy Central School-1, Mumbai, Maharashtra",
+        "url": "https://aecsmum1.ac.in/",
+        "desc": "Official site of Atomic Energy Central School-1, Mumbai, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/atomic-energy-central-school-1-mumbai-maharashtra.svg"
+      },
+      {
+        "title": "Beed Police, Maharashtra",
+        "url": "https://beedpolice.gov.in/",
+        "desc": "Official site of Beed Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/beed-police-maharashtra.svg"
+      },
+      {
+        "title": "Budget Estimation, Allocation and Monitoring System (BEAMS), Maharashtra",
+        "url": "https://beams.mahakosh.gov.in/",
+        "desc": "Official site of Budget Estimation, Allocation and Monitoring System (BEAMS), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/budget-estimation-allocation-and-monitoring-system-beams-maharashtra.svg"
+      },
+      {
+        "title": "Central Goods and Services Tax Mumbai Zone (CGST Mumbai Zone)",
+        "url": "https://cgstmumbai.gov.in/",
+        "desc": "Official site of Central Goods and Services Tax Mumbai Zone (CGST Mumbai Zone), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/central-goods-and-services-tax-mumbai-zone-cgst-mumbai-zone.svg"
+      },
+      {
+        "title": "Central GST & Customs, Pune Zone, Maharashtra",
+        "url": "https://punecgstcus.gov.in/",
+        "desc": "Official site of Central GST & Customs, Pune Zone, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/central-gst-and-customs-pune-zone-maharashtra.svg"
+      },
+      {
+        "title": "Chandrapur Police, Maharashtra",
+        "url": "https://chandrapurpolice.gov.in/",
+        "desc": "Official site of Chandrapur Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/chandrapur-police-maharashtra.svg"
+      },
+      {
+        "title": "Charitable Hospital Helpdesk, Maharashtra",
+        "url": "https://charitymedicalhelpdesk.maharashtra.gov.in/Home/Index",
+        "desc": "Official site of Charitable Hospital Helpdesk, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/charitable-hospital-helpdesk-maharashtra.svg"
+      },
+      {
+        "title": "Charity Commissioner, Maharashtra",
+        "url": "https://charity.maharashtra.gov.in/en-us",
+        "desc": "Official site of Charity Commissioner, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/charity-commissioner-maharashtra.svg"
+      },
+      {
+        "title": "Chief Minister Employment Generation Programme, Maharashtra",
+        "url": "https://maha-cmegp.gov.in/",
+        "desc": "Official site of Chief Minister Employment Generation Programme, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/chief-minister-employment-generation-programme-maharashtra.svg"
+      },
+      {
+        "title": "City and Industrial Development Corporation of Maharashtra Limited (CIDCO), Maharashtra",
+        "url": "https://cidco.maharashtra.gov.in/",
+        "desc": "Official site of City and Industrial Development Corporation of Maharashtra Limited (CIDCO), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/city-and-industrial-development-corporation-of-maharashtra-limited-cidco-maharashtra.svg"
+      },
+      {
+        "title": "Civil Defence, Home Guards, Maharashtra",
+        "url": "https://maharashtracdhg.gov.in/",
+        "desc": "Official site of Civil Defence, Home Guards, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/civil-defence-home-guards-maharashtra.svg"
+      },
+      {
+        "title": "Co-operation, Marketing and Textiles Department, Maharashtra",
+        "url": "https://mahatextile.maharashtra.gov.in/",
+        "desc": "Official site of Co-operation, Marketing and Textiles Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/co-operation-marketing-and-textiles-department-maharashtra.svg"
+      },
+      {
+        "title": "COEP Technological University, Pune, Maharashtra",
+        "url": "https://www.coeptech.ac.in/",
+        "desc": "Official site of COEP Technological University, Pune, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/coep-technological-university-pune-maharashtra.svg"
+      },
+      {
+        "title": "Commissioner for Cooperation and Registrar, Cooperative Societies (CC and RCS), Pune, Maharashtra",
+        "url": "https://sahakarayukta.maharashtra.gov.in/",
+        "desc": "Official site of Commissioner for Cooperation and Registrar, Cooperative Societies (CC and RCS), Pune, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/commissioner-for-cooperation-and-registrar-cooperative-societies-cc-and-rcs-pune-maharashtra.svg"
+      },
+      {
+        "title": "Commissionerate of Skill Development, Employment & Entrepreneurship, Maharashtra",
+        "url": "https://rojgar.mahaswayam.gov.in/",
+        "desc": "Official site of Commissionerate of Skill Development, Employment & Entrepreneurship, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/commissionerate-of-skill-development-employment-and-entrepreneurship-maharashtra.svg"
+      },
+      {
+        "title": "Controller of Rationing & Director of Civil Supplies, Mumbai, Maharashtra",
+        "url": "https://controllerofrationing-mumbai.gov.in/",
+        "desc": "Official site of Controller of Rationing & Director of Civil Supplies, Mumbai, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/controller-of-rationing-and-director-of-civil-supplies-mumbai-maharashtra.svg"
+      },
+      {
+        "title": "COVID-19 (Novel Corona Virus) Updates & Advisories, Maharashtra",
+        "url": "https://arogya.maharashtra.gov.in/1175/Novel--Corona-Virus",
+        "desc": "Official site of COVID-19 (Novel Corona Virus) Updates & Advisories, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/covid-19-novel-corona-virus-updates-and-advisories-maharashtra.svg"
+      },
+      {
+        "title": "Crime Investigation Department, Maharashtra",
+        "url": "https://mahacid.gov.in/",
+        "desc": "Official site of Crime Investigation Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/crime-investigation-department-maharashtra.svg"
+      },
+      {
+        "title": "Cultural Affairs Department, Maharashtra",
+        "url": "https://cultural.maharashtra.gov.in/",
+        "desc": "Official site of Cultural Affairs Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/cultural-affairs-department-maharashtra.svg"
+      },
+      {
+        "title": "Dairy Development Department, Maharashtra",
+        "url": "https://dairy.maharashtra.gov.in/",
+        "desc": "Official site of Dairy Development Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/dairy-development-department-maharashtra.svg"
+      },
+      {
+        "title": "Director General, Geology and Mining, Nagpur, Maharashtra",
+        "url": "https://mahadgm.gov.in/",
+        "desc": "Official site of Director General, Geology and Mining, Nagpur, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/director-general-geology-and-mining-nagpur-maharashtra.svg"
+      },
+      {
+        "title": "Directorate General of Information and Public Relations, Maharashtra",
+        "url": "https://dgipr.maharashtra.gov.in/",
+        "desc": "Official site of Directorate General of Information and Public Relations, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-general-of-information-and-public-relations-maharashtra.svg"
+      },
+      {
+        "title": "Directorate of Accounts and Treasuries, Maharashtra",
+        "url": "https://mahakosh.maharashtra.gov.in/",
+        "desc": "Official site of Directorate of Accounts and Treasuries, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-accounts-and-treasuries-maharashtra.svg"
+      },
+      {
+        "title": "Directorate of Economics and Statistics, Maharashtra",
+        "url": "https://mahades.maharashtra.gov.in/",
+        "desc": "Official site of Directorate of Economics and Statistics, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-economics-and-statistics-maharashtra.svg"
+      },
+      {
+        "title": "Directorate of Higher Education, Maharashtra",
+        "url": "https://www.dhepune.gov.in/",
+        "desc": "Official site of Directorate of Higher Education, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-higher-education-maharashtra.svg"
+      },
+      {
+        "title": "Directorate of Information Technology, Maharashtra",
+        "url": "https://it.maharashtra.gov.in/",
+        "desc": "Official site of Directorate of Information Technology, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-information-technology-maharashtra.svg"
+      },
+      {
+        "title": "Directorate of Medical Education & Research, Mumbai",
+        "url": "https://dmer.maharashtra.gov.in/",
+        "desc": "Official site of Directorate of Medical Education & Research, Mumbai, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-medical-education-and-research-mumbai.svg"
+      },
+      {
+        "title": "Directorate of Silk, Maharashtra",
+        "url": "https://mahasilk.maharashtra.gov.in/",
+        "desc": "Official site of Directorate of Silk, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-silk-maharashtra.svg"
+      },
+      {
+        "title": "Directorate of Technical Education, Maharashtra",
+        "url": "https://dte.maharashtra.gov.in/",
+        "desc": "Official site of Directorate of Technical Education, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-technical-education-maharashtra.svg"
+      },
+      {
+        "title": "Directorate of Textiles, Maharashtra",
+        "url": "https://dirtexmah.gov.in/",
+        "desc": "Official site of Directorate of Textiles, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-textiles-maharashtra.svg"
+      },
+      {
+        "title": "Directorate of Vocational Education and Training, Maharashtra",
+        "url": "https://www.dvet.gov.in/",
+        "desc": "Official site of Directorate of Vocational Education and Training, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/directorate-of-vocational-education-and-training-maharashtra.svg"
+      },
+      {
+        "title": "Divisional Commissioner Office Amravati, Maharashtra",
+        "url": "https://amravatidivision.gov.in/",
+        "desc": "Official site of Divisional Commissioner Office Amravati, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/divisional-commissioner-office-amravati-maharashtra.svg"
+      },
+      {
+        "title": "Dr. Babasaheb Ambedkar Technological University, Maharashtra",
+        "url": "https://dbatu.ac.in/",
+        "desc": "Official site of Dr. Babasaheb Ambedkar Technological University, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/dr-babasaheb-ambedkar-technological-university-maharashtra.svg"
+      },
+      {
+        "title": "e-Search Portal - Department of Registration & Stamps, Maharashtra",
+        "url": "https://freesearchigrservice.maharashtra.gov.in/",
+        "desc": "Official site of e-Search Portal - Department of Registration & Stamps, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/e-search-portal-department-of-registration-and-stamps-maharashtra.svg"
+      },
+      {
+        "title": "Earth Sciences Department, IIT Bombay",
+        "url": "https://www.geos.iitb.ac.in/",
+        "desc": "Official site of Earth Sciences Department, IIT Bombay, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/earth-sciences-department-iit-bombay.svg"
+      },
+      {
+        "title": "Electricity Ombudsman(Mumbai), Maharashtra",
+        "url": "https://www.mercombudsman.org.in/",
+        "desc": "Official site of Electricity Ombudsman(Mumbai), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/electricity-ombudsman-mumbai-maharashtra.svg"
+      },
+      {
+        "title": "eMarksheet, Maharashtra State Board of Secondary & Higher Secondary Education, Maharashtra",
+        "url": "https://www.boardmarksheet.maharashtra.gov.in/",
+        "desc": "Official site of eMarksheet, Maharashtra State Board of Secondary & Higher Secondary Education, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/emarksheet-maharashtra-state-board-of-secondary-and-higher-secondary-education-maharashtra.svg"
+      },
+      {
+        "title": "Employees State Insurance Corporation, Esi Pgimsr And Model Hospital Cum O.d.c, Andhari (e), Mumbai, Maharashtra",
+        "url": "https://pgimsrmumbai.esic.gov.in/",
+        "desc": "Official site of Employees State Insurance Corporation, Esi Pgimsr And Model Hospital Cum O.d.c, Andhari (e), Mumbai, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/employees-state-insurance-corporation-esi-pgimsr-and-model-hospital-cum-o-d-c-andhari-e-mumbai-maharashtra.svg"
+      },
+      {
+        "title": "Employment Guarantee Scheme, Planning Department, Maharashtra",
+        "url": "https://mahaegs.maharashtra.gov.in/en",
+        "desc": "Official site of Employment Guarantee Scheme, Planning Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/employment-guarantee-scheme-planning-department-maharashtra.svg"
+      },
+      {
+        "title": "Environment and Climate Change Department, Maharashtra",
+        "url": "https://envd.maharashtra.gov.in/",
+        "desc": "Official site of Environment and Climate Change Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/environment-and-climate-change-department-maharashtra.svg"
+      },
+      {
+        "title": "ENVIS Centre, Maharashtra",
+        "url": "https://mahenvis.nic.in/",
+        "desc": "Official site of ENVIS Centre, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/envis-centre-maharashtra.svg"
+      },
+      {
+        "title": "eProcurement System, Maharashtra",
+        "url": "https://mahatenders.gov.in/",
+        "desc": "Official site of eProcurement System, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/eprocurement-system-maharashtra.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Farmer Scrutiny Portal, Maharashtra",
+        "url": "https://agridbtworkflow.mahaonline.gov.in/",
+        "desc": "Official site of Farmer Scrutiny Portal, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/farmer-scrutiny-portal-maharashtra.svg"
+      },
+      {
+        "title": "Finance Department, Maharashtra",
+        "url": "https://finance.maharashtra.gov.in/",
+        "desc": "Official site of Finance Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/finance-department-maharashtra.svg"
+      },
+      {
+        "title": "Fisheries Department, Maharashtra",
+        "url": "https://fisheries.maharashtra.gov.in/",
+        "desc": "Official site of Fisheries Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/fisheries-department-maharashtra.svg"
+      },
+      {
+        "title": "Food and Drug Administration, Maharashtra",
+        "url": "https://fda.maharashtra.gov.in/",
+        "desc": "Official site of Food and Drug Administration, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/food-and-drug-administration-maharashtra.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Protection Department, Maharashtra",
+        "url": "https://mahafood.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Protection Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/food-civil-supplies-and-consumer-protection-department-maharashtra.svg"
+      },
+      {
+        "title": "Forest Department, Maharashtra",
+        "url": "https://mahaforest.gov.in/",
+        "desc": "Official site of Forest Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/forest-department-maharashtra.svg"
+      },
+      {
+        "title": "Forest Development Corporation of Maharashtra Limited (FDCM), Maharashtra",
+        "url": "https://fdcm.nic.in/",
+        "desc": "Official site of Forest Development Corporation of Maharashtra Limited (FDCM), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/forest-development-corporation-of-maharashtra-limited-fdcm-maharashtra.svg"
+      },
+      {
+        "title": "Gadchiroli Police, Maharashtra",
+        "url": "https://gadchirolipolice.gov.in/",
+        "desc": "Official site of Gadchiroli Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/gadchiroli-police-maharashtra.svg"
+      },
+      {
+        "title": "General Administration Department, Maharashtra",
+        "url": "https://gad.maharashtra.gov.in/",
+        "desc": "Official site of General Administration Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/general-administration-department-maharashtra.svg"
+      },
+      {
+        "title": "Gondia Police, Maharashtra",
+        "url": "https://gondiapolice.gov.in/",
+        "desc": "Official site of Gondia Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/gondia-police-maharashtra.svg"
+      },
+      {
+        "title": "Goods and Services Tax Department, Maharashtra",
+        "url": "https://mahagst.gov.in/",
+        "desc": "Official site of Goods and Services Tax Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/goods-and-services-tax-department-maharashtra.svg"
+      },
+      {
+        "title": "Government College of Engineering, Chhatrapati Sambhajinagar, Maharashtra",
+        "url": "https://geca.ac.in/",
+        "desc": "Official site of Government College of Engineering, Chhatrapati Sambhajinagar, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-college-of-engineering-chhatrapati-sambhajinagar-maharashtra.svg"
+      },
+      {
+        "title": "Government Medical College and Hospital Nagpur (MS), Maharashtra",
+        "url": "https://gmcnagpur.org/",
+        "desc": "Official site of Government Medical College and Hospital Nagpur (MS), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-medical-college-and-hospital-nagpur-ms-maharashtra.svg"
+      },
+      {
+        "title": "Government Ploytechnic, Karad, Maharashtra",
+        "url": "https://www.gpk.ac.in/",
+        "desc": "Official site of Government Ploytechnic, Karad, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-ploytechnic-karad-maharashtra.svg"
+      },
+      {
+        "title": "Government Polytechnic for Distance Learning, Pune, Maharashtra",
+        "url": "https://www.gpdlpune.ac.in/",
+        "desc": "Official site of Government Polytechnic for Distance Learning, Pune, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-polytechnic-for-distance-learning-pune-maharashtra.svg"
+      },
+      {
+        "title": "Government Polytechnic, Ahmednagar, Maharashtra",
+        "url": "https://gpnagar.ac.in/",
+        "desc": "Official site of Government Polytechnic, Ahmednagar, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-polytechnic-ahmednagar-maharashtra.svg"
+      },
+      {
+        "title": "Government Polytechnic, Amravati, Maharashtra",
+        "url": "https://www.gpamravati.ac.in/",
+        "desc": "Official site of Government Polytechnic, Amravati, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-polytechnic-amravati-maharashtra.svg"
+      },
+      {
+        "title": "Government Polytechnic, Dharashiv, Maharashtra",
+        "url": "https://www.gposmanabad.org/",
+        "desc": "Official site of Government Polytechnic, Dharashiv, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-polytechnic-dharashiv-maharashtra.svg"
+      },
+      {
+        "title": "Government Polytechnic, Mumbai, Maharashtra",
+        "url": "https://gpmumbai.ac.in/",
+        "desc": "Official site of Government Polytechnic, Mumbai, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-polytechnic-mumbai-maharashtra.svg"
+      },
+      {
+        "title": "Government Receipt Accounting System (GRAS), Maharashtra",
+        "url": "https://gras.mahakosh.gov.in/",
+        "desc": "Official site of Government Receipt Accounting System (GRAS), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/government-receipt-accounting-system-gras-maharashtra.svg"
+      },
+      {
+        "title": "Greater Mumbai Police, Maharashtra",
+        "url": "https://mumbaipolice.gov.in/",
+        "desc": "Official site of Greater Mumbai Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/greater-mumbai-police-maharashtra.svg"
+      },
+      {
+        "title": "Grievances Redressal Portal, Maharashtra",
+        "url": "https://grievances.maharashtra.gov.in/",
+        "desc": "Official site of Grievances Redressal Portal, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/grievances-redressal-portal-maharashtra.svg"
+      },
+      {
+        "title": "Haffkine Bio-Pharmaceutical Corporation Limited, Maharashtra",
+        "url": "https://www.vaccinehaffkine.com/",
+        "desc": "Official site of Haffkine Bio-Pharmaceutical Corporation Limited, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/haffkine-bio-pharmaceutical-corporation-limited-maharashtra.svg"
+      },
+      {
+        "title": "Higher and Technical Education Department, Maharashtra",
+        "url": "https://htedu.maharashtra.gov.in/",
+        "desc": "Official site of Higher and Technical Education Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/higher-and-technical-education-department-maharashtra.svg"
+      },
+      {
+        "title": "Hingoli Police, Maharashtra",
+        "url": "https://hingolipolice.gov.in/",
+        "desc": "Official site of Hingoli Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/hingoli-police-maharashtra.svg"
+      },
+      {
+        "title": "Home Department, Maharashtra",
+        "url": "https://home.maharashtra.gov.in/",
+        "desc": "Official site of Home Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/home-department-maharashtra.svg"
+      },
+      {
+        "title": "Housing Department, Maharashtra",
+        "url": "https://housing.maharashtra.gov.in/",
+        "desc": "Official site of Housing Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/housing-department-maharashtra.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Konkan Post Lottery System, Maharashtra",
+        "url": "https://postlottery1.mhada.gov.in/",
+        "desc": "Official site of Konkan Post Lottery System, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/konkan-post-lottery-system-maharashtra.svg"
+      },
+      {
+        "title": "KOSHWAHINI - Information System Project, Maharashtra",
+        "url": "https://koshwahini.mahakosh.gov.in/",
+        "desc": "Official site of KOSHWAHINI - Information System Project, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/koshwahini-information-system-project-maharashtra.svg"
+      },
+      {
+        "title": "Kundal Academy of Development, Administration and Management (Forests), Maharashtra",
+        "url": "https://www.kundalforestacademy.gov.in/",
+        "desc": "Official site of Kundal Academy of Development, Administration and Management (Forests), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/kundal-academy-of-development-administration-and-management-forests-maharashtra.svg"
+      },
+      {
+        "title": "Labour Department, Maharashtra",
+        "url": "https://mahakamgar.maharashtra.gov.in/",
+        "desc": "Official site of Labour Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/labour-department-maharashtra.svg"
+      },
+      {
+        "title": "Law and Judiciary Department, Maharashtra",
+        "url": "https://lj.maharashtra.gov.in/",
+        "desc": "Official site of Law and Judiciary Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/law-and-judiciary-department-maharashtra.svg"
+      },
+      {
+        "title": "Legal Metrology Organization, Maharashtra",
+        "url": "https://legalmetrology.maharashtra.gov.in/",
+        "desc": "Official site of Legal Metrology Organization, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/legal-metrology-organization-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Airport Development Company Limited (MADC), Maharashtra",
+        "url": "https://www.madcindia.org/",
+        "desc": "Official site of Maharashtra Airport Development Company Limited (MADC), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-airport-development-company-limited-madc-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Apprenticeship Promotion Scheme (MAPS)",
+        "url": "https://maps.dvet.gov.in/",
+        "desc": "Official site of Maharashtra Apprenticeship Promotion Scheme (MAPS), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-apprenticeship-promotion-scheme-maps.svg"
+      },
+      {
+        "title": "Maharashtra Centre For Entrepreneurship Development (MCED), Maharashtra",
+        "url": "https://mced.co.in/",
+        "desc": "Official site of Maharashtra Centre For Entrepreneurship Development (MCED), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-centre-for-entrepreneurship-development-mced-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Coastal Zone Management Authority (MCZMA), Maharashtra",
+        "url": "https://mczma.gov.in/",
+        "desc": "Official site of Maharashtra Coastal Zone Management Authority (MCZMA), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-coastal-zone-management-authority-mczma-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Cyber Department",
+        "url": "https://mhcyber.gov.in/",
+        "desc": "Official site of Maharashtra Cyber Department, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-cyber-department.svg"
+      },
+      {
+        "title": "Maharashtra Electricity Regulatory Commission, Maharashtra",
+        "url": "https://www.merc.gov.in/",
+        "desc": "Official site of Maharashtra Electricity Regulatory Commission, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-electricity-regulatory-commission-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Emergency Response System",
+        "url": "https://dial112.mahapolice.gov.in/",
+        "desc": "Official site of Maharashtra Emergency Response System, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-emergency-response-system.svg"
+      },
+      {
+        "title": "Maharashtra Energy Development Agency (MEDA), Maharashtra",
+        "url": "https://www.mahaurja.maharashtra.gov.in/",
+        "desc": "Official site of Maharashtra Energy Development Agency (MEDA), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-energy-development-agency-meda-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Farmer Registry",
+        "url": "https://mhfr.agristack.gov.in/",
+        "desc": "Official site of Maharashtra Farmer Registry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-farmer-registry.svg"
+      },
+      {
+        "title": "Maharashtra Fire Services, Maharashtra",
+        "url": "https://mahafireservice.gov.in/",
+        "desc": "Official site of Maharashtra Fire Services, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-fire-services-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Housing and Area Development Authority (MHADA), Maharashtra",
+        "url": "https://www.mhada.gov.in/",
+        "desc": "Official site of Maharashtra Housing and Area Development Authority (MHADA), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-housing-and-area-development-authority-mhada-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Information Technology Corporation Ltd. (MahaIT), Maharashtra",
+        "url": "https://mahait.org/",
+        "desc": "Official site of Maharashtra Information Technology Corporation Ltd. (MahaIT), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-information-technology-corporation-ltd-mahait-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Maritime Board, Maharashtra",
+        "url": "https://mahammb.maharashtra.gov.in/",
+        "desc": "Official site of Maharashtra Maritime Board, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-maritime-board-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Medical Council, Mumbai, Maharashtra",
+        "url": "https://www.maharashtramedicalcouncil.in/",
+        "desc": "Official site of Maharashtra Medical Council, Mumbai, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-medical-council-mumbai-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Natural Gas Ltd. (MNGL), Maharashtra",
+        "url": "https://www.mngl.in/",
+        "desc": "Official site of Maharashtra Natural Gas Ltd. (MNGL), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-natural-gas-ltd-mngl-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Police Academy, Nashik, Maharashtra",
+        "url": "https://mpanashik.gov.in/",
+        "desc": "Official site of Maharashtra Police Academy, Nashik, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-police-academy-nashik-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Pollution Control Board (MPCB), Maharashtra",
+        "url": "https://mpcb.gov.in/",
+        "desc": "Official site of Maharashtra Pollution Control Board (MPCB), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-pollution-control-board-mpcb-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Remote Sensing Application Centre (MRSAC), Maharashtra",
+        "url": "https://mrsac.gov.in/",
+        "desc": "Official site of Maharashtra Remote Sensing Application Centre (MRSAC), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-remote-sensing-application-centre-mrsac-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Small Scale Industries Development Corporation Ltd.",
+        "url": "https://mssidc.maharashtra.gov.in/",
+        "desc": "Official site of Maharashtra Small Scale Industries Development Corporation Ltd., found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-small-scale-industries-development-corporation-ltd.svg"
+      },
+      {
+        "title": "Maharashtra State Agricultural Marketing Board (MSAMB), Maharashtra",
+        "url": "https://www.msamb.com/",
+        "desc": "Official site of Maharashtra State Agricultural Marketing Board (MSAMB), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-agricultural-marketing-board-msamb-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State AIDS Control Society (MSACS), Maharashtra",
+        "url": "https://mahasacs.org/",
+        "desc": "Official site of Maharashtra State AIDS Control Society (MSACS), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-aids-control-society-msacs-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State Board of Technical Education (MSBTE), Mumbai, Maharashtra",
+        "url": "https://msbte.org.in/",
+        "desc": "Official site of Maharashtra State Board of Technical Education (MSBTE), Mumbai, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-board-of-technical-education-msbte-mumbai-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State Electricity Transmission Co. Ltd., Maharashtra",
+        "url": "https://mahatransco.in/",
+        "desc": "Official site of Maharashtra State Electricity Transmission Co. Ltd., Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-electricity-transmission-co-ltd-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State Eligibility Test (MH-SET) for Assistant Professor, Pune University, Maharashtra",
+        "url": "https://setexam.unipune.ac.in/",
+        "desc": "Official site of Maharashtra State Eligibility Test (MH-SET) for Assistant Professor, Pune University, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-eligibility-test-mh-set-for-assistant-professor-pune-university-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State Excise Duty, Maharashtra",
+        "url": "https://stateexcise.maharashtra.gov.in/",
+        "desc": "Official site of Maharashtra State Excise Duty, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-excise-duty-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State Human Rights Commission",
+        "url": "https://www.mshrc.gov.in/",
+        "desc": "Official site of Maharashtra State Human Rights Commission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-human-rights-commission.svg"
+      },
+      {
+        "title": "Maharashtra State Information Commission, Maharashtra",
+        "url": "https://sic.maharashtra.gov.in/",
+        "desc": "Official site of Maharashtra State Information Commission, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-information-commission-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State Police Wireless, Pune, Maharashtra",
+        "url": "https://mahpolwireless.gov.in/",
+        "desc": "Official site of Maharashtra State Police Wireless, Pune, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-police-wireless-pune-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State Road Transport Corporation, Maharashtra",
+        "url": "https://msrtc.maharashtra.gov.in/",
+        "desc": "Official site of Maharashtra State Road Transport Corporation, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-road-transport-corporation-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra State Rural Livelihoods Mission, Maharashtra",
+        "url": "https://www.umed.in/",
+        "desc": "Official site of Maharashtra State Rural Livelihoods Mission, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-state-rural-livelihoods-mission-maharashtra.svg"
+      },
+      {
+        "title": "Maharashtra Water Resources Regulatory Authority (MWRRA)",
+        "url": "https://mwrra.maharashtra.gov.in/",
+        "desc": "Official site of Maharashtra Water Resources Regulatory Authority (MWRRA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/maharashtra-water-resources-regulatory-authority-mwrra.svg"
+      },
+      {
+        "title": "Mahavitran - Maharashtra State Electricity Distribution Company Limited, Maharashtra",
+        "url": "https://wss.mahadiscom.in/wss/wss",
+        "desc": "Official site of Mahavitran - Maharashtra State Electricity Distribution Company Limited, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/mahavitran-maharashtra-state-electricity-distribution-company-limited-maharashtra.svg"
+      },
+      {
+        "title": "Marathi Language Department",
+        "url": "https://marathi.gov.in/",
+        "desc": "Official site of Marathi Language Department, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/marathi-language-department.svg"
+      },
+      {
+        "title": "Medical Education and Drugs Department, Maharashtra",
+        "url": "https://medical.maharashtra.gov.in/",
+        "desc": "Official site of Medical Education and Drugs Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/medical-education-and-drugs-department-maharashtra.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Minority Development Department, Maharashtra",
+        "url": "https://mdd.maharashtra.gov.in/",
+        "desc": "Official site of Minority Development Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/minority-development-department-maharashtra.svg"
+      },
+      {
+        "title": "Motor Vehicles Department ( R.T.O.), Maharashtra",
+        "url": "https://transport.maharashtra.gov.in/",
+        "desc": "Official site of Motor Vehicles Department ( R.T.O.), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/motor-vehicles-department-r-t-o-maharashtra.svg"
+      },
+      {
+        "title": "Mukhya Mantri Gram Sadak Yojana (MMGSY), Maharashtra",
+        "url": "https://woms.mahaonline.gov.in/",
+        "desc": "Official site of Mukhya Mantri Gram Sadak Yojana (MMGSY), Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/mukhya-mantri-gram-sadak-yojana-mmgsy-maharashtra.svg"
+      },
+      {
+        "title": "Mumbai Traffic Police, Maharshtra",
+        "url": "https://trafficpolicemumbai.maharashtra.gov.in/",
+        "desc": "Official site of Mumbai Traffic Police, Maharshtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/mumbai-traffic-police-maharshtra.svg"
+      },
+      {
+        "title": "National Health Mission, Maharashtra",
+        "url": "https://www.nrhm.maharashtra.gov.in/",
+        "desc": "Official site of National Health Mission, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/national-health-mission-maharashtra.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Other Backward Bahujan Welfare Department, Maharashtra",
+        "url": "https://obcbahujankalyan.maharashtra.gov.in/",
+        "desc": "Official site of Other Backward Bahujan Welfare Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/other-backward-bahujan-welfare-department-maharashtra.svg"
+      },
+      {
+        "title": "Parliamentary Affairs Department, Maharashtra",
+        "url": "https://pa.maharashtra.gov.in/",
+        "desc": "Official site of Parliamentary Affairs Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/parliamentary-affairs-department-maharashtra.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/passport-seva.svg"
+      },
+      {
+        "title": "Police Commissionerate, Chhatrapati Sambhajinagar, Maharashtra",
+        "url": "https://aurangabadcitypolice.gov.in/",
+        "desc": "Official site of Police Commissionerate, Chhatrapati Sambhajinagar, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/police-commissionerate-chhatrapati-sambhajinagar-maharashtra.svg"
+      },
+      {
+        "title": "Rajiv Gandhi Science & Technology Commission, Maharashtra",
+        "url": "https://rgstc.maharashtra.gov.in/",
+        "desc": "Official site of Rajiv Gandhi Science & Technology Commission, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/rajiv-gandhi-science-and-technology-commission-maharashtra.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "State Common Entrance Test Cell, Maharashtra",
+        "url": "https://cetcell.mahacet.org/",
+        "desc": "Official site of State Common Entrance Test Cell, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/state-common-entrance-test-cell-maharashtra.svg"
+      },
+      {
+        "title": "Thane City Police, Maharashtra",
+        "url": "https://thanepolice.gov.in/",
+        "desc": "Official site of Thane City Police, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/thane-city-police-maharashtra.svg"
+      },
+      {
+        "title": "Vaidhmapan, Legal Metrology Department, Maharashtra",
+        "url": "https://www.vaidhmapan.maharashtra.gov.in/",
+        "desc": "Official site of Vaidhmapan, Legal Metrology Department, Maharashtra, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/vaidhmapan-legal-metrology-department-maharashtra.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Maharashtra/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {
