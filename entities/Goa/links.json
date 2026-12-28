@@ -37,6 +37,440 @@
         "desc": "Beaches, heritage churches and travel planning.",
         "image": "entities/Goa/icons/goa-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Administrative Reforms Department (ARD), Goa",
+        "url": "https://ard.goa.gov.in/",
+        "desc": "Official site of Administrative Reforms Department (ARD), Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/administrative-reforms-department-ard-goa.svg"
+      },
+      {
+        "title": "Agriculture Department, Goa",
+        "url": "https://www.agri.goa.gov.in/",
+        "desc": "Official site of Agriculture Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/agriculture-department-goa.svg"
+      },
+      {
+        "title": "Animal Husbandry & Veterinary Services Department, Goa",
+        "url": "https://www.ahvs.goa.gov.in/",
+        "desc": "Official site of Animal Husbandry & Veterinary Services Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/animal-husbandry-and-veterinary-services-department-goa.svg"
+      },
+      {
+        "title": "Archives & Archaeology Department, Goa",
+        "url": "https://daa.goa.gov.in/en/home",
+        "desc": "Official site of Archives & Archaeology Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/archives-and-archaeology-department-goa.svg"
+      },
+      {
+        "title": "Art, Culture and Museums Department, Goa",
+        "url": "https://www.artandculture.goa.gov.in/en",
+        "desc": "Official site of Art, Culture and Museums Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/art-culture-and-museums-department-goa.svg"
+      },
+      {
+        "title": "Bicholim Government Industrial Training Institute, Goa",
+        "url": "https://itibicholim.goa.gov.in/",
+        "desc": "Official site of Bicholim Government Industrial Training Institute, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/bicholim-government-industrial-training-institute-goa.svg"
+      },
+      {
+        "title": "Cacora Government Industrial Training Institute, Goa",
+        "url": "https://iticacora.goa.gov.in/",
+        "desc": "Official site of Cacora Government Industrial Training Institute, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/cacora-government-industrial-training-institute-goa.svg"
+      },
+      {
+        "title": "Canacona Government Industrial Training Institute, Goa",
+        "url": "https://iticanacona.goa.gov.in/",
+        "desc": "Official site of Canacona Government Industrial Training Institute, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/canacona-government-industrial-training-institute-goa.svg"
+      },
+      {
+        "title": "Captain of Ports Department, Goa",
+        "url": "https://www.ports.goa.gov.in/en",
+        "desc": "Official site of Captain of Ports Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/captain-of-ports-department-goa.svg"
+      },
+      {
+        "title": "Civil Aviation Department, Goa",
+        "url": "https://dca.goa.gov.in/",
+        "desc": "Official site of Civil Aviation Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/civil-aviation-department-goa.svg"
+      },
+      {
+        "title": "Civil Supplies and Consumer Affairs Department, Goa",
+        "url": "https://goacivilsupplies.gov.in/",
+        "desc": "Official site of Civil Supplies and Consumer Affairs Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/civil-supplies-and-consumer-affairs-department-goa.svg"
+      },
+      {
+        "title": "Co-operation Department, Goa",
+        "url": "https://www.coopgoa.gov.in/",
+        "desc": "Official site of Co-operation Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/co-operation-department-goa.svg"
+      },
+      {
+        "title": "Commercial Taxes Department, Goa",
+        "url": "https://vat.goa.gov.in/",
+        "desc": "Official site of Commercial Taxes Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/commercial-taxes-department-goa.svg"
+      },
+      {
+        "title": "COVID-19 Information & Updates, Goa",
+        "url": "https://www.goa.gov.in/covid-19",
+        "desc": "Official site of COVID-19 Information & Updates, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/covid-19-information-and-updates-goa.svg"
+      },
+      {
+        "title": "Department of State Tax, Goa",
+        "url": "https://goagst.gov.in/",
+        "desc": "Official site of Department of State Tax, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/department-of-state-tax-goa.svg"
+      },
+      {
+        "title": "Directorate of Fire and Emergency Services, Goa",
+        "url": "https://www.dfes.goa.gov.in/",
+        "desc": "Official site of Directorate of Fire and Emergency Services, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-fire-and-emergency-services-goa.svg"
+      },
+      {
+        "title": "Directorate of Health Services (DHS), Goa",
+        "url": "https://dhsgoa.gov.in/",
+        "desc": "Official site of Directorate of Health Services (DHS), Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-health-services-dhs-goa.svg"
+      },
+      {
+        "title": "Directorate of Health Services, National Health Mission, Goa",
+        "url": "https://nhm.goa.gov.in/",
+        "desc": "Official site of Directorate of Health Services, National Health Mission, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-health-services-national-health-mission-goa.svg"
+      },
+      {
+        "title": "Directorate of Higher Education, Goa",
+        "url": "https://dhe.goa.gov.in/",
+        "desc": "Official site of Directorate of Higher Education, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-higher-education-goa.svg"
+      },
+      {
+        "title": "Directorate of Mines and Geology, Goa",
+        "url": "https://dmg.goa.gov.in/",
+        "desc": "Official site of Directorate of Mines and Geology, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-mines-and-geology-goa.svg"
+      },
+      {
+        "title": "Directorate of Official Language, Goa",
+        "url": "https://dol.goa.gov.in/",
+        "desc": "Official site of Directorate of Official Language, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-official-language-goa.svg"
+      },
+      {
+        "title": "Directorate of Panchayats, Goa",
+        "url": "https://panchayatsgoa.gov.in/",
+        "desc": "Official site of Directorate of Panchayats, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-panchayats-goa.svg"
+      },
+      {
+        "title": "Directorate of Settlement & Land Records, Goa",
+        "url": "https://dslr.goa.gov.in/",
+        "desc": "Official site of Directorate of Settlement & Land Records, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-settlement-and-land-records-goa.svg"
+      },
+      {
+        "title": "Directorate of Small Savings and Lotteries, Goa",
+        "url": "https://statelotteries.goa.gov.in/",
+        "desc": "Official site of Directorate of Small Savings and Lotteries, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-small-savings-and-lotteries-goa.svg"
+      },
+      {
+        "title": "Directorate of Sports and Youth Affairs, Goa",
+        "url": "https://dsya.goa.gov.in/",
+        "desc": "Official site of Directorate of Sports and Youth Affairs, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-sports-and-youth-affairs-goa.svg"
+      },
+      {
+        "title": "Directorate of Technical Education, Goa",
+        "url": "https://dte.goa.gov.in/",
+        "desc": "Official site of Directorate of Technical Education, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/directorate-of-technical-education-goa.svg"
+      },
+      {
+        "title": "District Mineral Foundation, Goa",
+        "url": "https://dmf.goa.gov.in/",
+        "desc": "Official site of District Mineral Foundation, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/district-mineral-foundation-goa.svg"
+      },
+      {
+        "title": "EDC Limited, Goa",
+        "url": "https://www.edc-goa.com/",
+        "desc": "Official site of EDC Limited, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/edc-limited-goa.svg"
+      },
+      {
+        "title": "Electricity (Power) Department, Goa",
+        "url": "https://www.goaelectricity.gov.in/",
+        "desc": "Official site of Electricity (Power) Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/electricity-power-department-goa.svg"
+      },
+      {
+        "title": "Environment & Climate Change Department, Goa",
+        "url": "https://envcc.goa.gov.in/",
+        "desc": "Official site of Environment & Climate Change Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/environment-and-climate-change-department-goa.svg"
+      },
+      {
+        "title": "Excise Department, Goa",
+        "url": "https://goaexcise.gov.in/",
+        "desc": "Official site of Excise Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/excise-department-goa.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Goa",
+        "url": "https://goabudget.gov.in/index.html",
+        "desc": "Official site of Finance Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/finance-department-goa.svg"
+      },
+      {
+        "title": "Fisheries Department, Goa",
+        "url": "https://fisheries.goa.gov.in/",
+        "desc": "Official site of Fisheries Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/fisheries-department-goa.svg"
+      },
+      {
+        "title": "Forest Department, Goa",
+        "url": "https://forest.goa.gov.in/",
+        "desc": "Official site of Forest Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/forest-department-goa.svg"
+      },
+      {
+        "title": "Gazetteer Department, Goa",
+        "url": "https://gazetteer.goa.gov.in/",
+        "desc": "Official site of Gazetteer Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/gazetteer-department-goa.svg"
+      },
+      {
+        "title": "Goa Budget, Department of Finance, Goa",
+        "url": "https://goabudget.gov.in/",
+        "desc": "Official site of Goa Budget, Department of Finance, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-budget-department-of-finance-goa.svg"
+      },
+      {
+        "title": "Goa College of Architecture, Goa",
+        "url": "https://gcarch.goa.gov.in/",
+        "desc": "Official site of Goa College of Architecture, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-college-of-architecture-goa.svg"
+      },
+      {
+        "title": "Goa College of Pharmacy, Goa",
+        "url": "https://gcp.goa.gov.in/",
+        "desc": "Official site of Goa College of Pharmacy, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-college-of-pharmacy-goa.svg"
+      },
+      {
+        "title": "Goa Dental College & Hospital, Goa",
+        "url": "https://gdch.goa.gov.in/",
+        "desc": "Official site of Goa Dental College & Hospital, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-dental-college-and-hospital-goa.svg"
+      },
+      {
+        "title": "Goa Housing Board",
+        "url": "https://ghb.goa.gov.in/",
+        "desc": "Official site of Goa Housing Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-housing-board.svg"
+      },
+      {
+        "title": "Goa Police Department",
+        "url": "https://citizen.goapolice.gov.in/",
+        "desc": "Official site of Goa Police Department, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-police-department.svg"
+      },
+      {
+        "title": "Goa State Council of Science and Technology",
+        "url": "https://gscst.goa.gov.in/",
+        "desc": "Official site of Goa State Council of Science and Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-state-council-of-science-and-technology.svg"
+      },
+      {
+        "title": "Goa State Infrastructure Development Corporation Limited (GSIDL), Goa",
+        "url": "https://www.gsidcltd.com/",
+        "desc": "Official site of Goa State Infrastructure Development Corporation Limited (GSIDL), Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-state-infrastructure-development-corporation-limited-gsidl-goa.svg"
+      },
+      {
+        "title": "Goa State Pollution Control Board, Goa",
+        "url": "https://goaspcb.gov.in/",
+        "desc": "Official site of Goa State Pollution Control Board, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-state-pollution-control-board-goa.svg"
+      },
+      {
+        "title": "Goa State Urban Development Agency, Goa",
+        "url": "https://www.gsuda.org/",
+        "desc": "Official site of Goa State Urban Development Agency, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-state-urban-development-agency-goa.svg"
+      },
+      {
+        "title": "Goa University, Goa",
+        "url": "https://www.unigoa.ac.in/",
+        "desc": "Official site of Goa University, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/goa-university-goa.svg"
+      },
+      {
+        "title": "Government Polytechnic, Bicholim, Goa",
+        "url": "https://gpb.goa.gov.in/",
+        "desc": "Official site of Government Polytechnic, Bicholim, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/government-polytechnic-bicholim-goa.svg"
+      },
+      {
+        "title": "Handicrafts, Textile and Coir Department, Goa",
+        "url": "https://www.dhtc.goa.gov.in/",
+        "desc": "Official site of Handicrafts, Textile and Coir Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/handicrafts-textile-and-coir-department-goa.svg"
+      },
+      {
+        "title": "Health Services Department, Goa",
+        "url": "https://dhs.goa.gov.in/",
+        "desc": "Official site of Health Services Department, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/health-services-department-goa.svg"
+      },
+      {
+        "title": "Info Tech Corporation of Goa Limited (ITG), Goa",
+        "url": "https://infotech.goa.gov.in/",
+        "desc": "Official site of Info Tech Corporation of Goa Limited (ITG), Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/info-tech-corporation-of-goa-limited-itg-goa.svg"
+      },
+      {
+        "title": "Inspectorate of Factories & Boilers, Goa",
+        "url": "https://ifbgoa.goa.gov.in/",
+        "desc": "Official site of Inspectorate of Factories & Boilers, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/inspectorate-of-factories-and-boilers-goa.svg"
+      },
+      {
+        "title": "Institute of Psychiatry & Human Behaviour (IPHB), Goa",
+        "url": "https://iphb.goa.gov.in/",
+        "desc": "Official site of Institute of Psychiatry & Human Behaviour (IPHB), Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/institute-of-psychiatry-and-human-behaviour-iphb-goa.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Intelligent Traffic Management System, Goa",
+        "url": "https://itmschallan.parivahan.gov.in/",
+        "desc": "Official site of Intelligent Traffic Management System, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/intelligent-traffic-management-system-goa.svg"
+      },
+      {
+        "title": "Krishnadas Shama, Goa State Central Library, Panaji, Goa",
+        "url": "https://centrallibrary.goa.gov.in/",
+        "desc": "Official site of Krishnadas Shama, Goa State Central Library, Panaji, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/krishnadas-shama-goa-state-central-library-panaji-goa.svg"
+      },
+      {
+        "title": "Margao Government Industrial Training Institute, Goa",
+        "url": "https://itimargao.goa.gov.in/",
+        "desc": "Official site of Margao Government Industrial Training Institute, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/margao-government-industrial-training-institute-goa.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "MyGov Goa",
+        "url": "https://goa.mygov.in/",
+        "desc": "Official site of MyGov Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/mygov-goa.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Online Citizen Services Portal, Goa",
+        "url": "https://services.goaonline.gov.in/",
+        "desc": "Official site of Online Citizen Services Portal, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/online-citizen-services-portal-goa.svg"
+      },
+      {
+        "title": "Online Registration of Marriage, Goa",
+        "url": "https://reg.goa.gov.in/",
+        "desc": "Official site of Online Registration of Marriage, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/online-registration-of-marriage-goa.svg"
+      },
+      {
+        "title": "Panaji Government Industrial Training Institute, Goa",
+        "url": "https://itipanaji.goa.gov.in/",
+        "desc": "Official site of Panaji Government Industrial Training Institute, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/panaji-government-industrial-training-institute-goa.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/passport-seva.svg"
+      },
+      {
+        "title": "Pernem Government Industrial Training Institute, Goa",
+        "url": "https://itipernem.goa.gov.in/",
+        "desc": "Official site of Pernem Government Industrial Training Institute, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/pernem-government-industrial-training-institute-goa.svg"
+      },
+      {
+        "title": "Right to Information (RTI), Goa",
+        "url": "https://rti.goa.gov.in/",
+        "desc": "Official site of Right to Information (RTI), Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/right-to-information-rti-goa.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Sarva Shiksha Abhiyan (SSA), Goa",
+        "url": "https://gssa.goa.gov.in/",
+        "desc": "Official site of Sarva Shiksha Abhiyan (SSA), Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/sarva-shiksha-abhiyan-ssa-goa.svg"
+      },
+      {
+        "title": "Sattari Government Industrial Training Institute, Goa",
+        "url": "https://itisattari.goa.gov.in/",
+        "desc": "Official site of Sattari Government Industrial Training Institute, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/sattari-government-industrial-training-institute-goa.svg"
+      },
+      {
+        "title": "The Goa State Co-operative Bank Limited, Goa",
+        "url": "https://gscbgoa.in/",
+        "desc": "Official site of The Goa State Co-operative Bank Limited, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/the-goa-state-co-operative-bank-limited-goa.svg"
+      },
+      {
+        "title": "Vasco Government Industrial Training Institute, Goa",
+        "url": "https://itivasco.goa.gov.in/",
+        "desc": "Official site of Vasco Government Industrial Training Institute, Goa, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/vasco-government-industrial-training-institute-goa.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Goa/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

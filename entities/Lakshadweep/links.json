@@ -23,6 +23,134 @@
         "desc": "Lagoon, diving and island-permit travel information.",
         "image": "entities/Lakshadweep/icons/lakshadweep-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Education Department, Lakshadweep",
+        "url": "https://lakedn.utl.gov.in/",
+        "desc": "Official site of Education Department, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/education-department-lakshadweep.svg"
+      },
+      {
+        "title": "Electricity (Power) Department, Lakshadweep",
+        "url": "https://powerlak.utl.gov.in/",
+        "desc": "Official site of Electricity (Power) Department, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/electricity-power-department-lakshadweep.svg"
+      },
+      {
+        "title": "ePermit - Online Entry Permit System, Lakshadweep",
+        "url": "https://epermit.utl.gov.in/",
+        "desc": "Official site of ePermit - Online Entry Permit System, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/epermit-online-entry-permit-system-lakshadweep.svg"
+      },
+      {
+        "title": "eProcurement System, Lakshadweep",
+        "url": "https://tendersutl.gov.in/",
+        "desc": "Official site of eProcurement System, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/eprocurement-system-lakshadweep.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Fisheries Department, Lakshadweep",
+        "url": "https://fisheries.utl.gov.in/",
+        "desc": "Official site of Fisheries Department, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/fisheries-department-lakshadweep.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Affairs Department, Lakshadweep",
+        "url": "https://pds.utl.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Affairs Department, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/food-civil-supplies-and-consumer-affairs-department-lakshadweep.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Lakshadweep Information Technology Services Society (LITSS), Lakshadweep",
+        "url": "https://litss.utl.gov.in/",
+        "desc": "Official site of Lakshadweep Information Technology Services Society (LITSS), Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/lakshadweep-information-technology-services-society-litss-lakshadweep.svg"
+      },
+      {
+        "title": "Lakshadweep Tourism, Society for Promotion of Nature Tourism and Sports, Lakshadweep",
+        "url": "https://samudram.utl.gov.in/",
+        "desc": "Official site of Lakshadweep Tourism, Society for Promotion of Nature Tourism and Sports, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/lakshadweep-tourism-society-for-promotion-of-nature-tourism-and-sports-lakshadweep.svg"
+      },
+      {
+        "title": "Land Records Management System, Lakshadweep",
+        "url": "https://land.utl.gov.in/",
+        "desc": "Official site of Land Records Management System, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/land-records-management-system-lakshadweep.svg"
+      },
+      {
+        "title": "Mid Day Meal Scheme, Lakshadweep",
+        "url": "https://mdmlakshadweep.utl.gov.in/",
+        "desc": "Official site of Mid Day Meal Scheme, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/mid-day-meal-scheme-lakshadweep.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "National Health Mission (NHM), Lakshadweep",
+        "url": "https://nhm.utl.gov.in/",
+        "desc": "Official site of National Health Mission (NHM), Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/national-health-mission-nhm-lakshadweep.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/passport-seva.svg"
+      },
+      {
+        "title": "Police Department, Lakshadweep",
+        "url": "https://lakshadweeppolice.gov.in/",
+        "desc": "Official site of Police Department, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/police-department-lakshadweep.svg"
+      },
+      {
+        "title": "Public Works Department, Lakshadweep",
+        "url": "https://pwd.utl.gov.in/",
+        "desc": "Official site of Public Works Department, Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/public-works-department-lakshadweep.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Web Based Ship Ticket Advance Reservation (WEBSTAR), Lakshadweep",
+        "url": "https://lakport.utl.gov.in/",
+        "desc": "Official site of Web Based Ship Ticket Advance Reservation (WEBSTAR), Lakshadweep, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/web-based-ship-ticket-advance-reservation-webstar-lakshadweep.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Lakshadweep/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {}

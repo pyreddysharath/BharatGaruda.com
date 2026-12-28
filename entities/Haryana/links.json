@@ -37,6 +37,668 @@
         "desc": "Kurukshetra heritage and highway resort information.",
         "image": "entities/Haryana/icons/haryana-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "1st India Reserve Battalion, Bhondsi, Gurugram, Haryana",
+        "url": "https://1stbnirb.haryanapolice.gov.in/",
+        "desc": "Official site of 1st India Reserve Battalion, Bhondsi, Gurugram, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/1st-india-reserve-battalion-bhondsi-gurugram-haryana.svg"
+      },
+      {
+        "title": "2nd India Reserve Battalion, Bhondsi, Gurugram, Haryana",
+        "url": "https://2ndirb.haryanapolice.gov.in/",
+        "desc": "Official site of 2nd India Reserve Battalion, Bhondsi, Gurugram, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/2nd-india-reserve-battalion-bhondsi-gurugram-haryana.svg"
+      },
+      {
+        "title": "3rd Battalion, Haryana Armed Police Hisar, Haryana",
+        "url": "https://hap3rdbn.haryanapolice.gov.in/",
+        "desc": "Official site of 3rd Battalion, Haryana Armed Police Hisar, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/3rd-battalion-haryana-armed-police-hisar-haryana.svg"
+      },
+      {
+        "title": "Aadhaar enabled Public Distribution System &#40;AePDS&#41;, Haryana",
+        "url": "https://epos.haryanafood.gov.in/",
+        "desc": "Official site of Aadhaar enabled Public Distribution System &#40;AePDS&#41;, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/aadhaar-enabled-public-distribution-system-and-40-aepdsand-41-haryana.svg"
+      },
+      {
+        "title": "Adarsh Gram Yojana, Haryana",
+        "url": "https://harspagy.gov.in/",
+        "desc": "Official site of Adarsh Gram Yojana, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/adarsh-gram-yojana-haryana.svg"
+      },
+      {
+        "title": "Animal Husbandry & Dairying Department, Haryana",
+        "url": "https://pashudhanharyana.gov.in/",
+        "desc": "Official site of Animal Husbandry & Dairying Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/animal-husbandry-and-dairying-department-haryana.svg"
+      },
+      {
+        "title": "Anti Corruption Bureau, Haryana",
+        "url": "https://acb.haryana.gov.in/",
+        "desc": "Official site of Anti Corruption Bureau, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/anti-corruption-bureau-haryana.svg"
+      },
+      {
+        "title": "Archives Department, Haryana",
+        "url": "https://haryanaarchives.gov.in/",
+        "desc": "Official site of Archives Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/archives-department-haryana.svg"
+      },
+      {
+        "title": "Art and Cultural Affairs Department, Haryana",
+        "url": "https://artandculturalaffairshry.gov.in/",
+        "desc": "Official site of Art and Cultural Affairs Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/art-and-cultural-affairs-department-haryana.svg"
+      },
+      {
+        "title": "Auto Appeal System, Haryana",
+        "url": "https://aas.saralharyana.nic.in/",
+        "desc": "Official site of Auto Appeal System, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/auto-appeal-system-haryana.svg"
+      },
+      {
+        "title": "AYUSH Department, Haryana",
+        "url": "https://ayushharyana.gov.in/en",
+        "desc": "Official site of AYUSH Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/ayush-department-haryana.svg"
+      },
+      {
+        "title": "Bhagat Phool Singh Mahila Vishwavidyalaya, Haryana",
+        "url": "https://bpsmv.digitaluniversity.ac/",
+        "desc": "Official site of Bhagat Phool Singh Mahila Vishwavidyalaya, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/bhagat-phool-singh-mahila-vishwavidyalaya-haryana.svg"
+      },
+      {
+        "title": "Board of School Education Haryana",
+        "url": "https://bseh.org.in/home",
+        "desc": "Official site of Board of School Education Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/board-of-school-education-haryana.svg"
+      },
+      {
+        "title": "Cashless Login Portal, Haryana",
+        "url": "https://cashless.haryanahealth.gov.in/",
+        "desc": "Official site of Cashless Login Portal, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/cashless-login-portal-haryana.svg"
+      },
+      {
+        "title": "CCS Haryana Agricultural University, Hisar, Haryana",
+        "url": "https://admissions.hau.ac.in/",
+        "desc": "Official site of CCS Haryana Agricultural University, Hisar, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/ccs-haryana-agricultural-university-hisar-haryana.svg"
+      },
+      {
+        "title": "Charkhi Dadri Police, Haryana",
+        "url": "https://charkhidadri.haryanapolice.gov.in/",
+        "desc": "Official site of Charkhi Dadri Police, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/charkhi-dadri-police-haryana.svg"
+      },
+      {
+        "title": "Chief Secretary Office, Haryana",
+        "url": "https://csharyana.gov.in/",
+        "desc": "Official site of Chief Secretary Office, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/chief-secretary-office-haryana.svg"
+      },
+      {
+        "title": "Civil Aviation Department, Haryana",
+        "url": "https://haraviation.gov.in/",
+        "desc": "Official site of Civil Aviation Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/civil-aviation-department-haryana.svg"
+      },
+      {
+        "title": "Climate Change Cell, Haryana",
+        "url": "https://hrccc.harenvironment.gov.in/",
+        "desc": "Official site of Climate Change Cell, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/climate-change-cell-haryana.svg"
+      },
+      {
+        "title": "CM Grievances Redressal & Monitoring System, Haryana",
+        "url": "https://cmharyanacell.nic.in/",
+        "desc": "Official site of CM Grievances Redressal & Monitoring System, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/cm-grievances-redressal-and-monitoring-system-haryana.svg"
+      },
+      {
+        "title": "Co-operation Department, Haryana",
+        "url": "https://rcsharyana.gov.in/",
+        "desc": "Official site of Co-operation Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/co-operation-department-haryana.svg"
+      },
+      {
+        "title": "Department of Architecture, Haryana",
+        "url": "https://architecturehry.gov.in/",
+        "desc": "Official site of Department of Architecture, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/department-of-architecture-haryana.svg"
+      },
+      {
+        "title": "Department of Medical Education and Research, Haryana",
+        "url": "https://uhsrcetadmissions.in/",
+        "desc": "Official site of Department of Medical Education and Research, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/department-of-medical-education-and-research-haryana.svg"
+      },
+      {
+        "title": "Development and Panchayats Department, Haryana",
+        "url": "https://harpanchayats.gov.in/",
+        "desc": "Official site of Development and Panchayats Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/development-and-panchayats-department-haryana.svg"
+      },
+      {
+        "title": "Direct Benefit Transfer (DBT), Haryana",
+        "url": "https://dbtharyana.gov.in/",
+        "desc": "Official site of Direct Benefit Transfer (DBT), Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/direct-benefit-transfer-dbt-haryana.svg"
+      },
+      {
+        "title": "Directorate of Archaeology & Museums, Haryana",
+        "url": "https://archaeology.haryana.gov.in/",
+        "desc": "Official site of Directorate of Archaeology & Museums, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-archaeology-and-museums-haryana.svg"
+      },
+      {
+        "title": "Directorate of AYUSH, Haryana",
+        "url": "https://ayushharyana.gov.in/",
+        "desc": "Official site of Directorate of AYUSH, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-ayush-haryana.svg"
+      },
+      {
+        "title": "Directorate of Employment, Haryana",
+        "url": "https://hrex.gov.in/",
+        "desc": "Official site of Directorate of Employment, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-employment-haryana.svg"
+      },
+      {
+        "title": "Directorate of Information, Public Relations & Languages, Haryana",
+        "url": "https://www.prharyana.gov.in/en",
+        "desc": "Official site of Directorate of Information, Public Relations & Languages, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-information-public-relations-and-languages-haryana.svg"
+      },
+      {
+        "title": "Directorate of Medical Education & Research, Haryana",
+        "url": "https://dmer.haryana.gov.in/",
+        "desc": "Official site of Directorate of Medical Education & Research, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-medical-education-and-research-haryana.svg"
+      },
+      {
+        "title": "Directorate of Secondary Education, Haryana",
+        "url": "https://schooleducationharyana.gov.in/",
+        "desc": "Official site of Directorate of Secondary Education, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-secondary-education-haryana.svg"
+      },
+      {
+        "title": "Directorate of Skill Development & Industrial Training, Haryana",
+        "url": "https://itiharyana.gov.in/",
+        "desc": "Official site of Directorate of Skill Development & Industrial Training, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-skill-development-and-industrial-training-haryana.svg"
+      },
+      {
+        "title": "Directorate of Supplies and Disposals, Haryana",
+        "url": "https://dsndharyana.gov.in/",
+        "desc": "Official site of Directorate of Supplies and Disposals, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-supplies-and-disposals-haryana.svg"
+      },
+      {
+        "title": "Directorate of Welfare of Schedule Castes & Backward Classes, Haryana",
+        "url": "https://haryanascbc.gov.in/",
+        "desc": "Official site of Directorate of Welfare of Schedule Castes & Backward Classes, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorate-of-welfare-of-schedule-castes-and-backward-classes-haryana.svg"
+      },
+      {
+        "title": "Directorates of Science and Technology, Haryana",
+        "url": "https://dstharyana.gov.in/",
+        "desc": "Official site of Directorates of Science and Technology, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/directorates-of-science-and-technology-haryana.svg"
+      },
+      {
+        "title": "Divisional Commissioner Hisar, Haryana",
+        "url": "https://commhsr.haryana.gov.in/",
+        "desc": "Official site of Divisional Commissioner Hisar, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/divisional-commissioner-hisar-haryana.svg"
+      },
+      {
+        "title": "e-Disha A web portal dedicated to Citizen, Haryana",
+        "url": "https://edisha.gov.in/",
+        "desc": "Official site of e-Disha A web portal dedicated to Citizen, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/e-disha-a-web-portal-dedicated-to-citizen-haryana.svg"
+      },
+      {
+        "title": "e-Mausam Krishi Sewa, CCS Haryana Agricultural University, Hisar, Haryana",
+        "url": "https://emausamhau.gov.in/",
+        "desc": "Official site of e-Mausam Krishi Sewa, CCS Haryana Agricultural University, Hisar, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/e-mausam-krishi-sewa-ccs-haryana-agricultural-university-hisar-haryana.svg"
+      },
+      {
+        "title": "Economic and Statistical Analysis Department, Haryana",
+        "url": "https://esaharyana.gov.in/",
+        "desc": "Official site of Economic and Statistical Analysis Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/economic-and-statistical-analysis-department-haryana.svg"
+      },
+      {
+        "title": "EIACP Hub Haryana",
+        "url": "https://envis.haryana.gov.in/",
+        "desc": "Official site of EIACP Hub Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/eiacp-hub-haryana.svg"
+      },
+      {
+        "title": "Electronics and Information Technology Department, Haryana",
+        "url": "https://haryanait.gov.in/",
+        "desc": "Official site of Electronics and Information Technology Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/electronics-and-information-technology-department-haryana.svg"
+      },
+      {
+        "title": "Elementary Education Department, Haryana",
+        "url": "https://harprathmik.gov.in/",
+        "desc": "Official site of Elementary Education Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/elementary-education-department-haryana.svg"
+      },
+      {
+        "title": "Employees State Insurance Healthcare under Ministry of Labour & Employment, Haryana",
+        "url": "https://hryesi.gov.in/",
+        "desc": "Official site of Employees State Insurance Healthcare under Ministry of Labour & Employment, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/employees-state-insurance-healthcare-under-ministry-of-labour-and-employment-haryana.svg"
+      },
+      {
+        "title": "Employment Department, Haryana",
+        "url": "https://hreyahs.gov.in/",
+        "desc": "Official site of Employment Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/employment-department-haryana.svg"
+      },
+      {
+        "title": "Environment Department, Haryana",
+        "url": "https://harenvironment.gov.in/",
+        "desc": "Official site of Environment Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/environment-department-haryana.svg"
+      },
+      {
+        "title": "eProcurement System, Haryana",
+        "url": "https://etenders.hry.nic.in/",
+        "desc": "Official site of eProcurement System, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/eprocurement-system-haryana.svg"
+      },
+      {
+        "title": "Excise and Taxation Department, Haryana",
+        "url": "https://haryanatax.gov.in/",
+        "desc": "Official site of Excise and Taxation Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/excise-and-taxation-department-haryana.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Haryana",
+        "url": "https://finhry.gov.in/",
+        "desc": "Official site of Finance Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/finance-department-haryana.svg"
+      },
+      {
+        "title": "Fisheries Department, Haryana",
+        "url": "https://harfish.gov.in/",
+        "desc": "Official site of Fisheries Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/fisheries-department-haryana.svg"
+      },
+      {
+        "title": "Food and Drugs Administration Department, Haryana",
+        "url": "https://fdaharyana.gov.in/",
+        "desc": "Official site of Food and Drugs Administration Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/food-and-drugs-administration-department-haryana.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Affairs Department, Haryana",
+        "url": "https://haryanafood.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Affairs Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/food-civil-supplies-and-consumer-affairs-department-haryana.svg"
+      },
+      {
+        "title": "Foreign Cooperation Department, Haryana",
+        "url": "https://www.fcd.haryana.gov.in/",
+        "desc": "Official site of Foreign Cooperation Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/foreign-cooperation-department-haryana.svg"
+      },
+      {
+        "title": "Forests Department, Haryana",
+        "url": "https://haryanaforest.gov.in/",
+        "desc": "Official site of Forests Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/forests-department-haryana.svg"
+      },
+      {
+        "title": "Gram Drashan, Haryana",
+        "url": "https://gramdarshan.haryana.gov.in/",
+        "desc": "Official site of Gram Drashan, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/gram-drashan-haryana.svg"
+      },
+      {
+        "title": "Gurugram Metropolitan Development Authority",
+        "url": "https://www.gmda.gov.in/",
+        "desc": "Official site of Gurugram Metropolitan Development Authority, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/gurugram-metropolitan-development-authority.svg"
+      },
+      {
+        "title": "Haryana Electricity Regulatory Commission, Haryana",
+        "url": "https://herc.gov.in/",
+        "desc": "Official site of Haryana Electricity Regulatory Commission, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-electricity-regulatory-commission-haryana.svg"
+      },
+      {
+        "title": "Haryana Farmer Registry",
+        "url": "https://hrfr.agristack.gov.in/",
+        "desc": "Official site of Haryana Farmer Registry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-farmer-registry.svg"
+      },
+      {
+        "title": "Haryana Fights COVID-19, Haryana",
+        "url": "https://haraadesh.nic.in/",
+        "desc": "Official site of Haryana Fights COVID-19, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-fights-covid-19-haryana.svg"
+      },
+      {
+        "title": "Haryana Forest Development Corporation, Haryana",
+        "url": "https://hfdc.gov.in/",
+        "desc": "Official site of Haryana Forest Development Corporation, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-forest-development-corporation-haryana.svg"
+      },
+      {
+        "title": "Haryana Gau Seva Aayog, Haryana",
+        "url": "https://hargauseva.gov.in/",
+        "desc": "Official site of Haryana Gau Seva Aayog, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-gau-seva-aayog-haryana.svg"
+      },
+      {
+        "title": "Haryana Institute of Rural Development (HIRD), Nilokheri, Haryana",
+        "url": "https://www.hirdnilokheri.com/",
+        "desc": "Official site of Haryana Institute of Rural Development (HIRD), Nilokheri, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-institute-of-rural-development-hird-nilokheri-haryana.svg"
+      },
+      {
+        "title": "Haryana Kaushal Rozgar Nigam, Haryana",
+        "url": "https://hkrnl.itiharyana.gov.in/",
+        "desc": "Official site of Haryana Kaushal Rozgar Nigam, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-kaushal-rozgar-nigam-haryana.svg"
+      },
+      {
+        "title": "Haryana Land Reclamation and Development Corporation, Haryana",
+        "url": "https://hlrdc.org.in/",
+        "desc": "Official site of Haryana Land Reclamation and Development Corporation, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-land-reclamation-and-development-corporation-haryana.svg"
+      },
+      {
+        "title": "Haryana Marriage Registration, Haryana",
+        "url": "https://shaadi.edisha.gov.in/",
+        "desc": "Official site of Haryana Marriage Registration, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-marriage-registration-haryana.svg"
+      },
+      {
+        "title": "Haryana Mines and Geology Information System",
+        "url": "https://mis.minesharyana.gov.in/",
+        "desc": "Official site of Haryana Mines and Geology Information System, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-mines-and-geology-information-system.svg"
+      },
+      {
+        "title": "Haryana Police Academy, Haryana",
+        "url": "https://hpa.haryanapolice.gov.in/",
+        "desc": "Official site of Haryana Police Academy, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-police-academy-haryana.svg"
+      },
+      {
+        "title": "Haryana Power Generation Corporation Limited, Haryana",
+        "url": "https://www.hpgcl.org.in/",
+        "desc": "Official site of Haryana Power Generation Corporation Limited, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-power-generation-corporation-limited-haryana.svg"
+      },
+      {
+        "title": "Haryana Prisons, Panchkula, Haryana",
+        "url": "https://haryanaprisons.gov.in/",
+        "desc": "Official site of Haryana Prisons, Panchkula, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-prisons-panchkula-haryana.svg"
+      },
+      {
+        "title": "Haryana Right To Service Commission, Haryana",
+        "url": "https://haryana-rtsc.gov.in/",
+        "desc": "Official site of Haryana Right To Service Commission, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-right-to-service-commission-haryana.svg"
+      },
+      {
+        "title": "Haryana Shehri Vikas Pradhikaran, Haryana",
+        "url": "https://hsvphry.org.in/",
+        "desc": "Official site of Haryana Shehri Vikas Pradhikaran, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-shehri-vikas-pradhikaran-haryana.svg"
+      },
+      {
+        "title": "Haryana Space Applications Centre (HARSAC), Hisar, Haryana",
+        "url": "https://www.harsac.org/",
+        "desc": "Official site of Haryana Space Applications Centre (HARSAC), Hisar, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-space-applications-centre-harsac-hisar-haryana.svg"
+      },
+      {
+        "title": "Haryana Staff Selection Commission, Haryana",
+        "url": "https://onetimeregn.haryana.gov.in/",
+        "desc": "Official site of Haryana Staff Selection Commission, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-staff-selection-commission-haryana.svg"
+      },
+      {
+        "title": "Haryana State Biodiversity Board, Haryana",
+        "url": "https://sbb.haryanaforest.gov.in/",
+        "desc": "Official site of Haryana State Biodiversity Board, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-state-biodiversity-board-haryana.svg"
+      },
+      {
+        "title": "Haryana State Electronics Development Corporation Limited (HARTRON), Haryana",
+        "url": "https://hartron.org.in/",
+        "desc": "Official site of Haryana State Electronics Development Corporation Limited (HARTRON), Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-state-electronics-development-corporation-limited-hartron-haryana.svg"
+      },
+      {
+        "title": "Haryana State Industrial & Infrastructure Development Corporation Ltd. (HSIIDC), Haryana",
+        "url": "https://hsiidc.org.in/",
+        "desc": "Official site of Haryana State Industrial & Infrastructure Development Corporation Ltd. (HSIIDC), Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-state-industrial-and-infrastructure-development-corporation-ltd-hsiidc-haryana.svg"
+      },
+      {
+        "title": "Haryana State Pollution Control Board, Haryana",
+        "url": "https://www.hspcb.org.in/",
+        "desc": "Official site of Haryana State Pollution Control Board, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-state-pollution-control-board-haryana.svg"
+      },
+      {
+        "title": "Haryana State Seed Certification Agency (HSSCA), Haryana",
+        "url": "https://hssca.org.in/",
+        "desc": "Official site of Haryana State Seed Certification Agency (HSSCA), Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-state-seed-certification-agency-hssca-haryana.svg"
+      },
+      {
+        "title": "Haryana State Technical Education Society (HSTES), Haryana",
+        "url": "https://www.hstes.org.in/",
+        "desc": "Official site of Haryana State Technical Education Society (HSTES), Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-state-technical-education-society-hstes-haryana.svg"
+      },
+      {
+        "title": "Haryana State Technical Education Society, Haryana",
+        "url": "https://techadmissionshry.gov.in/",
+        "desc": "Official site of Haryana State Technical Education Society, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-state-technical-education-society-haryana.svg"
+      },
+      {
+        "title": "Haryana Vidyut Prasaran Nigam Limited (HVPN), Haryana",
+        "url": "https://hvpn.org.in/",
+        "desc": "Official site of Haryana Vidyut Prasaran Nigam Limited (HVPN), Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-vidyut-prasaran-nigam-limited-hvpn-haryana.svg"
+      },
+      {
+        "title": "Haryana Women Development Corporation Ltd., Haryana",
+        "url": "https://www.hwdcl.org/",
+        "desc": "Official site of Haryana Women Development Corporation Ltd., Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/haryana-women-development-corporation-ltd-haryana.svg"
+      },
+      {
+        "title": "Health Department, Haryana",
+        "url": "https://haryanahealth.gov.in/",
+        "desc": "Official site of Health Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/health-department-haryana.svg"
+      },
+      {
+        "title": "Higher Education Department, Haryana",
+        "url": "https://highereduhry.ac.in/",
+        "desc": "Official site of Higher Education Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/higher-education-department-haryana.svg"
+      },
+      {
+        "title": "Home & Administration of Justice Department, Haryana",
+        "url": "https://homeharyana.gov.in/",
+        "desc": "Official site of Home & Administration of Justice Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/home-and-administration-of-justice-department-haryana.svg"
+      },
+      {
+        "title": "Human Rights Commission Network, Haryana",
+        "url": "https://hhrc.gov.in/",
+        "desc": "Official site of Human Rights Commission Network, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/human-rights-commission-network-haryana.svg"
+      },
+      {
+        "title": "India Reserve Battalion (IRB), Bhondsi, Gurugram, Haryana",
+        "url": "https://igirb.haryanapolice.gov.in/",
+        "desc": "Official site of India Reserve Battalion (IRB), Bhondsi, Gurugram, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/india-reserve-battalion-irb-bhondsi-gurugram-haryana.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Intelligent System for Depot Management, Transport Department, Haryana",
+        "url": "https://hrtransport.gov.in/",
+        "desc": "Official site of Intelligent System for Depot Management, Transport Department, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/intelligent-system-for-depot-management-transport-department-haryana.svg"
+      },
+      {
+        "title": "Jamabandi, Land Records, Haryana",
+        "url": "https://jamabandi.nic.in/",
+        "desc": "Official site of Jamabandi, Land Records, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/jamabandi-land-records-haryana.svg"
+      },
+      {
+        "title": "Jhajjar",
+        "url": "https://jhajjar.nic.in/",
+        "desc": "Official site of Jhajjar, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/jhajjar.svg"
+      },
+      {
+        "title": "Kurukshetra University, Haryana",
+        "url": "https://www.kuk.ac.in/",
+        "desc": "Official site of Kurukshetra University, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/kurukshetra-university-haryana.svg"
+      },
+      {
+        "title": "Maharshi Dayanand University, Rohtak, Haryana",
+        "url": "https://mdu.ac.in/",
+        "desc": "Official site of Maharshi Dayanand University, Rohtak, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/maharshi-dayanand-university-rohtak-haryana.svg"
+      },
+      {
+        "title": "Medico Legal Report and Post Mortem Reporting System, Haryana",
+        "url": "https://medleaprhry.gov.in/",
+        "desc": "Official site of Medico Legal Report and Post Mortem Reporting System, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/medico-legal-report-and-post-mortem-reporting-system-haryana.svg"
+      },
+      {
+        "title": "Meri Fasal, Mera Byora, Haryana",
+        "url": "https://fasal.haryana.gov.in/",
+        "desc": "Official site of Meri Fasal, Mera Byora, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/meri-fasal-mera-byora-haryana.svg"
+      },
+      {
+        "title": "Mewat Development Agency, Haryana",
+        "url": "https://mda.nic.in/",
+        "desc": "Official site of Mewat Development Agency, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/mewat-development-agency-haryana.svg"
+      },
+      {
+        "title": "MHARI Sadak Haryana",
+        "url": "https://mharisadak.haryana.gov.in/",
+        "desc": "Official site of MHARI Sadak Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/mhari-sadak-haryana.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Online Drug Inventory and Supply Chain Management System, Haryana",
+        "url": "https://dpmuhry.gov.in/",
+        "desc": "Official site of Online Drug Inventory and Supply Chain Management System, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/online-drug-inventory-and-supply-chain-management-system-haryana.svg"
+      },
+      {
+        "title": "Parivar Pehchan Patra Yojna, Haryana",
+        "url": "https://meraparivar.haryana.gov.in/",
+        "desc": "Official site of Parivar Pehchan Patra Yojna, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/parivar-pehchan-patra-yojna-haryana.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/passport-seva.svg"
+      },
+      {
+        "title": "Police Training College (PTC), Sunaria, Rohtak, Haryana",
+        "url": "https://ptcsunaria.haryanapolice.gov.in/",
+        "desc": "Official site of Police Training College (PTC), Sunaria, Rohtak, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/police-training-college-ptc-sunaria-rohtak-haryana.svg"
+      },
+      {
+        "title": "Result Board of School Education Haryana",
+        "url": "https://bsehresult.in/",
+        "desc": "Official site of Result Board of School Education Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/result-board-of-school-education-haryana.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Shri Mata Mansa Devi Shrine Board (SMMDSB), Panchkula, Haryana",
+        "url": "https://www.mansadevi.org.in/",
+        "desc": "Official site of Shri Mata Mansa Devi Shrine Board (SMMDSB), Panchkula, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/shri-mata-mansa-devi-shrine-board-smmdsb-panchkula-haryana.svg"
+      },
+      {
+        "title": "State Crime Record Bureau, Haryana",
+        "url": "https://scrb.haryanapolice.gov.in/",
+        "desc": "Official site of State Crime Record Bureau, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/state-crime-record-bureau-haryana.svg"
+      },
+      {
+        "title": "State Information commission (SIC), Haryana",
+        "url": "https://cicharyana.gov.in/",
+        "desc": "Official site of State Information commission (SIC), Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/state-information-commission-sic-haryana.svg"
+      },
+      {
+        "title": "Swarna Jayanti Environment Training Institute, Haryana",
+        "url": "https://sjeti.haryana.gov.in/",
+        "desc": "Official site of Swarna Jayanti Environment Training Institute, Haryana, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/swarna-jayanti-environment-training-institute-haryana.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Haryana/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

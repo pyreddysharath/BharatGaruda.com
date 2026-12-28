@@ -23,6 +23,296 @@
         "desc": "French Quarter and Auroville travel planning.",
         "image": "entities/Puducherry/icons/puducherry-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Agriculture and Farmers Welfare Department, Puducherry",
+        "url": "https://agri.py.gov.in/",
+        "desc": "Official site of Agriculture and Farmers Welfare Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/agriculture-and-farmers-welfare-department-puducherry.svg"
+      },
+      {
+        "title": "Animal Husbandry and Animal Welfare Department, Puducherry",
+        "url": "https://ahd.py.gov.in/",
+        "desc": "Official site of Animal Husbandry and Animal Welfare Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/animal-husbandry-and-animal-welfare-department-puducherry.svg"
+      },
+      {
+        "title": "Arts and Culture Department, Puducherry",
+        "url": "https://art.py.gov.in/",
+        "desc": "Official site of Arts and Culture Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/arts-and-culture-department-puducherry.svg"
+      },
+      {
+        "title": "Bharathiar Palkalaikoodam, Puducherry",
+        "url": "https://bpk.py.gov.in/",
+        "desc": "Official site of Bharathiar Palkalaikoodam, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/bharathiar-palkalaikoodam-puducherry.svg"
+      },
+      {
+        "title": "Bharathidasan Government College for Women, Puducherry",
+        "url": "https://bgcw.py.gov.in/",
+        "desc": "Official site of Bharathidasan Government College for Women, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/bharathidasan-government-college-for-women-puducherry.svg"
+      },
+      {
+        "title": "Civil Supplies and Consumer Affairs Department, Puducherry",
+        "url": "https://pdsswo.py.gov.in/",
+        "desc": "Official site of Civil Supplies and Consumer Affairs Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/civil-supplies-and-consumer-affairs-department-puducherry.svg"
+      },
+      {
+        "title": "Co-operative Department, Puducherry",
+        "url": "https://cooperative.py.gov.in/",
+        "desc": "Official site of Co-operative Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/co-operative-department-puducherry.svg"
+      },
+      {
+        "title": "Commercial Taxes Department, Puducherry",
+        "url": "https://gst.py.gov.in/",
+        "desc": "Official site of Commercial Taxes Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/commercial-taxes-department-puducherry.svg"
+      },
+      {
+        "title": "COVID-19 Dashboard, Puducherry",
+        "url": "https://covid19dashboard.py.gov.in/",
+        "desc": "Official site of COVID-19 Dashboard, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/covid-19-dashboard-puducherry.svg"
+      },
+      {
+        "title": "District Industries Centre (DIC), Puducherry",
+        "url": "https://dic.py.gov.in/",
+        "desc": "Official site of District Industries Centre (DIC), Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/district-industries-centre-dic-puducherry.svg"
+      },
+      {
+        "title": "District Institute of Education and Training (DIET), Puducherry",
+        "url": "https://schooledn.py.gov.in/diet/introductiondiet.html",
+        "desc": "Official site of District Institute of Education and Training (DIET), Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/district-institute-of-education-and-training-diet-puducherry.svg"
+      },
+      {
+        "title": "Dr. Sarvepalli Radhakrishnan Government Arts College, Yanam, Puducherry",
+        "url": "https://www.srkgacyanam.edu.in/information?page=5c5d1b1c0d497",
+        "desc": "Official site of Dr. Sarvepalli Radhakrishnan Government Arts College, Yanam, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/dr-sarvepalli-radhakrishnan-government-arts-college-yanam-puducherry.svg"
+      },
+      {
+        "title": "Drugs Control Department, Puducherry",
+        "url": "https://drugscontrol.py.gov.in/",
+        "desc": "Official site of Drugs Control Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/drugs-control-department-puducherry.svg"
+      },
+      {
+        "title": "Economics and Statistics Department, Puducherry",
+        "url": "https://statistics.py.gov.in/",
+        "desc": "Official site of Economics and Statistics Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/economics-and-statistics-department-puducherry.svg"
+      },
+      {
+        "title": "Electricity (Power) Department, Puducherry",
+        "url": "https://pedservices.py.gov.in/",
+        "desc": "Official site of Electricity (Power) Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/electricity-power-department-puducherry.svg"
+      },
+      {
+        "title": "eProcurement System, Puducherry",
+        "url": "https://pudutenders.gov.in/",
+        "desc": "Official site of eProcurement System, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/eprocurement-system-puducherry.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Puducherry",
+        "url": "https://finance.py.gov.in/",
+        "desc": "Official site of Finance Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/finance-department-puducherry.svg"
+      },
+      {
+        "title": "Fire Services Department, Puducherry",
+        "url": "https://fire.py.gov.in/",
+        "desc": "Official site of Fire Services Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/fire-services-department-puducherry.svg"
+      },
+      {
+        "title": "Fisheries and Fishermen Welfare Department, Puducherry",
+        "url": "https://fisheries.py.gov.in/",
+        "desc": "Official site of Fisheries and Fishermen Welfare Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/fisheries-and-fishermen-welfare-department-puducherry.svg"
+      },
+      {
+        "title": "Forest and Wild Life Department, Puducherry",
+        "url": "https://py.gov.in/forestry-wild-life",
+        "desc": "Official site of Forest and Wild Life Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/forest-and-wild-life-department-puducherry.svg"
+      },
+      {
+        "title": "Health and Family Welfare Services Department, Puducherry",
+        "url": "https://health.py.gov.in/",
+        "desc": "Official site of Health and Family Welfare Services Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/health-and-family-welfare-services-department-puducherry.svg"
+      },
+      {
+        "title": "Higher and Technical Education Department, Puducherry",
+        "url": "https://dhte.py.gov.in/",
+        "desc": "Official site of Higher and Technical Education Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/higher-and-technical-education-department-puducherry.svg"
+      },
+      {
+        "title": "Hindu Religious Institutions and Wakfu Department, Puducherry",
+        "url": "https://hri.py.gov.in/",
+        "desc": "Official site of Hindu Religious Institutions and Wakfu Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/hindu-religious-institutions-and-wakfu-department-puducherry.svg"
+      },
+      {
+        "title": "Industries and Commerce Department, Puducherry",
+        "url": "https://industry.py.gov.in/",
+        "desc": "Official site of Industries and Commerce Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/industries-and-commerce-department-puducherry.svg"
+      },
+      {
+        "title": "Information and Publicity Department, Puducherry",
+        "url": "https://info.py.gov.in/",
+        "desc": "Official site of Information and Publicity Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/information-and-publicity-department-puducherry.svg"
+      },
+      {
+        "title": "Information Technology Department, Puducherry",
+        "url": "https://dit.py.gov.in/",
+        "desc": "Official site of Information Technology Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/information-technology-department-puducherry.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Labour Department, Puducherry",
+        "url": "https://labour.py.gov.in/",
+        "desc": "Official site of Labour Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/labour-department-puducherry.svg"
+      },
+      {
+        "title": "Law Department, Puducherry",
+        "url": "https://law.py.gov.in/",
+        "desc": "Official site of Law Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/law-department-puducherry.svg"
+      },
+      {
+        "title": "Local Administration Department, Puducherry",
+        "url": "https://lad.py.gov.in/",
+        "desc": "Official site of Local Administration Department, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/local-administration-department-puducherry.svg"
+      },
+      {
+        "title": "Mahatma Gandhi Postgraduate Institute of Dental Sciences (MGPGIDS), Puducherry",
+        "url": "https://mgpgi.py.gov.in/",
+        "desc": "Official site of Mahatma Gandhi Postgraduate Institute of Dental Sciences (MGPGIDS), Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/mahatma-gandhi-postgraduate-institute-of-dental-sciences-mgpgids-puducherry.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Office of the Principal Chief Commissioner of GST & Central Excise Tamil Nadu & Puducherry Zone, Puducherry",
+        "url": "https://gstchennai.gov.in/",
+        "desc": "Official site of Office of the Principal Chief Commissioner of GST & Central Excise Tamil Nadu & Puducherry Zone, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/office-of-the-principal-chief-commissioner-of-gst-and-central-excise-tamil-nadu-and-puducherry-zone-puducherry.svg"
+      },
+      {
+        "title": "Online Building Permission System, Puducherry",
+        "url": "https://obps.py.gov.in/",
+        "desc": "Official site of Online Building Permission System, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/online-building-permission-system-puducherry.svg"
+      },
+      {
+        "title": "Online Portal for Government Recruitments, Puducherry",
+        "url": "https://recruitment.py.gov.in/",
+        "desc": "Official site of Online Portal for Government Recruitments, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/online-portal-for-government-recruitments-puducherry.svg"
+      },
+      {
+        "title": "Online Water Consumption Billing and Payment Collection System, Puducherry",
+        "url": "https://pwdservices.py.gov.in/",
+        "desc": "Official site of Online Water Consumption Billing and Payment Collection System, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/online-water-consumption-billing-and-payment-collection-system-puducherry.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/passport-seva.svg"
+      },
+      {
+        "title": "Portal for Single Windeows System for Licensing (LicenseSoft), Puducherry",
+        "url": "https://swscollectorate.py.gov.in/",
+        "desc": "Official site of Portal for Single Windeows System for Licensing (LicenseSoft), Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/portal-for-single-windeows-system-for-licensing-licensesoft-puducherry.svg"
+      },
+      {
+        "title": "Puducherry Industrial Promotion Development and Investment Corporation (PIPDIC), Puducherry",
+        "url": "https://www.pipdic.in/",
+        "desc": "Official site of Puducherry Industrial Promotion Development and Investment Corporation (PIPDIC), Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/puducherry-industrial-promotion-development-and-investment-corporation-pipdic-puducherry.svg"
+      },
+      {
+        "title": "Puducherry Power Corporation Limited (PPCL), Puducherry",
+        "url": "https://ppclgov.in/",
+        "desc": "Official site of Puducherry Power Corporation Limited (PPCL), Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/puducherry-power-corporation-limited-ppcl-puducherry.svg"
+      },
+      {
+        "title": "Puducherry State Disaster Management Authority",
+        "url": "https://psdma.py.gov.in/",
+        "desc": "Official site of Puducherry State Disaster Management Authority, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/puducherry-state-disaster-management-authority.svg"
+      },
+      {
+        "title": "Puducherry Technological University (PTU), Puducherry",
+        "url": "https://www.ptuniv.edu.in/",
+        "desc": "Official site of Puducherry Technological University (PTU), Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/puducherry-technological-university-ptu-puducherry.svg"
+      },
+      {
+        "title": "Puduvaicalal, Puducherry",
+        "url": "https://exciseportal.py.gov.in/",
+        "desc": "Official site of Puduvaicalal, Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/puduvaicalal-puducherry.svg"
+      },
+      {
+        "title": "Renewable Energy Agency Puducherry",
+        "url": "https://reap.py.gov.in/",
+        "desc": "Official site of Renewable Energy Agency Puducherry, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/renewable-energy-agency-puducherry.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Puducherry/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

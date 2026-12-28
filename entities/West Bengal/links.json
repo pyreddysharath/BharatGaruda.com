@@ -37,6 +37,782 @@
         "desc": "Darjeeling hills and Sundarbans travel information.",
         "image": "entities/West Bengal/icons/west-bengal-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Aadhaar enabled Public Distribution System (AePDS), West Bengal",
+        "url": "https://smartpds.wb.gov.in/",
+        "desc": "Official site of Aadhaar enabled Public Distribution System (AePDS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/aadhaar-enabled-public-distribution-system-aepds-west-bengal.svg"
+      },
+      {
+        "title": "Agriculture Department, West Bengal",
+        "url": "https://matirkatha.wb.gov.in/",
+        "desc": "Official site of Agriculture Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/agriculture-department-west-bengal.svg"
+      },
+      {
+        "title": "Agriculture Marketing Department, West Bengal",
+        "url": "https://wbagrimarketingboard.gov.in/",
+        "desc": "Official site of Agriculture Marketing Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/agriculture-marketing-department-west-bengal.svg"
+      },
+      {
+        "title": "Anagrasarkalyan, West Bengal",
+        "url": "https://anagrasarkalyan.gov.in/",
+        "desc": "Official site of Anagrasarkalyan, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/anagrasarkalyan-west-bengal.svg"
+      },
+      {
+        "title": "Animal Resources Development Department, West Bengal",
+        "url": "https://www.darahwb.org/",
+        "desc": "Official site of Animal Resources Development Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/animal-resources-development-department-west-bengal.svg"
+      },
+      {
+        "title": "ASANSOL Durgapur Development Authority, West Bengal",
+        "url": "https://addaonline.in/",
+        "desc": "Official site of ASANSOL Durgapur Development Authority, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/asansol-durgapur-development-authority-west-bengal.svg"
+      },
+      {
+        "title": "Asansol Durgapur Police Commissionerate",
+        "url": "https://asansoldurgapurpolice.wb.gov.in/",
+        "desc": "Official site of Asansol Durgapur Police Commissionerate, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/asansol-durgapur-police-commissionerate.svg"
+      },
+      {
+        "title": "Backward Classes Welfare Department, West Bengal",
+        "url": "https://castcertificatewb.gov.in/",
+        "desc": "Official site of Backward Classes Welfare Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/backward-classes-welfare-department-west-bengal.svg"
+      },
+      {
+        "title": "Bangla Sahayata Kendra, West Bengal",
+        "url": "https://bsk.wb.gov.in/",
+        "desc": "Official site of Bangla Sahayata Kendra, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/bangla-sahayata-kendra-west-bengal.svg"
+      },
+      {
+        "title": "Banglar Uchchashiksha, Higher Education Department, West Bengal",
+        "url": "https://banglaruchchashiksha.wb.gov.in/",
+        "desc": "Official site of Banglar Uchchashiksha, Higher Education Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/banglar-uchchashiksha-higher-education-department-west-bengal.svg"
+      },
+      {
+        "title": "Bankura District Forest, West Bengal",
+        "url": "https://www.bankuraforest.in/",
+        "desc": "Official site of Bankura District Forest, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/bankura-district-forest-west-bengal.svg"
+      },
+      {
+        "title": "Bankura District Police, West Bengal",
+        "url": "https://bankurapolice.wb.gov.in/",
+        "desc": "Official site of Bankura District Police, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/bankura-district-police-west-bengal.svg"
+      },
+      {
+        "title": "Bankura University, West Bengal",
+        "url": "https://www.bankurauniv.ac.in/",
+        "desc": "Official site of Bankura University, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/bankura-university-west-bengal.svg"
+      },
+      {
+        "title": "Barasat Police District, West Bengal",
+        "url": "https://barasatpolice.wb.gov.in/",
+        "desc": "Official site of Barasat Police District, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/barasat-police-district-west-bengal.svg"
+      },
+      {
+        "title": "Bidhan Chandra Krishi Viswavidyalaya, Nadia, West Bengal",
+        "url": "https://www.bckv.edu.in/",
+        "desc": "Official site of Bidhan Chandra Krishi Viswavidyalaya, Nadia, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/bidhan-chandra-krishi-viswavidyalaya-nadia-west-bengal.svg"
+      },
+      {
+        "title": "Bidhannagar City Police, West Bengal",
+        "url": "https://bidhannagarcitypolice.gov.in/",
+        "desc": "Official site of Bidhannagar City Police, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/bidhannagar-city-police-west-bengal.svg"
+      },
+      {
+        "title": "Bina Mulya Samajik Suraksha Yojana, West Bengal",
+        "url": "https://bmssy.wblabour.gov.in/",
+        "desc": "Official site of Bina Mulya Samajik Suraksha Yojana, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/bina-mulya-samajik-suraksha-yojana-west-bengal.svg"
+      },
+      {
+        "title": "Chief Electoral Officer, West Bengal",
+        "url": "https://ceowestbengal.nic.in/",
+        "desc": "Official site of Chief Electoral Officer, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/chief-electoral-officer-west-bengal.svg"
+      },
+      {
+        "title": "Chittaranjan National Cancer Institute (CNCI)",
+        "url": "https://www.cnci.ac.in/",
+        "desc": "Official site of Chittaranjan National Cancer Institute (CNCI), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/chittaranjan-national-cancer-institute-cnci.svg"
+      },
+      {
+        "title": "Co-operation Department, West Bengal",
+        "url": "https://cooperation.wb.gov.in/",
+        "desc": "Official site of Co-operation Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/co-operation-department-west-bengal.svg"
+      },
+      {
+        "title": "Computer Aided Design Centre, Jadavpur University, West Bengal",
+        "url": "https://cadcentreju.org/",
+        "desc": "Official site of Computer Aided Design Centre, Jadavpur University, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/computer-aided-design-centre-jadavpur-university-west-bengal.svg"
+      },
+      {
+        "title": "Consumer Affairs Department, West Bengal",
+        "url": "https://wbconsumers.gov.in/",
+        "desc": "Official site of Consumer Affairs Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/consumer-affairs-department-west-bengal.svg"
+      },
+      {
+        "title": "Corporate social responsibility (CSR), West Bengal",
+        "url": "https://csr.wb.gov.in/",
+        "desc": "Official site of Corporate social responsibility (CSR), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/corporate-social-responsibility-csr-west-bengal.svg"
+      },
+      {
+        "title": "Correctional Administration (Jails) Department, West Bengal",
+        "url": "https://wb.gov.in/departments-details.aspx?id=D171104170336887&page=Correctional-Administration",
+        "desc": "Official site of Correctional Administration (Jails) Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/correctional-administration-jails-department-west-bengal.svg"
+      },
+      {
+        "title": "Criminal Investigation Department, West Bengal",
+        "url": "https://cid.wb.gov.in/",
+        "desc": "Official site of Criminal Investigation Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/criminal-investigation-department-west-bengal.svg"
+      },
+      {
+        "title": "Cyber Crime Wing, West Bengal",
+        "url": "https://cybercrimewing.wb.gov.in/",
+        "desc": "Official site of Cyber Crime Wing, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/cyber-crime-wing-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of Boilers, West Bengal",
+        "url": "https://wbboilers.gov.in/",
+        "desc": "Official site of Directorate of Boilers, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-boilers-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of Commercial Taxes, West Bengal",
+        "url": "https://wbcomtax.gov.in/",
+        "desc": "Official site of Directorate of Commercial Taxes, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-commercial-taxes-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of Factories, West Bengal",
+        "url": "https://wbfactories.gov.in/",
+        "desc": "Official site of Directorate of Factories, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-factories-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of Micro, Small & Medium Enterprises, West Bengal",
+        "url": "https://wbmsme.gov.in/",
+        "desc": "Official site of Directorate of Micro, Small & Medium Enterprises, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-micro-small-and-medium-enterprises-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of Mines and Minerals, West Bengal",
+        "url": "https://dmm.gov.in/",
+        "desc": "Official site of Directorate of Mines and Minerals, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-mines-and-minerals-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of Open and Distance Learning (DODL) - University of Kalyani, West Bengal",
+        "url": "https://dodl.klyuniv.ac.in/",
+        "desc": "Official site of Directorate of Open and Distance Learning (DODL) - University of Kalyani, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-open-and-distance-learning-dodl-university-of-kalyani-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of Registration and Stamp Revenue, West Bengal",
+        "url": "https://wbregistration.gov.in/",
+        "desc": "Official site of Directorate of Registration and Stamp Revenue, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-registration-and-stamp-revenue-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of State Archives, West Bengal",
+        "url": "https://wbsadte.gov.in/",
+        "desc": "Official site of Directorate of State Archives, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-state-archives-west-bengal.svg"
+      },
+      {
+        "title": "Directorate of Textiles (Handlooms, Spinning Mills, Silk Weaving & Handloom Based Handicrafts Division), West Bengal",
+        "url": "https://textilesdirectorate.wb.gov.in/",
+        "desc": "Official site of Directorate of Textiles (Handlooms, Spinning Mills, Silk Weaving & Handloom Based Handicrafts Division), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/directorate-of-textiles-handlooms-spinning-mills-silk-weaving-and-handloom-based-handicrafts-division-west-bengal.svg"
+      },
+      {
+        "title": "District Institute of Education and Training (DIET), Gangtok, West Bengal",
+        "url": "https://www.dietgangtok.nic.in/",
+        "desc": "Official site of District Institute of Education and Training (DIET), Gangtok, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/district-institute-of-education-and-training-diet-gangtok-west-bengal.svg"
+      },
+      {
+        "title": "e-Allotment of Rental Housing Estates, West Bengal",
+        "url": "https://rhe.wb.gov.in/",
+        "desc": "Official site of e-Allotment of Rental Housing Estates, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/e-allotment-of-rental-housing-estates-west-bengal.svg"
+      },
+      {
+        "title": "Employment Bank, West Bengal",
+        "url": "https://employmentbankwb.gov.in/",
+        "desc": "Official site of Employment Bank, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/employment-bank-west-bengal.svg"
+      },
+      {
+        "title": "eProcurement System, West Bengal",
+        "url": "https://wbtenders.gov.in/",
+        "desc": "Official site of eProcurement System, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/eprocurement-system-west-bengal.svg"
+      },
+      {
+        "title": "Examinations, Admission and eCounselling Services, West Bengal",
+        "url": "https://wbjeeb.nic.in/",
+        "desc": "Official site of Examinations, Admission and eCounselling Services, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/examinations-admission-and-ecounselling-services-west-bengal.svg"
+      },
+      {
+        "title": "Excise Directorate, West Bengal",
+        "url": "https://excise.wb.gov.in/",
+        "desc": "Official site of Excise Directorate, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/excise-directorate-west-bengal.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, West Bengal",
+        "url": "https://finance.wb.gov.in/",
+        "desc": "Official site of Finance Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/finance-department-west-bengal.svg"
+      },
+      {
+        "title": "Fire and Emergency Services Department, West Bengal",
+        "url": "https://wbfes.gov.in/",
+        "desc": "Official site of Fire and Emergency Services Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/fire-and-emergency-services-department-west-bengal.svg"
+      },
+      {
+        "title": "Fisheries Department, West Bengal",
+        "url": "https://wbfisheries.wb.gov.in/official/index.php",
+        "desc": "Official site of Fisheries Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/fisheries-department-west-bengal.svg"
+      },
+      {
+        "title": "Food and Supplies Department, West Bengal",
+        "url": "https://food.wb.gov.in/",
+        "desc": "Official site of Food and Supplies Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/food-and-supplies-department-west-bengal.svg"
+      },
+      {
+        "title": "Forest Department, West Bengal",
+        "url": "https://forest.wb.gov.in/",
+        "desc": "Official site of Forest Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/forest-department-west-bengal.svg"
+      },
+      {
+        "title": "Government College of Engineering & Ceramic Technology (GCE&CT), Kolkata, West Bengal",
+        "url": "https://www.gcect.ac.in/",
+        "desc": "Official site of Government College of Engineering & Ceramic Technology (GCE&CT), Kolkata, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/government-college-of-engineering-and-ceramic-technology-gceandct-kolkata-west-bengal.svg"
+      },
+      {
+        "title": "Government College of Engineering & Leather Technology, West Bengal",
+        "url": "https://www.gcelt.gov.in/",
+        "desc": "Official site of Government College of Engineering & Leather Technology, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/government-college-of-engineering-and-leather-technology-west-bengal.svg"
+      },
+      {
+        "title": "Haldia Development Authority (HDA), West Bengal",
+        "url": "https://www.hda.gov.in/",
+        "desc": "Official site of Haldia Development Authority (HDA), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/haldia-development-authority-hda-west-bengal.svg"
+      },
+      {
+        "title": "Health and Family Welfare Department, West Bengal",
+        "url": "https://www.wbhealth.gov.in/",
+        "desc": "Official site of Health and Family Welfare Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/health-and-family-welfare-department-west-bengal.svg"
+      },
+      {
+        "title": "Home and Hill Affairs Department, West Bengal",
+        "url": "https://home.wb.gov.in/",
+        "desc": "Official site of Home and Hill Affairs Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/home-and-hill-affairs-department-west-bengal.svg"
+      },
+      {
+        "title": "Housing Department, West Bengal",
+        "url": "https://wbhousing.gov.in/",
+        "desc": "Official site of Housing Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/housing-department-west-bengal.svg"
+      },
+      {
+        "title": "Human Rights Commission, West Bengal",
+        "url": "https://wbhrc.nic.in/",
+        "desc": "Official site of Human Rights Commission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/human-rights-commission-west-bengal.svg"
+      },
+      {
+        "title": "Indian Centre for Space Physics, Kolkata",
+        "url": "https://csp.res.in/",
+        "desc": "Official site of Indian Centre for Space Physics, Kolkata, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/indian-centre-for-space-physics-kolkata.svg"
+      },
+      {
+        "title": "Indian Institute of Social Welfare and Business Management (IISWBM), West Bengal",
+        "url": "https://www.iiswbm.edu/",
+        "desc": "Official site of Indian Institute of Social Welfare and Business Management (IISWBM), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/indian-institute-of-social-welfare-and-business-management-iiswbm-west-bengal.svg"
+      },
+      {
+        "title": "Industry, Commerce & Enterprises Department, West Bengal",
+        "url": "https://wbindustries.gov.in/",
+        "desc": "Official site of Industry, Commerce & Enterprises Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/industry-commerce-and-enterprises-department-west-bengal.svg"
+      },
+      {
+        "title": "Information and Cultural Affairs Department, West Bengal",
+        "url": "https://icad.wb.gov.in/",
+        "desc": "Official site of Information and Cultural Affairs Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/information-and-cultural-affairs-department-west-bengal.svg"
+      },
+      {
+        "title": "Information Commission, West Bengal",
+        "url": "https://wbic.wb.gov.in/",
+        "desc": "Official site of Information Commission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/information-commission-west-bengal.svg"
+      },
+      {
+        "title": "Information Technology and Electronics Department, West Bengal",
+        "url": "https://itewb.gov.in/",
+        "desc": "Official site of Information Technology and Electronics Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/information-technology-and-electronics-department-west-bengal.svg"
+      },
+      {
+        "title": "Institute of Post Graduate Medical Education & Research (IPGME&R), Kolkata, West Bengal",
+        "url": "https://www.ipgmer.gov.in/",
+        "desc": "Official site of Institute of Post Graduate Medical Education & Research (IPGME&R), Kolkata, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/institute-of-post-graduate-medical-education-and-research-ipgmeandr-kolkata-west-bengal.svg"
+      },
+      {
+        "title": "Integrated Financial Management System - iFMS, West Bengal",
+        "url": "https://www.wbifms.gov.in/",
+        "desc": "Official site of Integrated Financial Management System - iFMS, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/integrated-financial-management-system-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Integrated Salary Management System - iOSMS, West Bengal",
+        "url": "https://osms.wbsed.gov.in/",
+        "desc": "Official site of Integrated Salary Management System - iOSMS, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/integrated-salary-management-system-iosms-west-bengal.svg"
+      },
+      {
+        "title": "Irrigation and Waterways Department, West Bengal",
+        "url": "https://wbiwd.gov.in/",
+        "desc": "Official site of Irrigation and Waterways Department, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/irrigation-and-waterways-department-west-bengal.svg"
+      },
+      {
+        "title": "Jalpaiguri Police, West Bengal",
+        "url": "https://jalpaiguripolice.wb.gov.in/",
+        "desc": "Official site of Jalpaiguri Police, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/jalpaiguri-police-west-bengal.svg"
+      },
+      {
+        "title": "Kalyani Government Engineering College, Nadia, West Bengal",
+        "url": "https://www.kgec.edu.in/",
+        "desc": "Official site of Kalyani Government Engineering College, Nadia, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/kalyani-government-engineering-college-nadia-west-bengal.svg"
+      },
+      {
+        "title": "Kanyashree Prakalpa, West Bengal",
+        "url": "https://wbkanyashree.gov.in/",
+        "desc": "Official site of Kanyashree Prakalpa, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/kanyashree-prakalpa-west-bengal.svg"
+      },
+      {
+        "title": "Kolkata Collectorate, West Bengal",
+        "url": "https://kolkatacollectorate.wb.gov.in/",
+        "desc": "Official site of Kolkata Collectorate, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/kolkata-collectorate-west-bengal.svg"
+      },
+      {
+        "title": "Kolkata Environmental Improvement Investment Program (KEIIP), West Bengal",
+        "url": "https://www.keiip.in/",
+        "desc": "Official site of Kolkata Environmental Improvement Investment Program (KEIIP), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/kolkata-environmental-improvement-investment-program-keiip-west-bengal.svg"
+      },
+      {
+        "title": "Kolkata Metropolitan Development Authority, West Bengal",
+        "url": "https://kmda.wb.gov.in/",
+        "desc": "Official site of Kolkata Metropolitan Development Authority, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/kolkata-metropolitan-development-authority-west-bengal.svg"
+      },
+      {
+        "title": "Kolkata Police, West Bengal",
+        "url": "https://www.kolkatapolice.gov.in/",
+        "desc": "Official site of Kolkata Police, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/kolkata-police-west-bengal.svg"
+      },
+      {
+        "title": "Kolkata Traffic Police, West Bengal",
+        "url": "https://kolkatatrafficpolice.gov.in/",
+        "desc": "Official site of Kolkata Traffic Police, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/kolkata-traffic-police-west-bengal.svg"
+      },
+      {
+        "title": "Labour Commissionerate (Maintains Industrial Relations), West Bengal",
+        "url": "https://www.wblc.gov.in/",
+        "desc": "Official site of Labour Commissionerate (Maintains Industrial Relations), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/labour-commissionerate-maintains-industrial-relations-west-bengal.svg"
+      },
+      {
+        "title": "Labour Commissionerate (Shops & Establishments Online Registration, Changes etc.), West Bengal",
+        "url": "https://wbshopsonline.gov.in/",
+        "desc": "Official site of Labour Commissionerate (Shops & Establishments Online Registration, Changes etc.), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/labour-commissionerate-shops-and-establishments-online-registration-changes-etc-west-bengal.svg"
+      },
+      {
+        "title": "M. R. Bangur Hospital, Tollygunge, Kolkata, West Bengal",
+        "url": "https://www.mrbangurhospital.org/",
+        "desc": "Official site of M. R. Bangur Hospital, Tollygunge, Kolkata, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/m-r-bangur-hospital-tollygunge-kolkata-west-bengal.svg"
+      },
+      {
+        "title": "Mahatmashree Portal, West Bengal",
+        "url": "https://karmashree.wb.gov.in/",
+        "desc": "Official site of Mahatmashree Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/mahatmashree-portal-west-bengal.svg"
+      },
+      {
+        "title": "Maulana Abul Kalam Azad University of Technology, West Bengal",
+        "url": "https://makautwb.ac.in/",
+        "desc": "Official site of Maulana Abul Kalam Azad University of Technology, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/maulana-abul-kalam-azad-university-of-technology-west-bengal.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "Murshidabad Police, West Bengal",
+        "url": "https://murshidabadpolice.wb.gov.in/",
+        "desc": "Official site of Murshidabad Police, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/murshidabad-police-west-bengal.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Netaji Subhas Administrative Training Institute (ATI), West Bengal",
+        "url": "https://www.atiwb.gov.in/",
+        "desc": "Official site of Netaji Subhas Administrative Training Institute (ATI), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/netaji-subhas-administrative-training-institute-ati-west-bengal.svg"
+      },
+      {
+        "title": "New Town Kolkata Development Authority, West Bengal",
+        "url": "https://www.nkdamar.org/",
+        "desc": "Official site of New Town Kolkata Development Authority, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/new-town-kolkata-development-authority-west-bengal.svg"
+      },
+      {
+        "title": "Non-Conventional & Renewable Energy Sources, West Bengal",
+        "url": "https://nres.wb.gov.in/",
+        "desc": "Official site of Non-Conventional & Renewable Energy Sources, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/non-conventional-and-renewable-energy-sources-west-bengal.svg"
+      },
+      {
+        "title": "NRI Cell, West Bengal",
+        "url": "https://aponbangla.wb.gov.in/",
+        "desc": "Official site of NRI Cell, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/nri-cell-west-bengal.svg"
+      },
+      {
+        "title": "OASiS - Online Application for Scholarship in Studies, West Bengal",
+        "url": "https://oasis.gov.in/",
+        "desc": "Official site of OASiS - Online Application for Scholarship in Studies, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/oasis-online-application-for-scholarship-in-studies-west-bengal.svg"
+      },
+      {
+        "title": "Office of Resident Commissioner, West Bengal",
+        "url": "https://rcwb.in/",
+        "desc": "Official site of Office of Resident Commissioner, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/office-of-resident-commissioner-west-bengal.svg"
+      },
+      {
+        "title": "Online Human Resource Management System for West Bengal Police (eHRMS), West Bengal",
+        "url": "https://ehrms.wbpolice.gov.in/",
+        "desc": "Official site of Online Human Resource Management System for West Bengal Police (eHRMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/online-human-resource-management-system-for-west-bengal-police-ehrms-west-bengal.svg"
+      },
+      {
+        "title": "Paschim Banga Go-Sampad Bikash Sanstha (PBGSBS), West Bengal",
+        "url": "https://pbgsbs.gov.in/",
+        "desc": "Official site of Paschim Banga Go-Sampad Bikash Sanstha (PBGSBS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/paschim-banga-go-sampad-bikash-sanstha-pbgsbs-west-bengal.svg"
+      },
+      {
+        "title": "Paschim Banga Resham Shilpi Samabaya Mahasangha Ltd., West Bengal",
+        "url": "https://www.reshamshilpi.in/",
+        "desc": "Official site of Paschim Banga Resham Shilpi Samabaya Mahasangha Ltd., West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/paschim-banga-resham-shilpi-samabaya-mahasangha-ltd-west-bengal.svg"
+      },
+      {
+        "title": "Paschim Medinipur District Police",
+        "url": "https://paschimmdppolice.wb.gov.in/",
+        "desc": "Official site of Paschim Medinipur District Police, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/paschim-medinipur-district-police.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/passport-seva.svg"
+      },
+      {
+        "title": "Pradhan Mantri Poshan Shakti Nirman (PM POSHAN), West Bengal",
+        "url": "https://mdm.wbsed.gov.in/",
+        "desc": "Official site of Pradhan Mantri Poshan Shakti Nirman (PM POSHAN), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/pradhan-mantri-poshan-shakti-nirman-pm-poshan-west-bengal.svg"
+      },
+      {
+        "title": "Profession Tax, West Bengal",
+        "url": "https://wbprofessiontax.gov.in/",
+        "desc": "Official site of Profession Tax, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/profession-tax-west-bengal.svg"
+      },
+      {
+        "title": "Purba Medinipur District Police, West Bengal",
+        "url": "https://www.purbamedinipurpolice.gov.in/",
+        "desc": "Official site of Purba Medinipur District Police, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/purba-medinipur-district-police-west-bengal.svg"
+      },
+      {
+        "title": "Purulia District Police, West Bengal",
+        "url": "https://puruliapolice.wb.gov.in/",
+        "desc": "Official site of Purulia District Police, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/purulia-district-police-west-bengal.svg"
+      },
+      {
+        "title": "Rabindra Bharati University, West Bengal",
+        "url": "https://www.rbu.ac.in/",
+        "desc": "Official site of Rabindra Bharati University, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/rabindra-bharati-university-west-bengal.svg"
+      },
+      {
+        "title": "Rajya Sainik Board, West Bengal",
+        "url": "https://rsb.wb.gov.in/",
+        "desc": "Official site of Rajya Sainik Board, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/rajya-sainik-board-west-bengal.svg"
+      },
+      {
+        "title": "Registrar General of Marriages, West Bengal",
+        "url": "https://rgmwb.gov.in/",
+        "desc": "Official site of Registrar General of Marriages, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/registrar-general-of-marriages-west-bengal.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Service Record Monitoring System, West Bengal",
+        "url": "https://wbaasprofile.gov.in/",
+        "desc": "Official site of Service Record Monitoring System, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/service-record-monitoring-system-west-bengal.svg"
+      },
+      {
+        "title": "Siliguri Jalpaiguri Development Authority (SJDA), West Bengal",
+        "url": "https://www.sjda.org/",
+        "desc": "Official site of Siliguri Jalpaiguri Development Authority (SJDA), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/siliguri-jalpaiguri-development-authority-sjda-west-bengal.svg"
+      },
+      {
+        "title": "State Load Despatch Center (SLDC), Howrah, West Bengal",
+        "url": "https://www.wbsldc.in/",
+        "desc": "Official site of State Load Despatch Center (SLDC), Howrah, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/state-load-despatch-center-sldc-howrah-west-bengal.svg"
+      },
+      {
+        "title": "Student Credit Card Scheme, Department of Higher Education, West Bengal",
+        "url": "https://wbscc.wb.gov.in/",
+        "desc": "Official site of Student Credit Card Scheme, Department of Higher Education, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/student-credit-card-scheme-department-of-higher-education-west-bengal.svg"
+      },
+      {
+        "title": "The University of Burdwan, West Bengal",
+        "url": "https://www.buruniv.ac.in/",
+        "desc": "Official site of The University of Burdwan, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/the-university-of-burdwan-west-bengal.svg"
+      },
+      {
+        "title": "The West Bengal Power Development Corporation Limited (WBPDCL), West Bengal",
+        "url": "https://www.wbpdcl.co.in/",
+        "desc": "Official site of The West Bengal Power Development Corporation Limited (WBPDCL), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/the-west-bengal-power-development-corporation-limited-wbpdcl-west-bengal.svg"
+      },
+      {
+        "title": "The West Bengal University of Health Sciences, West Bengal",
+        "url": "https://wbuhs.ac.in/",
+        "desc": "Official site of The West Bengal University of Health Sciences, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/the-west-bengal-university-of-health-sciences-west-bengal.svg"
+      },
+      {
+        "title": "University of Calcutta, West Bengal",
+        "url": "https://www.caluniv.ac.in/",
+        "desc": "Official site of University of Calcutta, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/university-of-calcutta-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Bhabishyat Credit Card Scheme",
+        "url": "https://bccs.wb.gov.in/",
+        "desc": "Official site of West Bengal Bhabishyat Credit Card Scheme, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-bhabishyat-credit-card-scheme.svg"
+      },
+      {
+        "title": "West Bengal Biodiversity Board (WBBB), West Bengal",
+        "url": "https://wbbb.wb.gov.in/",
+        "desc": "Official site of West Bengal Biodiversity Board (WBBB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-biodiversity-board-wbbb-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Central School Service Commission, West Bengal",
+        "url": "https://www.wbsschelpdesk.com/",
+        "desc": "Official site of West Bengal Central School Service Commission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-central-school-service-commission-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal College Service Commission, West Bengal",
+        "url": "https://www.wbcsconline.in/",
+        "desc": "Official site of West Bengal College Service Commission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-college-service-commission-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Electricity Regulatory Commission (WBERC), West Bengal",
+        "url": "https://www.wberc.gov.in/",
+        "desc": "Official site of West Bengal Electricity Regulatory Commission (WBERC), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-electricity-regulatory-commission-wberc-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Electronics Industry Development Corporation Limited (WEBEL), West Bengal",
+        "url": "https://www.webel.in/",
+        "desc": "Official site of West Bengal Electronics Industry Development Corporation Limited (WEBEL), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-electronics-industry-development-corporation-limited-webel-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Forest Development Corporation Ltd. (WBDFC), Kolkata, West Bengal",
+        "url": "https://www.wbfdc.com/",
+        "desc": "Official site of West Bengal Forest Development Corporation Ltd. (WBDFC), Kolkata, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-forest-development-corporation-ltd-wbdfc-kolkata-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Highway Development Corporation Limited (WBHDCL), West Bengal",
+        "url": "https://wbhdcl.gov.in/",
+        "desc": "Official site of West Bengal Highway Development Corporation Limited (WBHDCL), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-highway-development-corporation-limited-wbhdcl-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Housing Infrastructure Development Corporation Limited, (WBHIDCO), West Bengal",
+        "url": "https://www.wbhidcoltd.com/",
+        "desc": "Official site of West Bengal Housing Infrastructure Development Corporation Limited, (WBHIDCO), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-housing-infrastructure-development-corporation-limited-wbhidco-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Industrial Infrastructure Development Corporation (WBIIDC), West Bengal",
+        "url": "https://wbiidc.wb.gov.in/",
+        "desc": "Official site of West Bengal Industrial Infrastructure Development Corporation (WBIIDC), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-industrial-infrastructure-development-corporation-wbiidc-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Joint Entrance Examinations Board, West Bengal",
+        "url": "https://wbjeeb.in/",
+        "desc": "Official site of West Bengal Joint Entrance Examinations Board, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-joint-entrance-examinations-board-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Khadi & Village Industries Board, West Bengal",
+        "url": "https://www.wbkvib.org.in/",
+        "desc": "Official site of West Bengal Khadi & Village Industries Board, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-khadi-and-village-industries-board-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Pollution Control Board (WBPCB), West Bengal",
+        "url": "https://www.wbpcb.gov.in/",
+        "desc": "Official site of West Bengal Pollution Control Board (WBPCB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-pollution-control-board-wbpcb-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal SC, ST & OBC Development and Finance Corporation, West Bengal",
+        "url": "https://wbbcdev.gov.in/",
+        "desc": "Official site of West Bengal SC, ST & OBC Development and Finance Corporation, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-sc-st-and-obc-development-and-finance-corporation-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal State AIDS Prevention & Control Society, Kolkata, West Bengal",
+        "url": "https://wbsapcs.wbhealth.gov.in/",
+        "desc": "Official site of West Bengal State AIDS Prevention & Control Society, Kolkata, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-state-aids-prevention-and-control-society-kolkata-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal State Council of Higher Education, West Bengal",
+        "url": "https://wbsche.wb.gov.in/",
+        "desc": "Official site of West Bengal State Council of Higher Education, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-state-council-of-higher-education-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Taxation Tribunal",
+        "url": "https://wbtt.wb.gov.in/",
+        "desc": "Official site of West Bengal Taxation Tribunal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-taxation-tribunal.svg"
+      },
+      {
+        "title": "West Bengal Tourism Development Corporation Ltd., West Bengal",
+        "url": "https://www.wbtdcl.com/",
+        "desc": "Official site of West Bengal Tourism Development Corporation Ltd., West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-tourism-development-corporation-ltd-west-bengal.svg"
+      },
+      {
+        "title": "West Bengal Transport Corporation, West Bengal",
+        "url": "https://wbtconline.in/home",
+        "desc": "Official site of West Bengal Transport Corporation, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/west-bengal-transport-corporation-west-bengal.svg"
+      },
+      {
+        "title": "Youth Services Wing, West Bengal",
+        "url": "https://www.wbyouthservices.gov.in/",
+        "desc": "Official site of Youth Services Wing, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/West Bengal/icons/youth-services-wing-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

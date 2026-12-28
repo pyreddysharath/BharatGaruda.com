@@ -23,6 +23,392 @@
         "desc": "Himalayan monasteries, trekking routes and permits.",
         "image": "entities/Arunachal Pradesh/icons/arunachal-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Aadhaar enabled Public Distribution System (AePDS), Arunachal Pradesh",
+        "url": "https://epos.arunachal.gov.in/",
+        "desc": "Official site of Aadhaar enabled Public Distribution System (AePDS), Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/aadhaar-enabled-public-distribution-system-aepds-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Administrative Reforms Department, Arunachal Pradesh",
+        "url": "https://arc.arunachal.gov.in/",
+        "desc": "Official site of Administrative Reforms Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/administrative-reforms-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Agriculture Department, Arunachal Pradesh",
+        "url": "https://agri.arunachal.gov.in/",
+        "desc": "Official site of Agriculture Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/agriculture-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Animal husbandry, Veterinary and Dairy Department, Arunachal Pradesh",
+        "url": "https://ahvdd.arunachal.gov.in/",
+        "desc": "Official site of Animal husbandry, Veterinary and Dairy Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/animal-husbandry-veterinary-and-dairy-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Anjaw Tourism, Arunachal Pradesh",
+        "url": "https://anjawtourism.nic.in/",
+        "desc": "Official site of Anjaw Tourism, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/anjaw-tourism-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Arunachal Pradesh Energy Development Agency (APEDA)",
+        "url": "https://apeda.nic.in/",
+        "desc": "Official site of Arunachal Pradesh Energy Development Agency (APEDA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-pradesh-energy-development-agency-apeda.svg"
+      },
+      {
+        "title": "Arunachal Pradesh Investment Portal",
+        "url": "https://eodb.arunachal.gov.in/",
+        "desc": "Official site of Arunachal Pradesh Investment Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-pradesh-investment-portal.svg"
+      },
+      {
+        "title": "Arunachal Pradesh Medical Council (India)",
+        "url": "https://arunapmc.org/",
+        "desc": "Official site of Arunachal Pradesh Medical Council (India), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-pradesh-medical-council-india.svg"
+      },
+      {
+        "title": "Arunachal Pradesh Police Housing and Welfare Corporation Limited",
+        "url": "https://aphwcl.nic.in/",
+        "desc": "Official site of Arunachal Pradesh Police Housing and Welfare Corporation Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-pradesh-police-housing-and-welfare-corporation-limited.svg"
+      },
+      {
+        "title": "Arunachal Pradesh Space Application Center",
+        "url": "https://www.srsac.arunachal.gov.in/",
+        "desc": "Official site of Arunachal Pradesh Space Application Center, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-pradesh-space-application-center.svg"
+      },
+      {
+        "title": "Arunachal Pradesh Staff Selection Board",
+        "url": "https://apssb.nic.in/",
+        "desc": "Official site of Arunachal Pradesh Staff Selection Board, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-pradesh-staff-selection-board.svg"
+      },
+      {
+        "title": "Arunachal Pradesh Startup Portal",
+        "url": "https://startup.arunachal.gov.in/",
+        "desc": "Official site of Arunachal Pradesh Startup Portal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-pradesh-startup-portal.svg"
+      },
+      {
+        "title": "Arunachal Pradesh State Transport Services (APSTS)",
+        "url": "https://apsts.arunachal.gov.in/",
+        "desc": "Official site of Arunachal Pradesh State Transport Services (APSTS), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-pradesh-state-transport-services-apsts.svg"
+      },
+      {
+        "title": "Arunachal University of Studies (AUS), Arunachal Pradesh",
+        "url": "https://www.arunachaluniversity.ac.in/",
+        "desc": "Official site of Arunachal University of Studies (AUS), Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/arunachal-university-of-studies-aus-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Chief Minister Jansunwai Portal, Arunachal Pradesh",
+        "url": "https://cmejansunwai.arunachal.gov.in/",
+        "desc": "Official site of Chief Minister Jansunwai Portal, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/chief-minister-jansunwai-portal-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Chief Minister's e-Seva Digital Platform, Arunachal Pradesh",
+        "url": "https://cmeseva.arunachal.gov.in/",
+        "desc": "Official site of Chief Minister's e-Seva Digital Platform, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/chief-minister-s-e-seva-digital-platform-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Civil Aviation Department, Arunachal Pradesh",
+        "url": "https://civilaviation.arunachal.gov.in/",
+        "desc": "Official site of Civil Aviation Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/civil-aviation-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Dera Natung Government College, Itanagar, Arunachal Pradesh",
+        "url": "https://dngc.ac.in/",
+        "desc": "Official site of Dera Natung Government College, Itanagar, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/dera-natung-government-college-itanagar-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Higher and Technical Education, Arunachal Pradesh",
+        "url": "https://apdhte.nic.in/",
+        "desc": "Official site of Directorate of Higher and Technical Education, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/directorate-of-higher-and-technical-education-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Research, Arunachal Pradesh",
+        "url": "https://research.arunachal.gov.in/",
+        "desc": "Official site of Directorate of Research, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/directorate-of-research-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Directorate of Urban Local Bodies, Arunachal Pradesh",
+        "url": "https://ulb.arunachal.gov.in/",
+        "desc": "Official site of Directorate of Urban Local Bodies, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/directorate-of-urban-local-bodies-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Disaster Management Department, Arunachal Pradesh",
+        "url": "https://sdma-arunachal.in/",
+        "desc": "Official site of Disaster Management Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/disaster-management-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "e-Abkari, Department of Tax, Excise and Narcotics, Arunachal Pradesh",
+        "url": "https://eabkari.arunachal.gov.in/",
+        "desc": "Official site of e-Abkari, Department of Tax, Excise and Narcotics, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/e-abkari-department-of-tax-excise-and-narcotics-arunachal-pradesh.svg"
+      },
+      {
+        "title": "eCabinet, Arunachal Pradesh",
+        "url": "https://ecabinet.arunachal.gov.in/",
+        "desc": "Official site of eCabinet, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/ecabinet-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Economics & Statistics Department, Arunachal Pradesh",
+        "url": "https://ecostatistics.arunachal.gov.in/",
+        "desc": "Official site of Economics & Statistics Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/economics-and-statistics-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Education Department, Arunachal Pradesh",
+        "url": "https://education.arunachal.gov.in/",
+        "desc": "Official site of Education Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/education-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Environment and Forest Department, Arunachal Pradesh",
+        "url": "https://arunachalforests.gov.in/",
+        "desc": "Official site of Environment and Forest Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/environment-and-forest-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "eProcurement Portal, Arunachal Pradesh",
+        "url": "https://arunachaltenders.gov.in/",
+        "desc": "Official site of eProcurement Portal, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/eprocurement-portal-arunachal-pradesh.svg"
+      },
+      {
+        "title": "eServices Portal, Arunachal Pradesh",
+        "url": "https://eservice.arunachal.gov.in/",
+        "desc": "Official site of eServices Portal, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/eservices-portal-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance-Planning & Investment Department, Arunachal Pradesh",
+        "url": "https://www.arunachalplan.gov.in/",
+        "desc": "Official site of Finance-Planning & Investment Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/finance-planning-and-investment-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Fisheries Department, Arunachal Pradesh",
+        "url": "https://meen.arunachal.gov.in/",
+        "desc": "Official site of Fisheries Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/fisheries-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Food and Civil Supplies Department, Arunachal Pradesh",
+        "url": "https://arunfcs.gov.in/",
+        "desc": "Official site of Food and Civil Supplies Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/food-and-civil-supplies-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Government Receipt Accounting System, Arunachal Pradesh",
+        "url": "https://www.egras.arunachal.gov.in/",
+        "desc": "Official site of Government Receipt Accounting System, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/government-receipt-accounting-system-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Hydro Power Development Corporation of Arunachal Pradesh Limited",
+        "url": "https://hpdcapl.in/",
+        "desc": "Official site of Hydro Power Development Corporation of Arunachal Pradesh Limited, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/hydro-power-development-corporation-of-arunachal-pradesh-limited.svg"
+      },
+      {
+        "title": "Industries Department, Arunachal Pradesh",
+        "url": "https://indarun.gov.in/",
+        "desc": "Official site of Industries Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/industries-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Information and Public Relations Department, Arunachal Pradesh",
+        "url": "https://arunachalipr.gov.in/",
+        "desc": "Official site of Information and Public Relations Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/information-and-public-relations-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Information Technology & Communication Department, Arunachal Pradesh",
+        "url": "https://ditc.arunachal.gov.in/",
+        "desc": "Official site of Information Technology & Communication Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/information-technology-and-communication-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Itanagar Capital Complex, Arunachal Pradesh",
+        "url": "https://itanagar.nic.in/",
+        "desc": "Official site of Itanagar Capital Complex, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/itanagar-capital-complex-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Jarbom Gamlin Government Law College, Arunachal Pradesh",
+        "url": "https://jgglc.ac.in/",
+        "desc": "Official site of Jarbom Gamlin Government Law College, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/jarbom-gamlin-government-law-college-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Krishi Vigyan Kendra (ICAR), Papum-Pare, Arunachal Pradesh",
+        "url": "https://kvkpapumpare.nic.in/",
+        "desc": "Official site of Krishi Vigyan Kendra (ICAR), Papum-Pare, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/krishi-vigyan-kendra-icar-papum-pare-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Krishi Vigyan Kendra (KVK), Lower Subansiri, Arunachal Pradesh",
+        "url": "https://kvklowersubansiri.nic.in/",
+        "desc": "Official site of Krishi Vigyan Kendra (KVK), Lower Subansiri, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/krishi-vigyan-kendra-kvk-lower-subansiri-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Krishi Vigyan Kendra (KVK), West Kameng, Arunachal Pradesh",
+        "url": "https://kvkwestkameng.gov.in/",
+        "desc": "Official site of Krishi Vigyan Kendra (KVK), West Kameng, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/krishi-vigyan-kendra-kvk-west-kameng-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Krishi Vigyan Kendra, Anjaw, Arunachal Pradesh",
+        "url": "https://kvkanjaw.nic.in/",
+        "desc": "Official site of Krishi Vigyan Kendra, Anjaw, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/krishi-vigyan-kendra-anjaw-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Krishi Vigyan Kendra, Upper Subansiri, Arunachal Pradesh",
+        "url": "https://kvkuppersubansiri.nic.in/",
+        "desc": "Official site of Krishi Vigyan Kendra, Upper Subansiri, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/krishi-vigyan-kendra-upper-subansiri-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Labour and Employment Department, Arunachal Pradesh",
+        "url": "https://labour.arunachal.gov.in/",
+        "desc": "Official site of Labour and Employment Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/labour-and-employment-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Land Information System of Arunachal Portal (LISA)",
+        "url": "https://lisa.arunachal.gov.in/",
+        "desc": "Official site of Land Information System of Arunachal Portal (LISA), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/land-information-system-of-arunachal-portal-lisa.svg"
+      },
+      {
+        "title": "Law , Legislative and Justice Department, Arunachal Pradesh",
+        "url": "https://www.law.arunachal.gov.in/",
+        "desc": "Official site of Law , Legislative and Justice Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/law-legislative-and-justice-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "MyGov Arunachal Pradesh",
+        "url": "https://arunachal.mygov.in/",
+        "desc": "Official site of MyGov Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/mygov-arunachal-pradesh.svg"
+      },
+      {
+        "title": "National Health Mission, Arunachal Pradesh",
+        "url": "https://nhm.arunachal.gov.in/",
+        "desc": "Official site of National Health Mission, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/national-health-mission-arunachal-pradesh.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Nurses and Midwives Registration Council, Arunachal Pradesh",
+        "url": "https://apnmrc.in/",
+        "desc": "Official site of Nurses and Midwives Registration Council, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/nurses-and-midwives-registration-council-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Online Inner Line Permit Management System, Arunachal Pradesh",
+        "url": "https://www.eilp.arunachal.gov.in/",
+        "desc": "Official site of Online Inner Line Permit Management System, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/online-inner-line-permit-management-system-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Online RTI Information System, Arunachal Pradesh",
+        "url": "https://rti.arunachal.gov.in/",
+        "desc": "Official site of Online RTI Information System, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/online-rti-information-system-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/passport-seva.svg"
+      },
+      {
+        "title": "Printing Department, Arunachal Pradesh",
+        "url": "https://printing.arunachal.gov.in/",
+        "desc": "Official site of Printing Department, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/printing-department-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Prison, Arunachal Pradesh",
+        "url": "https://arunprisons.nic.in/",
+        "desc": "Official site of Prison, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/prison-arunachal-pradesh.svg"
+      },
+      {
+        "title": "Raj Bhavan Visitor Booking, Arunachal Pradesh",
+        "url": "https://rajbhavanvisit.arunachal.gov.in/",
+        "desc": "Official site of Raj Bhavan Visitor Booking, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/raj-bhavan-visitor-booking-arunachal-pradesh.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "SNA-SPARSH, Integrated Financial Management System, Arunachal Pradesh",
+        "url": "https://snasparsh.arunachal.gov.in/",
+        "desc": "Official site of SNA-SPARSH, Integrated Financial Management System, Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/sna-sparsh-integrated-financial-management-system-arunachal-pradesh.svg"
+      },
+      {
+        "title": "State Institute of Rural Development and Panchayati Raj (SIRD&PR), Arunachal Pradesh",
+        "url": "https://sirdpr.arunachal.gov.in/",
+        "desc": "Official site of State Institute of Rural Development and Panchayati Raj (SIRD&PR), Arunachal Pradesh, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/state-institute-of-rural-development-and-panchayati-raj-sirdandpr-arunachal-pradesh.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Arunachal Pradesh/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      }
     ]
   },
   "stateServices": {

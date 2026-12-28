@@ -23,6 +23,560 @@
         "desc": "Palace heritage and tribal-culture travel guides.",
         "image": "entities/Tripura/icons/tripura-tourism.svg"
       }
+    ],
+    "Newly Added (Needs Review)": [
+      {
+        "title": "Aadhaar enabled Public Distribution System - AePDS, Tripura",
+        "url": "https://epostr.gov.in/",
+        "desc": "Official site of Aadhaar enabled Public Distribution System - AePDS, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/aadhaar-enabled-public-distribution-system-aepds-tripura.svg"
+      },
+      {
+        "title": "Agartala Government Medical College, Tripura",
+        "url": "https://www.agmc.nic.in/",
+        "desc": "Official site of Agartala Government Medical College, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/agartala-government-medical-college-tripura.svg"
+      },
+      {
+        "title": "Agriculture and Farmers Welfare Department, Tripura",
+        "url": "https://agri.tripura.gov.in/",
+        "desc": "Official site of Agriculture and Farmers Welfare Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/agriculture-and-farmers-welfare-department-tripura.svg"
+      },
+      {
+        "title": "Animal Resources Development Department, Tripura",
+        "url": "https://ardd.tripura.gov.in/",
+        "desc": "Official site of Animal Resources Development Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/animal-resources-development-department-tripura.svg"
+      },
+      {
+        "title": "Beneficiary Management Ecosystem, Tripura",
+        "url": "https://bms.tripura.gov.in/bms",
+        "desc": "Official site of Beneficiary Management Ecosystem, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/beneficiary-management-ecosystem-tripura.svg"
+      },
+      {
+        "title": "Bir Bikram Memorial College, Agartala, Tripura",
+        "url": "https://bbmc.nic.in/",
+        "desc": "Official site of Bir Bikram Memorial College, Agartala, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/bir-bikram-memorial-college-agartala-tripura.svg"
+      },
+      {
+        "title": "Co-operation Department, Tripura",
+        "url": "https://cooperation.tripura.gov.in/",
+        "desc": "Official site of Co-operation Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/co-operation-department-tripura.svg"
+      },
+      {
+        "title": "Commissionerate of Taxes and Excise, Tripura",
+        "url": "https://taxes.tripura.gov.in/",
+        "desc": "Official site of Commissionerate of Taxes and Excise, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/commissionerate-of-taxes-and-excise-tripura.svg"
+      },
+      {
+        "title": "Dhalai District Polytechnic, Ambassa, Tripura",
+        "url": "https://ddpambassa.ac.in/",
+        "desc": "Official site of Dhalai District Polytechnic, Ambassa, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/dhalai-district-polytechnic-ambassa-tripura.svg"
+      },
+      {
+        "title": "Digital India Land Records Modernization Programme (DILRMP), Tripura",
+        "url": "https://jami.tripura.gov.in/",
+        "desc": "Official site of Digital India Land Records Modernization Programme (DILRMP), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/digital-india-land-records-modernization-programme-dilrmp-tripura.svg"
+      },
+      {
+        "title": "Direct Benefit Transfer, Tripura",
+        "url": "https://dbttripura.gov.in/",
+        "desc": "Official site of Direct Benefit Transfer, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/direct-benefit-transfer-tripura.svg"
+      },
+      {
+        "title": "Directorate of Bio-Technology, Tripura",
+        "url": "https://dbttripura.nic.in/",
+        "desc": "Official site of Directorate of Bio-Technology, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-bio-technology-tripura.svg"
+      },
+      {
+        "title": "Directorate of Economics & Statistics, Tripura",
+        "url": "https://ecostat.tripura.gov.in/",
+        "desc": "Official site of Directorate of Economics & Statistics, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-economics-and-statistics-tripura.svg"
+      },
+      {
+        "title": "Directorate of Elementary Education, Tripura",
+        "url": "https://elementaryeducation.tripura.gov.in/",
+        "desc": "Official site of Directorate of Elementary Education, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-elementary-education-tripura.svg"
+      },
+      {
+        "title": "Directorate of Employment Services and Manpower Planning, Tripura",
+        "url": "https://employment.tripura.gov.in/",
+        "desc": "Official site of Directorate of Employment Services and Manpower Planning, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-employment-services-and-manpower-planning-tripura.svg"
+      },
+      {
+        "title": "Directorate of Horticulture & Soil Conservation, Tripura",
+        "url": "https://horti.tripura.gov.in/",
+        "desc": "Official site of Directorate of Horticulture & Soil Conservation, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-horticulture-and-soil-conservation-tripura.svg"
+      },
+      {
+        "title": "Directorate of Information Technology, Tripura",
+        "url": "https://dit.tripura.gov.in/",
+        "desc": "Official site of Directorate of Information Technology, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-information-technology-tripura.svg"
+      },
+      {
+        "title": "Directorate of Labour, Tripura",
+        "url": "https://labour.tripura.gov.in/",
+        "desc": "Official site of Directorate of Labour, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-labour-tripura.svg"
+      },
+      {
+        "title": "Directorate of Medical Education, Tripura",
+        "url": "https://dme.tripura.gov.in/",
+        "desc": "Official site of Directorate of Medical Education, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-medical-education-tripura.svg"
+      },
+      {
+        "title": "Directorate of Prisons, Tripura",
+        "url": "https://prisons.tripura.gov.in/",
+        "desc": "Official site of Directorate of Prisons, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-prisons-tripura.svg"
+      },
+      {
+        "title": "Directorate of Secondary Education, Tripura",
+        "url": "https://schooleducation.tripura.gov.in/",
+        "desc": "Official site of Directorate of Secondary Education, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-secondary-education-tripura.svg"
+      },
+      {
+        "title": "Directorate of Social Welfare and Social Education, Tripura",
+        "url": "https://socialwelfare.tripura.gov.in/",
+        "desc": "Official site of Directorate of Social Welfare and Social Education, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/directorate-of-social-welfare-and-social-education-tripura.svg"
+      },
+      {
+        "title": "Drinking Water & Sanitation Department, Tripura",
+        "url": "https://dws.tripura.gov.in/",
+        "desc": "Official site of Drinking Water & Sanitation Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/drinking-water-and-sanitation-department-tripura.svg"
+      },
+      {
+        "title": "eProcurement System, Tripura",
+        "url": "https://tripuratenders.gov.in/",
+        "desc": "Official site of eProcurement System, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/eprocurement-system-tripura.svg"
+      },
+      {
+        "title": "Factories and Boilers Organisation, Tripura",
+        "url": "https://factory.tripura.gov.in/",
+        "desc": "Official site of Factories and Boilers Organisation, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/factories-and-boilers-organisation-tripura.svg"
+      },
+      {
+        "title": "Family Level Data Collection Portal, West Bengal",
+        "url": "https://socialregistry.wb.gov.in/",
+        "desc": "Official site of Family Level Data Collection Portal, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/family-level-data-collection-portal-west-bengal.svg"
+      },
+      {
+        "title": "Finance Department, Tripura",
+        "url": "https://finance.tripura.gov.in/",
+        "desc": "Official site of Finance Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/finance-department-tripura.svg"
+      },
+      {
+        "title": "Fire & Emergency Services, Tripura",
+        "url": "https://fireservice.tripura.gov.in/",
+        "desc": "Official site of Fire & Emergency Services, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/fire-and-emergency-services-tripura.svg"
+      },
+      {
+        "title": "Fisheries Department, Tripura",
+        "url": "https://fisheries.tripura.gov.in/",
+        "desc": "Official site of Fisheries Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/fisheries-department-tripura.svg"
+      },
+      {
+        "title": "Food and Essential Commodities Assurance & Security Target (FEAST), Tripura",
+        "url": "https://feasttr.gov.in/",
+        "desc": "Official site of Food and Essential Commodities Assurance & Security Target (FEAST), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/food-and-essential-commodities-assurance-and-security-target-feast-tripura.svg"
+      },
+      {
+        "title": "Food, Civil Supplies and Consumer Affairs Department, Tripura",
+        "url": "https://epdstr.gov.in/",
+        "desc": "Official site of Food, Civil Supplies and Consumer Affairs Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/food-civil-supplies-and-consumer-affairs-department-tripura.svg"
+      },
+      {
+        "title": "Forest Department, Tripura",
+        "url": "https://forest.tripura.gov.in/",
+        "desc": "Official site of Forest Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/forest-department-tripura.svg"
+      },
+      {
+        "title": "Gomati District Polytechnic, Fulkumari, Udaipur, Tripura",
+        "url": "https://gdp.nic.in/",
+        "desc": "Official site of Gomati District Polytechnic, Fulkumari, Udaipur, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/gomati-district-polytechnic-fulkumari-udaipur-tripura.svg"
+      },
+      {
+        "title": "Health and Family Welfare Department, Tripura",
+        "url": "https://health.tripura.gov.in/",
+        "desc": "Official site of Health and Family Welfare Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/health-and-family-welfare-department-tripura.svg"
+      },
+      {
+        "title": "Higher Education Department, Tripura",
+        "url": "https://highereducation.tripura.gov.in/",
+        "desc": "Official site of Higher Education Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/higher-education-department-tripura.svg"
+      },
+      {
+        "title": "Industries and Commerce Department, Tripura",
+        "url": "https://industries.tripura.gov.in/",
+        "desc": "Official site of Industries and Commerce Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/industries-and-commerce-department-tripura.svg"
+      },
+      {
+        "title": "Information & Cultural Affairs Department, Tripura",
+        "url": "https://ica.tripura.gov.in/",
+        "desc": "Official site of Information & Cultural Affairs Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/information-and-cultural-affairs-department-tripura.svg"
+      },
+      {
+        "title": "Integrated Financial Management System (3.0) (IFMS), West Bengal",
+        "url": "https://ifms.wb.gov.in/",
+        "desc": "Official site of Integrated Financial Management System (3.0) (IFMS), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/integrated-financial-management-system-3-0-ifms-west-bengal.svg"
+      },
+      {
+        "title": "Iswar Chandra Vidyasagar College, Tripura",
+        "url": "https://icvcollege.edu.in/",
+        "desc": "Official site of Iswar Chandra Vidyasagar College, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/iswar-chandra-vidyasagar-college-tripura.svg"
+      },
+      {
+        "title": "KTDS Police Training Academy, Tripura",
+        "url": "https://ktdspta.tripura.gov.in/",
+        "desc": "Official site of KTDS Police Training Academy, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/ktds-police-training-academy-tripura.svg"
+      },
+      {
+        "title": "Law and Parliamentary Affairs Department, Tripura",
+        "url": "https://law.tripura.gov.in/",
+        "desc": "Official site of Law and Parliamentary Affairs Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/law-and-parliamentary-affairs-department-tripura.svg"
+      },
+      {
+        "title": "Maharaja Bir Bikram College (MBB), Agartala, Tripura",
+        "url": "https://www.mbbcollege.in/",
+        "desc": "Official site of Maharaja Bir Bikram College (MBB), Agartala, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/maharaja-bir-bikram-college-mbb-agartala-tripura.svg"
+      },
+      {
+        "title": "Ministry of Electronics & Information Technology",
+        "url": "https://www.meity.gov.in/",
+        "desc": "Official site of Ministry of Electronics & Information Technology, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/ministry-of-electronics-and-information-technology.svg"
+      },
+      {
+        "title": "MyGov Tripura",
+        "url": "https://tripura.mygov.in/",
+        "desc": "Official site of MyGov Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/mygov-tripura.svg"
+      },
+      {
+        "title": "National Generic Document Registration System, Tripura",
+        "url": "https://ngdrs.tripura.gov.in/NGDRS_TR/Users/welcomenote",
+        "desc": "Official site of National Generic Document Registration System, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/national-generic-document-registration-system-tripura.svg"
+      },
+      {
+        "title": "National Informatics Centre",
+        "url": "https://www.nic.in/",
+        "desc": "Official site of National Informatics Centre, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/national-informatics-centre.svg"
+      },
+      {
+        "title": "Netaji Subhash Mahavidyalaya, Udaipur, Tripura",
+        "url": "https://nsmahavidyalaya.nic.in/",
+        "desc": "Official site of Netaji Subhash Mahavidyalaya, Udaipur, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/netaji-subhash-mahavidyalaya-udaipur-tripura.svg"
+      },
+      {
+        "title": "ONGC Tripura Power Company Limited, Tripura",
+        "url": "https://www.otpcindia.in/",
+        "desc": "Official site of ONGC Tripura Power Company Limited, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/ongc-tripura-power-company-limited-tripura.svg"
+      },
+      {
+        "title": "Passport Seva",
+        "url": "https://passportindia.gov.in/",
+        "desc": "Official site of Passport Seva, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/passport-seva.svg"
+      },
+      {
+        "title": "Planning and Coordination Department, Tripura",
+        "url": "https://planning.tripura.gov.in/",
+        "desc": "Official site of Planning and Coordination Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/planning-and-coordination-department-tripura.svg"
+      },
+      {
+        "title": "Police Accountability Commission (PAC), Tripura",
+        "url": "https://pac.tripura.gov.in/",
+        "desc": "Official site of Police Accountability Commission (PAC), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/police-accountability-commission-pac-tripura.svg"
+      },
+      {
+        "title": "Police Department, Tripura",
+        "url": "https://tripurapolice.gov.in/",
+        "desc": "Official site of Police Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/police-department-tripura.svg"
+      },
+      {
+        "title": "Professions Tax - Commissionerate of Taxes & Excise, Tripura",
+        "url": "https://ptax.tripura.gov.in/",
+        "desc": "Official site of Professions Tax - Commissionerate of Taxes & Excise, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/professions-tax-commissionerate-of-taxes-and-excise-tripura.svg"
+      },
+      {
+        "title": "Public Works Department, Tripura",
+        "url": "https://pwd.tripura.gov.in/",
+        "desc": "Official site of Public Works Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/public-works-department-tripura.svg"
+      },
+      {
+        "title": "Ramthakur College, Agartala, Tripura",
+        "url": "https://ramthakurcollege.nic.in/",
+        "desc": "Official site of Ramthakur College, Agartala, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/ramthakur-college-agartala-tripura.svg"
+      },
+      {
+        "title": "Revenue Department, Tripura",
+        "url": "https://revenue.tripura.gov.in/",
+        "desc": "Official site of Revenue Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/revenue-department-tripura.svg"
+      },
+      {
+        "title": "Rural Development Department, Tripura",
+        "url": "https://rural.tripura.gov.in/",
+        "desc": "Official site of Rural Development Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/rural-development-department-tripura.svg"
+      },
+      {
+        "title": "SAHAJ - Online Single Window System for Puja Permission, West Bengal",
+        "url": "https://sahaj.wb.gov.in/",
+        "desc": "Official site of SAHAJ - Online Single Window System for Puja Permission, West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/sahaj-online-single-window-system-for-puja-permission-west-bengal.svg"
+      },
+      {
+        "title": "Science, Technology and Environment Department, Tripura",
+        "url": "https://dste.tripura.gov.in/",
+        "desc": "Official site of Science, Technology and Environment Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/science-technology-and-environment-department-tripura.svg"
+      },
+      {
+        "title": "Society For Tripura Medical College & Dr. BRAM Teaching Hospital, Tripura",
+        "url": "https://tmc.nic.in/",
+        "desc": "Official site of Society For Tripura Medical College & Dr. BRAM Teaching Hospital, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/society-for-tripura-medical-college-and-dr-bram-teaching-hospital-tripura.svg"
+      },
+      {
+        "title": "State Institute of Public Administration and Rural Development (SIPARD), Tripura",
+        "url": "https://sipard.tripura.gov.in/",
+        "desc": "Official site of State Institute of Public Administration and Rural Development (SIPARD), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/state-institute-of-public-administration-and-rural-development-sipard-tripura.svg"
+      },
+      {
+        "title": "State Resource Centre (SRC), Society for Rehabilitation of Disabled, Tripura",
+        "url": "https://src.tripura.gov.in/",
+        "desc": "Official site of State Resource Centre (SRC), Society for Rehabilitation of Disabled, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/state-resource-centre-src-society-for-rehabilitation-of-disabled-tripura.svg"
+      },
+      {
+        "title": "Swami Vivekananda Mahavidyalaya, Mohanpur, Tripura",
+        "url": "https://svmmohanpur.nic.in/",
+        "desc": "Official site of Swami Vivekananda Mahavidyalaya, Mohanpur, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/swami-vivekananda-mahavidyalaya-mohanpur-tripura.svg"
+      },
+      {
+        "title": "Teachers' Recruitment Board, Tripura",
+        "url": "https://trb.tripura.gov.in/",
+        "desc": "Official site of Teachers' Recruitment Board, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/teachers-recruitment-board-tripura.svg"
+      },
+      {
+        "title": "The Tripura State Medical Council, Tripura",
+        "url": "https://tsmc.tripura.gov.in/",
+        "desc": "Official site of The Tripura State Medical Council, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/the-tripura-state-medical-council-tripura.svg"
+      },
+      {
+        "title": "Transport Department, Tripura",
+        "url": "https://transport.tripura.gov.in/",
+        "desc": "Official site of Transport Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/transport-department-tripura.svg"
+      },
+      {
+        "title": "Tribal Welfare Department, Tripura",
+        "url": "https://twd.tripura.gov.in/",
+        "desc": "Official site of Tribal Welfare Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tribal-welfare-department-tripura.svg"
+      },
+      {
+        "title": "Tripura Biotechnology Council (TBC), Tripura",
+        "url": "https://biotechnologycouncil.tripura.gov.in/",
+        "desc": "Official site of Tripura Biotechnology Council (TBC), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-biotechnology-council-tbc-tripura.svg"
+      },
+      {
+        "title": "Tripura Board of Joint Entrance Examination, Tripura",
+        "url": "https://tbjee.nic.in/",
+        "desc": "Official site of Tripura Board of Joint Entrance Examination, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-board-of-joint-entrance-examination-tripura.svg"
+      },
+      {
+        "title": "Tripura Disaster Management Authority, Tripura",
+        "url": "https://tdma.tripura.gov.in/",
+        "desc": "Official site of Tripura Disaster Management Authority, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-disaster-management-authority-tripura.svg"
+      },
+      {
+        "title": "Tripura Examination Results, Agartala , Tripura",
+        "url": "https://tbresults.tripura.gov.in/",
+        "desc": "Official site of Tripura Examination Results, Agartala , Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-examination-results-agartala-tripura.svg"
+      },
+      {
+        "title": "Tripura Farmers Portal & Kisan Call Center (KCC), Tripura",
+        "url": "https://farmersportal.tripura.gov.in/",
+        "desc": "Official site of Tripura Farmers Portal & Kisan Call Center (KCC), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-farmers-portal-and-kisan-call-center-kcc-tripura.svg"
+      },
+      {
+        "title": "Tripura Forest Developent And Plantation Corporation Limited (TFDPC), Tripura",
+        "url": "https://tfdpc.tripura.gov.in/",
+        "desc": "Official site of Tripura Forest Developent And Plantation Corporation Limited (TFDPC), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-forest-developent-and-plantation-corporation-limited-tfdpc-tripura.svg"
+      },
+      {
+        "title": "Tripura Industrial Development Corporation Ltd. (TIDC), Tripura",
+        "url": "https://tidc.tripura.gov.in/",
+        "desc": "Official site of Tripura Industrial Development Corporation Ltd. (TIDC), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-industrial-development-corporation-ltd-tidc-tripura.svg"
+      },
+      {
+        "title": "Tripura Information Commission, Tripura",
+        "url": "https://rti.tripura.gov.in/",
+        "desc": "Official site of Tripura Information Commission, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-information-commission-tripura.svg"
+      },
+      {
+        "title": "Tripura Institute of Technology (TIT), Tripura",
+        "url": "https://www.titagartala.ac.in/",
+        "desc": "Official site of Tripura Institute of Technology (TIT), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-institute-of-technology-tit-tripura.svg"
+      },
+      {
+        "title": "Tripura JICA Project - Sustainable Catchment Forest Management (SCATFORM), Tripura",
+        "url": "https://jica.tripura.gov.in/",
+        "desc": "Official site of Tripura JICA Project - Sustainable Catchment Forest Management (SCATFORM), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-jica-project-sustainable-catchment-forest-management-scatform-tripura.svg"
+      },
+      {
+        "title": "Tripura Medical Counselling Committee (TRMCC)",
+        "url": "https://trmcc.admissions.nic.in/",
+        "desc": "Official site of Tripura Medical Counselling Committee (TRMCC), found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-medical-counselling-committee-trmcc.svg"
+      },
+      {
+        "title": "Tripura Minorities Cooperative Development Corporation Limited (TMCDCL), Tripura",
+        "url": "https://tmcdcl.tripura.gov.in/",
+        "desc": "Official site of Tripura Minorities Cooperative Development Corporation Limited (TMCDCL), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-minorities-cooperative-development-corporation-limited-tmcdcl-tripura.svg"
+      },
+      {
+        "title": "Tripura Nursing Council, Tripura",
+        "url": "https://nursingcouncil.tripura.gov.in/",
+        "desc": "Official site of Tripura Nursing Council, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-nursing-council-tripura.svg"
+      },
+      {
+        "title": "Tripura Renewable Energy Development Agency, Tripura",
+        "url": "https://treda.tripura.gov.in/",
+        "desc": "Official site of Tripura Renewable Energy Development Agency, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-renewable-energy-development-agency-tripura.svg"
+      },
+      {
+        "title": "Tripura State Blood Transfusion Council, Tripura",
+        "url": "https://tsbtc.tripura.gov.in/",
+        "desc": "Official site of Tripura State Blood Transfusion Council, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-state-blood-transfusion-council-tripura.svg"
+      },
+      {
+        "title": "Tripura State Co-Operative Bank Ltd. (TSCB), Tripura",
+        "url": "https://tscbank.nic.in/",
+        "desc": "Official site of Tripura State Co-Operative Bank Ltd. (TSCB), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-state-co-operative-bank-ltd-tscb-tripura.svg"
+      },
+      {
+        "title": "Tripura State Council For Science & Technology, Tripura",
+        "url": "https://tscst.nic.in/",
+        "desc": "Official site of Tripura State Council For Science & Technology, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-state-council-for-science-and-technology-tripura.svg"
+      },
+      {
+        "title": "Tripura State Electricity Corporation Limited, Tripura",
+        "url": "https://www.tsecl.in/",
+        "desc": "Official site of Tripura State Electricity Corporation Limited, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-state-electricity-corporation-limited-tripura.svg"
+      },
+      {
+        "title": "Tripura State Human Rights Commission",
+        "url": "https://thrc.tripura.gov.in/",
+        "desc": "Official site of Tripura State Human Rights Commission, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-state-human-rights-commission.svg"
+      },
+      {
+        "title": "Tripura State Pollution Control Board (TSPCB), Tripura",
+        "url": "https://tspcb.tripura.gov.in/",
+        "desc": "Official site of Tripura State Pollution Control Board (TSPCB), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-state-pollution-control-board-tspcb-tripura.svg"
+      },
+      {
+        "title": "Tripura Tribal Areas Autonomous District Council (TTAADC), Tripura",
+        "url": "https://ttaadc.gov.in/",
+        "desc": "Official site of Tripura Tribal Areas Autonomous District Council (TTAADC), Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/tripura-tribal-areas-autonomous-district-council-ttaadc-tripura.svg"
+      },
+      {
+        "title": "Urban Development Department, Tripura",
+        "url": "https://udd.tripura.gov.in/",
+        "desc": "Official site of Urban Development Department, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/urban-development-department-tripura.svg"
+      },
+      {
+        "title": "West Bengal Health Recruitment Board (WBHRB), West Bengal",
+        "url": "https://www.hrb.wb.gov.in/",
+        "desc": "Official site of West Bengal Health Recruitment Board (WBHRB), West Bengal, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/west-bengal-health-recruitment-board-wbhrb-west-bengal.svg"
+      },
+      {
+        "title": "Women's College, Agartala, Tripura",
+        "url": "https://www.womenscollege.nic.in/",
+        "desc": "Official site of Women's College, Agartala, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/women-s-college-agartala-tripura.svg"
+      },
+      {
+        "title": "Women's Polytechnic, Hapania, Tripura",
+        "url": "https://wptripura.nic.in/",
+        "desc": "Official site of Women's Polytechnic, Hapania, Tripura, found via India's Integrated Government Online Directory (IGOD). Description and category are auto-generated — please review before publishing.",
+        "image": "entities/Tripura/icons/women-s-polytechnic-hapania-tripura.svg"
+      }
     ]
   },
   "stateServices": {
